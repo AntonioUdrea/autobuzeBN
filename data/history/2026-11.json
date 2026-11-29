@@ -2361,5 +2361,8 @@
     "transmixt:185": [{"route":"2","from":"09:45","to":"21:45","polls":40,"directions":["28 VIISOARA","53 AVICOLA","1 PASARELA","107 DR SLATINITEI","52 CASA AGRONOMULUI"]}],
     "transmixt:187": [{"route":"2","from":"06:15","to":"20:00","polls":45,"directions":["28 VIISOARA","107 DR SLATINITEI","52 CASA AGRONOMULUI","53 AVICOLA","1 PASARELA"]}],
     "transmixt:193": [{"route":"2","from":"06:30","to":"15:45","polls":30,"directions":["107 DR SLATINITEI","28 VIISOARA","53 AVICOLA"]}]
+  },
+  "2026-11-29": {
+    "transmixt:95": [{"route":"4","from":"07:00","to":"07:00","polls":1,"directions":["tur"]}]
   }
 }
