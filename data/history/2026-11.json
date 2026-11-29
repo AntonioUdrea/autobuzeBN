@@ -2363,8 +2363,11 @@
     "transmixt:193": [{"route":"2","from":"06:30","to":"15:45","polls":30,"directions":["107 DR SLATINITEI","28 VIISOARA","53 AVICOLA"]}]
   },
   "2026-11-29": {
-    "ani-tour:27": [{"route":"615 Bistrița - Năsăud","from":"07:15","to":"07:15","polls":1,"directions":["Bistrita Autogara/Rodnei"]}],
-    "transmixt:77": [{"route":"6","from":"07:15","to":"07:15","polls":1,"directions":["78 C R VIVU"]}],
-    "transmixt:95": [{"route":"4","from":"07:00","to":"07:15","polls":2,"directions":["tur"]}]
+    "ani-tour:27": [{"route":"615 Bistrița - Năsăud","from":"07:15","to":"07:30","polls":2,"directions":["Bistrita Autogara/Rodnei"]}],
+    "transmixt:70": [{"route":"1","from":"07:30","to":"07:30","polls":1,"directions":["1 PASARELA"]}],
+    "transmixt:71": [{"route":"1","from":"07:30","to":"07:30","polls":1,"directions":["tur"]}],
+    "transmixt:77": [{"route":"6","from":"07:15","to":"07:30","polls":2,"directions":["78 C R VIVU"]}],
+    "transmixt:95": [{"route":"4","from":"07:00","to":"07:15","polls":2,"directions":["tur"]}],
+    "transmixt:152": [{"route":"13","from":"07:30","to":"07:30","polls":1,"directions":["174 CARTIER RAAL"]}]
   }
 }
