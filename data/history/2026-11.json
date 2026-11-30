@@ -2383,8 +2383,12 @@
     "transmixt:194": [{"route":"2","from":"08:00","to":"20:15","polls":38,"directions":["28 VIISOARA","52 CASA AGRONOMULUI","53 AVICOLA","107 DR SLATINITEI"]}]
   },
   "2026-11-30": {
-    "transmixt:89": [{"route":"4","from":"07:00","to":"07:00","polls":1,"directions":["tur"]}],
-    "transmixt:90": [{"route":"4","from":"07:00","to":"07:00","polls":1,"directions":["UNIREA- VIISOARA"]}],
+    "ani-tour:27": [{"route":"615 Bistrița - Năsăud","from":"07:15","to":"07:15","polls":1,"directions":["Bistrita Autogara/Rodnei"]}],
+    "transmixt:89": [{"route":"4","from":"07:00","to":"07:15","polls":2,"directions":["tur"]}],
+    "transmixt:90": [{"route":"4","from":"07:00","to":"07:15","polls":2,"directions":["UNIREA- VIISOARA"]}],
+    "transmixt:149": [{"route":"13","from":"07:15","to":"07:15","polls":1,"directions":["174 CARTIER RAAL"]}],
+    "transmixt:152": [{"route":"6","from":"07:15","to":"07:15","polls":1,"directions":["78 C R VIVU"]}],
+    "transmixt:159": [{"route":"1","from":"07:15","to":"07:15","polls":1,"directions":["tur"]}],
     "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:15","to":"07:00","polls":4,"directions":["Milas - Bistrita"]}]
   }
 }
