@@ -2383,6 +2383,8 @@
     "transmixt:194": [{"route":"2","from":"08:00","to":"20:15","polls":38,"directions":["28 VIISOARA","52 CASA AGRONOMULUI","53 AVICOLA","107 DR SLATINITEI"]}]
   },
   "2026-11-30": {
-    "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:15","to":"06:45","polls":3,"directions":["Milas - Bistrita"]}]
+    "transmixt:89": [{"route":"4","from":"07:00","to":"07:00","polls":1,"directions":["tur"]}],
+    "transmixt:90": [{"route":"4","from":"07:00","to":"07:00","polls":1,"directions":["UNIREA- VIISOARA"]}],
+    "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:15","to":"07:00","polls":4,"directions":["Milas - Bistrita"]}]
   }
 }
