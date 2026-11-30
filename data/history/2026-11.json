@@ -2384,7 +2384,7 @@
   },
   "2026-11-30": {
     "ani-tour:27": [{"route":"615 Bistrița - Năsăud","from":"07:15","to":"08:15","polls":4,"directions":["Bistrita Autogara/Rodnei","Nasaud Autogara"]},{"route":"615 Bistrița - Năsăud","from":"18:45","to":"18:45","polls":1,"directions":["Bistrita Autogara/Rodnei"]},{"route":"615 Bistrița - Năsăud","from":"20:00","to":"20:15","polls":2,"directions":["Nasaud Autogara"]}],
-    "transmixt:70": [{"route":"1","from":"07:45","to":"21:30","polls":52,"directions":["tur","1 PASARELA"]}],
+    "transmixt:70": [{"route":"1","from":"07:45","to":"22:00","polls":53,"directions":["tur","1 PASARELA"]}],
     "transmixt:73": [{"route":"2","from":"08:30","to":"21:15","polls":43,"directions":["107 DR SLATINITEI","28 VIISOARA","52 CASA AGRONOMULUI","53 AVICOLA"]}],
     "transmixt:77": [{"route":"3","from":"08:00","to":"20:30","polls":49,"directions":["77 C R VIVU","69 SCHULLERWALD"]}],
     "transmixt:86": [{"route":"4","from":"10:00","to":"18:45","polls":24,"directions":["tur","UNIREA- VIISOARA"]}],
