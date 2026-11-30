@@ -2381,5 +2381,8 @@
     "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"08:00","to":"08:45","polls":4,"directions":["Bistrita - Milas"]},{"route":"364 Bistrița - Milaș","from":"14:00","to":"16:45","polls":9,"directions":["Milas - Bistrita","Bistrita - Milas"]}],
     "transmixt:176": [{"route":"503 Bistrița - Bistrița Bârgăului - Colibița","from":"17:15","to":"18:15","polls":5,"directions":["COLIBITA- BISTRITA"]}],
     "transmixt:194": [{"route":"2","from":"08:00","to":"20:15","polls":38,"directions":["28 VIISOARA","52 CASA AGRONOMULUI","53 AVICOLA","107 DR SLATINITEI"]}]
+  },
+  "2026-11-30": {
+    "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:15","to":"06:15","polls":1,"directions":["Milas - Bistrita"]}]
   }
 }
