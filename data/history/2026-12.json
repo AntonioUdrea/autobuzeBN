@@ -1,10 +1,12 @@
 {
   "2026-12-01": {
-    "transmixt:70": [{"route":"1","from":"07:45","to":"07:45","polls":1,"directions":["tur"]}],
+    "transmixt:70": [{"route":"1","from":"07:45","to":"08:00","polls":2,"directions":["tur","1 PASARELA"]}],
     "transmixt:77": [{"route":"13","from":"07:15","to":"07:45","polls":3,"directions":["174 CARTIER RAAL","181 LOGOS"]}],
+    "transmixt:149": [{"route":"9","from":"08:00","to":"08:00","polls":1,"directions":["141 GHINDA"]}],
     "transmixt:150": [{"route":"16","from":"07:30","to":"07:30","polls":1,"directions":["DUS"]}],
-    "transmixt:153": [{"route":"7","from":"06:00","to":"06:15","polls":2,"directions":["110 SLATINITA","84 AUTOGARA"]},{"route":"6","from":"07:00","to":"07:00","polls":1,"directions":["211 ROMBAT"]}],
-    "transmixt:159": [{"route":"1","from":"07:15","to":"07:45","polls":3,"directions":["tur","1 PASARELA"]}],
-    "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:15","to":"07:00","polls":4,"directions":["Milas - Bistrita"]}]
+    "transmixt:153": [{"route":"7","from":"06:00","to":"06:15","polls":2,"directions":["110 SLATINITA","84 AUTOGARA"]},{"route":"6","from":"07:00","to":"07:00","polls":1,"directions":["211 ROMBAT"]},{"route":"7","from":"08:00","to":"08:00","polls":1,"directions":["84 AUTOGARA"]}],
+    "transmixt:154": [{"route":"3","from":"08:00","to":"08:00","polls":1,"directions":["69 SCHULLERWALD"]}],
+    "transmixt:159": [{"route":"1","from":"07:15","to":"08:00","polls":4,"directions":["tur","1 PASARELA"]}],
+    "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:15","to":"08:00","polls":5,"directions":["Milas - Bistrita","Bistrita - Milas"]}]
   }
 }
