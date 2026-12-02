@@ -5,6 +5,21 @@
       "route": "13",
       "rare": true,
       "unusual": false
+    },
+    "transmixt:65": {
+      "route": "13",
+      "rare": false,
+      "unusual": true
+    },
+    "transmixt:145": {
+      "route": "10",
+      "rare": true,
+      "unusual": false
+    },
+    "transmixt:53": {
+      "route": "3",
+      "rare": true,
+      "unusual": false
     }
   }
 }
