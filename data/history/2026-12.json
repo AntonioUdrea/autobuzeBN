@@ -53,6 +53,7 @@
     "transmixt:55": [{"route":"1","from":"06:45","to":"16:45","polls":38,"directions":["1 PASARELA","12 STEFAN CEL MARE"]}],
     "transmixt:61": [{"route":"9","from":"05:45","to":"08:30","polls":12,"directions":["141 GHINDA","84 AUTOGARA"]},{"route":"18","from":"09:00","to":"10:00","polls":5,"directions":["221 HEIDENFELD","84 AUTOGARA"]},{"route":"13","from":"12:00","to":"12:45","polls":4,"directions":["181 LOGOS","39 BIBL JUDETEANA"]},{"route":"9","from":"13:15","to":"16:45","polls":12,"directions":["141 GHINDA","84 AUTOGARA"]}],
     "transmixt:62": [{"route":"13","from":"06:30","to":"10:45","polls":17,"directions":["181 LOGOS","66 AL ODOBESCU","TUR"]},{"route":"13","from":"12:15","to":"16:45","polls":18,"directions":["66 AL ODOBESCU","TUR"]}],
+    "transmixt:63": [{"route":"5","from":"14:30","to":"15:30","polls":5,"directions":["164 TARPIULUI / 77 C R VIVU"]}],
     "transmixt:65": [{"route":"13","from":"06:45","to":"11:45","polls":21,"directions":["66 AL ODOBESCU","TUR"]}],
     "transmixt:67": [{"route":"8","from":"06:30","to":"11:00","polls":18,"directions":["84 AUTOGARA","125 SIGMIR","RETUR","TUR"]},{"route":"8","from":"12:15","to":"16:45","polls":18,"directions":["125 SIGMIR","RETUR","TUR"]}],
     "transmixt:68": [{"route":"1","from":"07:00","to":"07:45","polls":4,"directions":["12 STEFAN CEL MARE","1 PASARELA"]},{"route":"1","from":"10:45","to":"12:30","polls":8,"directions":["12 STEFAN CEL MARE","1 PASARELA"]},{"route":"1","from":"14:15","to":"16:45","polls":9,"directions":["12 STEFAN CEL MARE","1 PASARELA"]}],
@@ -63,8 +64,8 @@
     "transmixt:74": [{"route":"13","from":"13:45","to":"16:45","polls":12,"directions":["66 AL ODOBESCU","TUR"]}],
     "transmixt:75": [{"route":"1","from":"05:45","to":"16:30","polls":33,"directions":["12 STEFAN CEL MARE","1 PASARELA"]}],
     "transmixt:76": [{"route":"140 Bistrița - Ciceu Poieni","from":"06:30","to":"08:00","polls":7,"directions":["CICEU POIENI- BISTRITA"]},{"route":"140 Bistrița - Ciceu Poieni","from":"13:15","to":"14:45","polls":7,"directions":["BISTRITA- CICEU POIENI"]}],
-    "transmixt:80": [{"route":"11","from":"15:45","to":"16:01","polls":2,"directions":["141 GHINDA"]}],
-    "transmixt:82": [{"route":"11","from":"06:15","to":"06:30","polls":2,"directions":["163 TARPIULUI"]},{"route":"11","from":"07:45","to":"07:45","polls":1,"directions":["163 TARPIULUI"]},{"route":"11","from":"15:45","to":"16:45","polls":4,"directions":["77 C R VIVU"]}],
+    "transmixt:80": [{"route":"12","from":"07:15","to":"07:45","polls":3,"directions":["84 AUTOGARA / 163 TARPIULUI"]}],
+    "transmixt:82": [{"route":"12","from":"14:15","to":"14:30","polls":2,"directions":["163 TARPIULUI"]}],
     "transmixt:83": [{"route":"18","from":"08:00","to":"09:00","polls":4,"directions":["84 AUTOGARA","221 HEIDENFELD"]},{"route":"14","from":"11:00","to":"11:00","polls":1,"directions":["186 LUCIAN BLAGA"]},{"route":"16","from":"12:00","to":"12:00","polls":1,"directions":["DUS"]},{"route":"18","from":"13:30","to":"15:45","polls":8,"directions":["221 HEIDENFELD","84 AUTOGARA"]}],
     "transmixt:86": [{"route":"4","from":"07:30","to":"16:45","polls":34,"directions":["UNIREA- VIISOARA","tur"]}],
     "transmixt:88": [{"route":"2","from":"07:15","to":"08:00","polls":4,"directions":["UNIREA- VIISOARA"]}],
@@ -121,6 +122,7 @@
     "transmixt:186": [{"route":"2","from":"06:45","to":"11:15","polls":15,"directions":["107 DR SLATINITEI","1 PASARELA"]},{"route":"2","from":"12:30","to":"16:15","polls":15,"directions":["107 DR SLATINITEI","28 VIISOARA","53 AVICOLA"]}],
     "transmixt:193": [{"route":"2","from":"07:00","to":"15:00","polls":26,"directions":["107 DR SLATINITEI","1 PASARELA","28 VIISOARA","53 AVICOLA"]},{"route":"2","from":"16:15","to":"16:45","polls":3,"directions":["28 VIISOARA"]}],
     "transmixt:197": [{"route":"2","from":"06:30","to":"13:15","polls":24,"directions":["28 VIISOARA","107 DR SLATINITEI","1 PASARELA","53 AVICOLA"]},{"route":"2","from":"15:15","to":"16:45","polls":7,"directions":["28 VIISOARA","53 AVICOLA"]}],
+    "transmixt:198": [{"route":"506 Bistrița - Cușma","from":"06:30","to":"07:15","polls":4,"directions":["CUSMA- BISTRITA"]},{"route":"506 Bistrița - Cușma","from":"14:15","to":"15:00","polls":4,"directions":["BISTRITA- CUSMA"]}],
     "transmixt:199": [{"route":"502 Bistrița - Mureșenii Bârgăului","from":"06:30","to":"07:15","polls":4,"directions":["RETUR"]}],
     "transmixt:200": [{"route":"358 Bistrița - Fântânele","from":"06:30","to":"07:15","polls":4,"directions":["Fintinele - Bistrita"]},{"route":"358 Bistrița - Fântânele","from":"14:15","to":"15:15","polls":5,"directions":["Bistrita - Fintinele"]}]
   }
