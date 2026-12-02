@@ -16,5 +16,11 @@
     "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:15","to":"09:00","polls":9,"directions":["Milas - Bistrita","Bistrita - Milas"]},{"route":"364 Bistrița - Milaș","from":"14:00","to":"17:00","polls":10,"directions":["Milas - Bistrita","Bistrita - Milas"]}],
     "transmixt:172": [{"route":"136 Bistrița - Molișet","from":"13:45","to":"15:15","polls":7,"directions":["MOLISET- BECLEAN- BISTRITA"]}],
     "transmixt:177": [{"route":"2","from":"08:15","to":"11:45","polls":11,"directions":["53 AVICOLA","28 VIISOARA","52 CASA AGRONOMULUI"]},{"route":"2","from":"13:00","to":"19:15","polls":23,"directions":["28 VIISOARA","52 CASA AGRONOMULUI","107 DR SLATINITEI","53 AVICOLA"]}]
+  },
+  "2026-12-02": {
+    "ani-tour:9": [{"route":"633 Bistrița - Săsarm","from":"05:00","to":"05:00","polls":1,"directions":["Bistrita Autogara/Rodnei"]}],
+    "ani-tour:12": [{"route":"632 Năsăud - Runcu Salvei","from":"05:00","to":"05:00","polls":1,"directions":["Runcu Salvei"]}],
+    "transmixt:164": [{"route":"358 Bistrița - Fântânele","from":"05:00","to":"05:00","polls":1,"directions":["Fintinele - Bistrita"]}],
+    "transmixt:175": [{"route":"359 Bistrița - Țăgșor","from":"05:00","to":"05:00","polls":1,"directions":["Tagsor - Bistrita"]}]
   }
 }
