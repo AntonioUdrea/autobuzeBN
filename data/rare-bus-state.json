@@ -12,9 +12,9 @@
       "unusual": false
     },
     "ani-tour:13": {
-      "route": "632 Năsăud - Runcu Salvei",
+      "route": "630 Năsăud - Suplai",
       "rare": false,
-      "unusual": false
+      "unusual": true
     },
     "ani-tour:11": {
       "route": "630 Năsăud - Suplai",
@@ -37,9 +37,9 @@
       "unusual": true
     },
     "ani-tour:4": {
-      "route": "631 Năsăud - Săsarm",
+      "route": "615 Bistrița - Năsăud",
       "rare": false,
-      "unusual": true
+      "unusual": false
     }
   }
 }
