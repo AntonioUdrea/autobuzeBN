@@ -13,6 +13,13 @@
       24.29572,
       "359 Bistrița - Țăgșor",
       "Tagsor - Bistrita"
+    ],
+    [
+      "05:30",
+      46.99845,
+      24.3215,
+      "359 Bistrița - Țăgșor",
+      "Tagsor - Bistrita"
     ]
   ],
   "transmixt:164": [
@@ -27,6 +34,13 @@
       "05:15",
       47.03786,
       24.24356,
+      "358 Bistrița - Fântânele",
+      "Fintinele - Bistrita"
+    ],
+    [
+      "05:30",
+      47.01157,
+      24.30284,
       "358 Bistrița - Fântânele",
       "Fintinele - Bistrita"
     ]
@@ -45,6 +59,13 @@
       24.3251,
       "632 Năsăud - Runcu Salvei",
       "Runcu Salvei"
+    ],
+    [
+      "05:30",
+      47.31333,
+      24.3253,
+      "632 Năsăud - Runcu Salvei",
+      "Nasaud Autogara"
     ]
   ],
   "transmixt:116": [
@@ -52,6 +73,13 @@
       "05:15",
       47.21062,
       24.85761,
+      "502 Bistrița - Mureșenii Bârgăului",
+      "MURESENII BARGAULUI- BISTRITA"
+    ],
+    [
+      "05:30",
+      47.21975,
+      24.7405,
       "502 Bistrița - Mureșenii Bârgăului",
       "MURESENII BARGAULUI- BISTRITA"
     ]
@@ -63,6 +91,13 @@
       24.3427,
       "363 Bistrița - Urmeniș",
       "Urmenis - Bistrita"
+    ],
+    [
+      "05:30",
+      46.79481,
+      24.35358,
+      "363 Bistrița - Urmeniș",
+      "Urmenis - Bistrita"
     ]
   ],
   "ani-tour:9": [
@@ -71,6 +106,67 @@
       47.25695,
       24.27963,
       "633 Bistrița - Săsarm",
+      "Bistrita Autogara/Rodnei"
+    ],
+    [
+      "05:30",
+      47.28265,
+      24.41154,
+      "633 Bistrița - Săsarm",
+      "Bistrita Autogara/Rodnei"
+    ]
+  ],
+  "transmixt:70": [
+    [
+      "05:30",
+      47.13737,
+      24.50833,
+      "1",
+      "1 PASARELA"
+    ]
+  ],
+  "transmixt:168": [
+    [
+      "05:30",
+      46.91713,
+      24.49449,
+      "367 Bistrița - Pinticu",
+      "Pinticu - Bistrita"
+    ]
+  ],
+  "transmixt:109": [
+    [
+      "05:30",
+      47.07175,
+      24.61676,
+      "476 Bistrița - Budacu de Sus (via Satu Nou)",
+      "RETUR"
+    ]
+  ],
+  "transmixt:34": [
+    [
+      "05:30",
+      47.13026,
+      24.46832,
+      "3",
+      "77 C R VIVU"
+    ]
+  ],
+  "transmixt:161": [
+    [
+      "05:30",
+      46.94812,
+      24.18885,
+      "247 Beclean - Jimbor",
+      "Jimbor - Beclean"
+    ]
+  ],
+  "ani-tour:1": [
+    [
+      "05:30",
+      47.35976,
+      24.98292,
+      "808 Bistrița - Lunca Ilvei",
       "Bistrita Autogara/Rodnei"
     ]
   ]
