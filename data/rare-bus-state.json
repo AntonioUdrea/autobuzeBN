@@ -12,14 +12,14 @@
       "unusual": false
     },
     "ani-tour:13": {
-      "route": "630 Năsăud - Suplai",
+      "route": "632 Năsăud - Runcu Salvei",
       "rare": false,
-      "unusual": true
+      "unusual": false
     },
     "ani-tour:11": {
-      "route": "725 Năsăud - Telciu",
+      "route": "630 Năsăud - Suplai",
       "rare": false,
-      "unusual": true
+      "unusual": false
     },
     "transmixt:119": {
       "route": "910 Bistrița - Valea Vinului",
@@ -27,7 +27,17 @@
       "unusual": true
     },
     "ani-tour:15": {
-      "route": "632 Năsăud - Runcu Salvei",
+      "route": "725 Năsăud - Telciu",
+      "rare": false,
+      "unusual": false
+    },
+    "transmixt:118": {
+      "route": "911 Bistrița - Șanț",
+      "rare": false,
+      "unusual": true
+    },
+    "ani-tour:4": {
+      "route": "631 Năsăud - Săsarm",
       "rare": false,
       "unusual": true
     }
