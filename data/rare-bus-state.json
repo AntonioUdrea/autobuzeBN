@@ -17,7 +17,12 @@
       "unusual": true
     },
     "ani-tour:13": {
-      "route": "630 Năsăud - Suplai",
+      "route": "632 Năsăud - Runcu Salvei",
+      "rare": false,
+      "unusual": false
+    },
+    "ani-tour:4": {
+      "route": "631 Năsăud - Săsarm",
       "rare": false,
       "unusual": true
     }
