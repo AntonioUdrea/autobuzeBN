@@ -1,45 +1,4 @@
 {
-  "date": "2026-12-03",
-  "buses": {
-    "transmixt:62": {
-      "route": "13",
-      "rare": true,
-      "unusual": false
-    },
-    "transmixt:53": {
-      "route": "3",
-      "rare": true,
-      "unusual": false
-    },
-    "ani-tour:13": {
-      "route": "630 Năsăud - Suplai",
-      "rare": false,
-      "unusual": true
-    },
-    "ani-tour:11": {
-      "route": "630 Năsăud - Suplai",
-      "rare": false,
-      "unusual": false
-    },
-    "transmixt:119": {
-      "route": "910 Bistrița - Valea Vinului",
-      "rare": false,
-      "unusual": true
-    },
-    "ani-tour:15": {
-      "route": "725 Năsăud - Telciu",
-      "rare": false,
-      "unusual": false
-    },
-    "transmixt:118": {
-      "route": "911 Bistrița - Șanț",
-      "rare": false,
-      "unusual": true
-    },
-    "ani-tour:4": {
-      "route": "615 Bistrița - Năsăud",
-      "rare": false,
-      "unusual": false
-    }
-  }
+  "date": "2026-12-04",
+  "buses": {}
 }
