@@ -4,6 +4,7 @@
     "transmixt:53": [{"route":"3"}],
     "transmixt:62": [{"route":"13"}],
     "transmixt:145": [{"route":"8"}],
+    "transmixt:189": [{"route":"2","from":"06:00","to":"19:30","polls":55,"directions":["53 AVICOLA / 28 VIISOARA / 107 DR SLATINITEI / 1 PASARELA"]}],
     "transmixt:190": [{"route":"2","from":"06:00","to":"19:30","polls":55,"directions":["53 AVICOLA","28 VIISOARA","107 DR SLATINITEI","1 PASARELA"]}]
   },
   "2026-09-02": {
