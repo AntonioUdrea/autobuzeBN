@@ -20,6 +20,13 @@
       24.63284,
       "502 Bistrița - Mureșenii Bârgăului",
       "MURESENII BARGAULUI- BISTRITA"
+    ],
+    [
+      "06:15",
+      47.14106,
+      24.50624,
+      "502 Bistrița - Mureșenii Bârgăului",
+      "MURESENII BARGAULUI- BISTRITA"
     ]
   ],
   "transmixt:153": [
@@ -36,6 +43,13 @@
       24.52414,
       "7",
       "110 SLATINITA"
+    ],
+    [
+      "06:15",
+      47.1884,
+      24.51819,
+      "7",
+      "84 AUTOGARA"
     ]
   ],
   "transmixt:176": [
@@ -43,6 +57,13 @@
       "06:00",
       47.06315,
       24.67604,
+      "476 Bistrița - Budacu de Sus (via Satu Nou)",
+      "RETUR"
+    ],
+    [
+      "06:15",
+      47.10304,
+      24.61521,
       "476 Bistrița - Budacu de Sus (via Satu Nou)",
       "RETUR"
     ]
@@ -63,6 +84,40 @@
       24.53678,
       "2",
       "28 VIISOARA"
+    ],
+    [
+      "06:15",
+      47.12646,
+      24.4842,
+      "2",
+      "28 VIISOARA"
+    ]
+  ],
+  "transmixt:171": [
+    [
+      "06:15",
+      47.15709,
+      24.416,
+      "354 Bistrița - Caila",
+      "Caila - Bistrita"
+    ]
+  ],
+  "transmixt:34": [
+    [
+      "06:15",
+      47.13002,
+      24.46868,
+      "3",
+      "77 C R VIVU"
+    ]
+  ],
+  "transmixt:54": [
+    [
+      "06:15",
+      47.13808,
+      24.50098,
+      "3",
+      "77 C R VIVU"
     ]
   ]
 }
