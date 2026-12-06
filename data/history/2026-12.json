@@ -371,5 +371,8 @@
     "transmixt:176": [{"route":"476 Bistrița - Budacu de Sus (via Satu Nou)","from":"06:00","to":"08:00","polls":6,"directions":["RETUR","TUR"]},{"route":"503 Bistrița - Bistrița Bârgăului - Colibița","from":"09:30","to":"10:45","polls":6,"directions":["BISTRITA- COLIBITA"]},{"route":"503 Bistrița - Bistrița Bârgăului - Colibița","from":"17:15","to":"18:15","polls":5,"directions":["COLIBITA- BISTRITA"]}],
     "transmixt:177": [{"route":"2","from":"06:00","to":"21:30","polls":50,"directions":["28 VIISOARA","52 CASA AGRONOMULUI","53 AVICOLA","107 DR SLATINITEI"]}],
     "transmixt:194": [{"route":"2","from":"06:30","to":"19:15","polls":40,"directions":["28 VIISOARA","107 DR SLATINITEI","52 CASA AGRONOMULUI","53 AVICOLA","1 PASARELA"]}]
+  },
+  "2026-12-06": {
+    "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:00","to":"06:00","polls":1,"directions":["Milas - Bistrita"]}]
   }
 }
