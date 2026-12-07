@@ -420,6 +420,7 @@
     "transmixt:28": [{"route":"10","from":"06:00","to":"08:30","polls":11,"directions":["84 AUTOGARA","232 SARATA"]},{"route":"10","from":"10:00","to":"10:45","polls":4,"directions":["232 SARATA","84 AUTOGARA"]},{"route":"10","from":"12:15","to":"18:45","polls":25,"directions":["232 SARATA","84 AUTOGARA"]}],
     "transmixt:34": [{"route":"3","from":"06:15","to":"16:15","polls":35,"directions":["77 C R VIVU","69 SCHULLERWALD"]},{"route":"3","from":"18:00","to":"22:15","polls":17,"directions":["77 C R VIVU","69 SCHULLERWALD"]}],
     "transmixt:37": [{"route":"18","from":"07:30","to":"19:30","polls":45,"directions":["84 AUTOGARA","221 HEIDENFELD"]}],
+    "transmixt:41": [{"route":"13","from":"06:00","to":"11:45","polls":24,"directions":["181 LOGOS / 66 AL ODOBESCU / TUR"]},{"route":"13","from":"13:00","to":"21:00","polls":33,"directions":["TUR / 66 AL ODOBESCU / 181 LOGOS"]}],
     "transmixt:42": [{"route":"2","from":"13:00","to":"14:30","polls":7,"directions":["28 VIISOARA","107 DR SLATINITEI","1 PASARELA"]}],
     "transmixt:47": [{"route":"7","from":"06:15","to":"08:30","polls":9,"directions":["110 SLATINITA","84 AUTOGARA"]},{"route":"13","from":"11:15","to":"11:45","polls":3,"directions":["39 BIBL JUDETEANA","181 LOGOS"]},{"route":"7","from":"12:15","to":"17:00","polls":16,"directions":["110 SLATINITA","84 AUTOGARA"]},{"route":"7","from":"19:30","to":"20:30","polls":5,"directions":["110 SLATINITA","84 AUTOGARA"]}],
     "transmixt:49": [{"route":"13","from":"06:15","to":"18:00","polls":45,"directions":["181 LOGOS","66 AL ODOBESCU","TUR"]}],
