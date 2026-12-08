@@ -1,25 +1,4 @@
 {
-  "date": "2026-12-07",
-  "buses": {
-    "transmixt:53": {
-      "route": "3",
-      "rare": true,
-      "unusual": false
-    },
-    "transmixt:62": {
-      "route": "13",
-      "rare": true,
-      "unusual": false
-    },
-    "transmixt:42": {
-      "route": "2",
-      "rare": false,
-      "unusual": true
-    },
-    "transmixt:123": {
-      "route": "502 Bistrița - Mureșenii Bârgăului",
-      "rare": true,
-      "unusual": false
-    }
-  }
+  "date": "2026-12-08",
+  "buses": {}
 }
