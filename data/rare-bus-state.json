@@ -20,6 +20,16 @@
       "route": "470 Bistrița - Posmuș",
       "rare": false,
       "unusual": true
+    },
+    "transmixt:42": {
+      "route": "2",
+      "rare": false,
+      "unusual": true
+    },
+    "transmixt:62": {
+      "route": "3",
+      "rare": true,
+      "unusual": false
     }
   }
 }
