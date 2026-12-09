@@ -55,6 +55,15 @@ input[type=date]:focus-visible,input[type=time]:focus-visible,input[type=number]
 .tdirs,.twarn{grid-column:1/-1}
 .twarn:empty{display:none}
 .note.err{color:var(--bad)}
+.arow td{vertical-align:middle}
+.arow td.sel{width:1.6rem}
+.arow.sel{background:var(--chip)}
+.arow .btns{display:flex;gap:.3rem;white-space:nowrap}
+.arow .btns button{padding:.2rem .55rem;font-size:.85rem}
+button.danger{color:var(--bad);border-color:var(--bad)}
+.abar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.75rem}
+.abar input,.abar select{width:auto;flex:1;min-width:9rem}
+.dim{color:var(--mute)}
 @media(max-width:560px){.trip{grid-template-columns:1fr 1fr}.trip>[data-f=route]{grid-column:1/-1}.trip.thead{display:none}}
 </style>
 </head>
@@ -62,7 +71,7 @@ input[type=date]:focus-visible,input[type=time]:focus-visible,input[type=number]
 <header>
   <div class="bar">
     <h1>Vehicle manager</h1>
-    <div class="tabs"><button type="button" id="tabV" class="tab on">Vehicles</button><button type="button" id="tabH" class="tab">History records</button></div>
+    <div class="tabs"><button type="button" id="tabV" class="tab on">Vehicles</button><button type="button" id="tabH" class="tab">History records</button><button type="button" id="tabA" class="tab">All records</button></div>
   </div>
   <div class="bar">
     <span id="status">Loading…</span>
@@ -155,6 +164,29 @@ input[type=date]:focus-visible,input[type=time]:focus-visible,input[type=number]
   </section>
   <datalist id="hRoutes"></datalist>
   <datalist id="hDirs"></datalist>
+</main>
+
+<main id="aMain" hidden style="grid-template-columns:1fr">
+  <section>
+    <div class="listhead"><h2 id="aTitle" style="margin:0">All history records</h2><span id="aCount" class="hint"></span></div>
+    <div class="abar">
+      <input type="search" id="aQ" placeholder="Search date, operator, ID, plate, model, route or direction">
+      <select id="aMonth" aria-label="Month"></select>
+      <button type="button" id="aReload" title="Re-read all records and drop unsaved changes">Reload</button>
+    </div>
+    <div class="abar">
+      <button type="button" id="aDelSel" class="danger" disabled>Delete selected</button>
+      <button type="button" class="primary" id="aGhBtn" disabled>Commit history to GitHub</button>
+    </div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th><input type="checkbox" id="aAll" aria-label="Select all shown"></th><th>Date</th><th>Vehicle</th><th>Trips</th><th></th></tr></thead>
+        <tbody id="aRows"></tbody>
+      </table>
+    </div>
+    <div class="actions"><button type="button" id="aMore" hidden>Show more</button></div>
+    <div class="hint">Edit opens the record in the History tab. Delete only stages the removal; nothing is written until you commit.</div>
+  </section>
 </main>
 
 <dialog id="dlg">
@@ -384,14 +416,17 @@ $('#ghBtn').onclick = async () => {
 };
 
 /* ---------- tabs ---------- */
-function showTab(hist) {
-  $('#vMain').hidden = hist; $('#hMain').hidden = !hist;
-  $('#tabV').classList.toggle('on', !hist); $('#tabH').classList.toggle('on', hist);
-  ['openBtn', 'dlBtn', 'ghBtn'].forEach(id => $('#' + id).hidden = hist);
-  if (hist) histEnter();
+function showTab(tab) {
+  if (tab === true) tab = 'h'; else if (tab === false) tab = 'v';
+  $('#vMain').hidden = tab !== 'v'; $('#hMain').hidden = tab !== 'h'; $('#aMain').hidden = tab !== 'a';
+  $('#tabV').classList.toggle('on', tab === 'v'); $('#tabH').classList.toggle('on', tab === 'h'); $('#tabA').classList.toggle('on', tab === 'a');
+  ['openBtn', 'dlBtn', 'ghBtn'].forEach(id => $('#' + id).hidden = tab !== 'v');
+  if (tab === 'h') histEnter();
+  if (tab === 'a') recEnter();
 }
-$('#tabV').onclick = () => showTab(false);
-$('#tabH').onclick = () => showTab(true);
+$('#tabV').onclick = () => showTab('v');
+$('#tabH').onclick = () => { if (discardOk()) showTab('h'); };
+$('#tabA').onclick = () => { if (discardOk()) showTab('a'); };
 
 /* ---------- history records ---------- */
 const HIST = { months: new Map(), changes: new Map(), key: null, rows: [], date: '', dirty: false };
@@ -507,6 +542,7 @@ function histVehiclesChanged() { if (!$('#hMain').hidden) { updateRouteList(); r
 function histRefreshAll() {
   updateRouteList(); renderHVehicles(); renderDayList(); updateHistButtons();
   if (!HIST.dirty) selectVeh(HIST.key);
+  if (!$('#aMain').hidden) renderRecords();
 }
 
 /* ----- rendering ----- */
@@ -597,6 +633,7 @@ function updateHistButtons() {
   const n = HIST.changes.size;
   $('#hGhBtn').disabled = !n;
   $('#hGhBtn').textContent = n ? `Commit history to GitHub (${n})` : 'Commit history to GitHub';
+  $('#aGhBtn').disabled = !n; $('#aGhBtn').textContent = $('#hGhBtn').textContent;
 }
 
 /* ----- editing ----- */
@@ -696,6 +733,110 @@ $('#hGhBtn').onclick = async () => {
   } catch (e) { status(e.message, 'err'); }
   histRefreshAll();
 };
+
+/* ---------- all records ---------- */
+const REC = { loaded: false, loading: false, limit: 200, sel: new Set() };
+const recId = (date, key) => date + '|' + key;
+const ghReady = () => { const c = readCfg(); return c.Owner && c.Repo && c.Token ? c : null; };
+async function recFetchJson(path) {   // GitHub first when a token is set (the site may lag behind), else the site
+  const c = ghReady();
+  if (c) { try { const f = await ghRead(c, path); return f ? JSON.parse(f.text) : {}; } catch (e) {} }
+  try { const r = await fetch(path, { cache: 'no-store' }); if (r.ok) return await r.json(); if (r.status === 404) return {}; } catch (e) {}
+  return null;
+}
+async function recLoad() {
+  if (REC.loading) return;
+  REC.loading = true; status('Loading all history…');
+  const idx = await recFetchJson(`${histDir()}/index.json`);
+  const months = new Set(idx && Array.isArray(idx.months) ? idx.months : []);
+  HIST.months.forEach((_, m) => months.add(m));
+  let failed = idx === null ? [`${histDir()}/index.json`] : [], n = 0;
+  for (const m of [...months].sort()) {
+    if (!HIST.months.has(m)) {
+      const obj = await recFetchJson(`${histDir()}/${m}.json`);
+      if (obj === null) failed.push(`${m}.json`); else HIST.months.set(m, obj);
+    }
+    status(`Loading history… ${++n}/${months.size}`);
+  }
+  REC.loaded = true; REC.loading = false;
+  if (failed.length) status(`Couldn’t read ${failed.join(', ')}. Those records may be missing; check the history folder in Settings.`, 'err');
+  else status(`Loaded ${months.size} month${months.size === 1 ? '' : 's'} of history.`, 'ok');
+  renderRecords();
+}
+function recEnter() { renderRecords(); if (!REC.loaded) recLoad(); }
+function recAll() {
+  const out = [];
+  HIST.months.forEach(mo => Object.entries(mo).forEach(([date, day]) => Object.entries(day).forEach(([key, stints]) => out.push({ date, key, stints }))));
+  return out.sort((a, b) => b.date.localeCompare(a.date) || keyCmp(a.key, b.key));
+}
+const recText = r => (r.date + ' ' + vehLabel(r.key) + ' ' + r.stints.map(s => `${s.route || ''} ${(s.directions || []).join(' ')}`).join(' ')).toLowerCase();
+function renderRecords() {
+  const sel = $('#aMonth'), keep = sel.value, months = [...HIST.months.keys()].sort().reverse();
+  sel.innerHTML = '<option value="">All months</option>' + months.map(m => `<option>${m}</option>`).join('');
+  if (months.includes(keep)) sel.value = keep;
+  const q = $('#aQ').value.trim().toLowerCase(), m = sel.value, all = recAll();
+  const rows = all.filter(r => (!m || r.date.startsWith(m)) && (!q || recText(r).includes(q)));
+  const shown = rows.slice(0, REC.limit);
+  const live = new Set(all.map(r => recId(r.date, r.key)));
+  REC.sel.forEach(id => { if (!live.has(id)) REC.sel.delete(id); });
+  $('#aRows').innerHTML = shown.map(r => {
+    const id = recId(r.date, r.key), on = REC.sel.has(id);
+    const trips = r.stints.map(s => `${esc(s.from || '?')}–${esc(s.to || '?')} ${esc(s.route || '')}${s.polls != null ? ` <span class="dim">· ${esc(s.polls)} polls</span>` : ''}${(s.directions || []).length ? ` <span class="dim">· ${esc(s.directions.join(', '))}</span>` : ''}`).join('<br>');
+    return `<tr class="arow ${HIST.changes.has(id) ? 'changed' : ''} ${on ? 'sel' : ''}" data-date="${esc(r.date)}" data-key="${esc(r.key)}">
+      <td class="sel"><input type="checkbox" class="rsel" aria-label="Select" ${on ? 'checked' : ''}></td>
+      <td class="id">${esc(r.date)}</td><td>${esc(vehLabel(r.key))}</td><td class="routes">${trips}</td>
+      <td><div class="btns"><button type="button" data-act="edit">Edit</button><button type="button" data-act="del" class="danger">Delete</button></div></td></tr>`;
+  }).join('') || `<tr><td colspan="5" class="hint">${REC.loading ? 'Loading…' : 'No records match.'}</td></tr>`;
+  $('#aCount').textContent = `${rows.length} of ${all.length} records`;
+  $('#aMore').hidden = rows.length <= shown.length;
+  $('#aMore').textContent = `Show more (${rows.length - shown.length} left)`;
+  $('#aAll').checked = !!shown.length && shown.every(r => REC.sel.has(recId(r.date, r.key)));
+  $('#aDelSel').disabled = !REC.sel.size;
+  $('#aDelSel').textContent = REC.sel.size ? `Delete selected (${REC.sel.size})` : 'Delete selected';
+  updateHistButtons();
+}
+function recDelete(ids) {
+  ids.forEach(id => { const [date, key] = id.split('|'); stage(date, key, null); REC.sel.delete(id); });
+  updateHistButtons(); renderRecords();
+  status(`Deleted ${ids.length} record${ids.length > 1 ? 's' : ''} (unsaved) · ${HIST.changes.size} unsaved change${HIST.changes.size > 1 ? 's' : ''}`, 'ok');
+}
+async function recEdit(date, key) {
+  $('#hDate').value = date;
+  showTab('h');
+  await histLoadDay();
+  selectVeh(key); renderHVehicles();
+}
+$('#aQ').oninput = $('#aMonth').onchange = () => { REC.limit = 200; renderRecords(); };
+$('#aMore').onclick = () => { REC.limit += 200; renderRecords(); };
+$('#aReload').onclick = () => {
+  if (HIST.changes.size && !confirm('Reloading drops your unsaved changes. Continue?')) return;
+  HIST.months.clear(); HIST.changes.clear(); REC.sel.clear(); REC.loaded = false;
+  updateHistButtons(); renderRecords(); recLoad();
+};
+$('#aAll').onchange = e => {
+  document.querySelectorAll('#aRows tr.arow').forEach(tr => {
+    const id = recId(tr.dataset.date, tr.dataset.key);
+    e.target.checked ? REC.sel.add(id) : REC.sel.delete(id);
+  });
+  renderRecords();
+};
+$('#aRows').addEventListener('change', e => {
+  if (!e.target.classList.contains('rsel')) return;
+  const tr = e.target.closest('tr'), id = recId(tr.dataset.date, tr.dataset.key);
+  e.target.checked ? REC.sel.add(id) : REC.sel.delete(id);
+  renderRecords();
+});
+$('#aRows').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const tr = b.closest('tr'), date = tr.dataset.date, key = tr.dataset.key;
+  if (b.dataset.act === 'edit') recEdit(date, key);
+  else if (b.dataset.act === 'del' && confirm(`Delete all records of ${vehLabel(key)} on ${date}?`)) recDelete([recId(date, key)]);
+});
+$('#aDelSel').onclick = () => {
+  const ids = [...REC.sel];
+  if (ids.length && confirm(`Delete ${ids.length} selected record${ids.length > 1 ? 's' : ''}?`)) recDelete(ids);
+};
+$('#aGhBtn').onclick = () => $('#hGhBtn').click();
 
 window.addEventListener('beforeunload', e => { if (changes.size || HIST.changes.size) { e.preventDefault(); e.returnValue = ''; } });
 renderAll(); renderList(); autoLoad();
