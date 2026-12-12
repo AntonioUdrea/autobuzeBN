@@ -13,6 +13,13 @@
       24.60545,
       "502 Bistrița - Mureșenii Bârgăului",
       "MURESENII BARGAULUI- BISTRITA"
+    ],
+    [
+      "06:15",
+      47.14248,
+      24.50427,
+      "502 Bistrița - Mureșenii Bârgăului",
+      "MURESENII BARGAULUI- BISTRITA"
     ]
   ],
   "transmixt:71": [
@@ -20,6 +27,13 @@
       "06:00",
       47.13029,
       24.46814,
+      "3",
+      "77 C R VIVU"
+    ],
+    [
+      "06:15",
+      47.13919,
+      24.50717,
       "3",
       "77 C R VIVU"
     ]
@@ -31,6 +45,76 @@
       24.53769,
       "2",
       "28 VIISOARA"
+    ],
+    [
+      "06:15",
+      47.14056,
+      24.50533,
+      "2",
+      "28 VIISOARA"
+    ]
+  ],
+  "transmixt:124": [
+    [
+      "06:15",
+      47.00496,
+      24.59831,
+      "493 Bistrița - Gledin",
+      "GLEDIN- BISTRITA"
+    ]
+  ],
+  "transmixt:171": [
+    [
+      "06:15",
+      47.16118,
+      24.4031,
+      "354 Bistrița - Caila",
+      "Caila - Bistrita"
+    ]
+  ],
+  "transmixt:193": [
+    [
+      "06:15",
+      47.12636,
+      24.48842,
+      "2",
+      "53 AVICOLA"
+    ]
+  ],
+  "transmixt:110": [
+    [
+      "06:15",
+      47.0618,
+      24.64584,
+      "476 Bistrița - Budacu de Sus (via Satu Nou)",
+      "RETUR"
+    ]
+  ],
+  "transmixt:54": [
+    [
+      "06:15",
+      47.12986,
+      24.46862,
+      "3",
+      "77 C R VIVU"
+    ]
+  ],
+  "transmixt:169": [
+    [
+      "06:15",
+      46.82608,
+      24.44047,
+      "364 Bistrița - Milaș",
+      "Milas - Bistrita"
+    ]
+  ],
+  "transmixt:157": [
+    [
+      "06:15",
+      47.1387,
+      24.49653,
+      "1",
+      "tur"
     ]
   ]
 }
