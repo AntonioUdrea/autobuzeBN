@@ -933,5 +933,8 @@
     "transmixt:198": [{"route":"506 Bistrița - Cușma","from":"06:30","to":"07:15","polls":4,"directions":["CUSMA- BISTRITA"]},{"route":"506 Bistrița - Cușma","from":"14:15","to":"15:00","polls":4,"directions":["BISTRITA- CUSMA"]}],
     "transmixt:199": [{"route":"502 Bistrița - Mureșenii Bârgăului","from":"06:30","to":"07:00","polls":2,"directions":["RETUR"]},{"route":"503 Bistrița - Bistrița Bârgăului - Colibița","from":"19:30","to":"20:30","polls":5,"directions":["BISTRITA- BISTRITA BARGAULUI"]}],
     "transmixt:200": [{"route":"358 Bistrița - Fântânele","from":"06:15","to":"07:15","polls":5,"directions":["Fintinele - Bistrita"]},{"route":"358 Bistrița - Fântânele","from":"14:30","to":"15:15","polls":4,"directions":["Bistrita - Fintinele"]}]
+  },
+  "2026-12-12": {
+    "transmixt:114": [{"route":"502 Bistrița - Mureșenii Bârgăului","from":"05:45","to":"05:45","polls":1,"directions":["MURESENII BARGAULUI- BISTRITA"]}]
   }
 }
