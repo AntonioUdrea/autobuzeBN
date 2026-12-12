@@ -41,6 +41,13 @@
       24.67754,
       "502 Bistrița - Mureșenii Bârgăului",
       "BISTRITA- MURESENII BARGAULUI"
+    ],
+    [
+      "08:00",
+      47.22943,
+      24.804,
+      "502 Bistrița - Mureșenii Bârgăului",
+      "BISTRITA- MURESENII BARGAULUI"
     ]
   ],
   "transmixt:71": [
@@ -99,6 +106,13 @@
       24.4792,
       "3",
       "69 SCHULLERWALD"
+    ],
+    [
+      "08:00",
+      47.13024,
+      24.46797,
+      "3",
+      "77 C R VIVU"
     ]
   ],
   "transmixt:186": [
@@ -157,6 +171,13 @@
       24.47364,
       "2",
       "28 VIISOARA"
+    ],
+    [
+      "08:00",
+      47.10252,
+      24.44732,
+      "2",
+      "52 CASA AGRONOMULUI"
     ]
   ],
   "transmixt:124": [
@@ -201,6 +222,13 @@
       24.52037,
       "493 Bistrița - Gledin",
       "BISTRITA- GLEDIN"
+    ],
+    [
+      "08:00",
+      46.97684,
+      24.63978,
+      "493 Bistrița - Gledin",
+      "BISTRITA- GLEDIN"
     ]
   ],
   "transmixt:171": [
@@ -217,6 +245,13 @@
       24.47153,
       "354 Bistrița - Caila",
       "Caila - Bistrita"
+    ],
+    [
+      "08:00",
+      47.13283,
+      24.48585,
+      "354 Bistrița - Caila",
+      "Bistrita - Caila"
     ]
   ],
   "transmixt:193": [
@@ -261,6 +296,13 @@
       24.50996,
       "2",
       "53 AVICOLA"
+    ],
+    [
+      "08:00",
+      47.17377,
+      24.53691,
+      "2",
+      "28 VIISOARA"
     ]
   ],
   "transmixt:110": [
@@ -296,6 +338,13 @@
       "07:45",
       47.12836,
       24.52085,
+      "476 Bistrița - Budacu de Sus (via Satu Nou)",
+      "TUR"
+    ],
+    [
+      "08:00",
+      47.062,
+      24.64417,
       "476 Bistrița - Budacu de Sus (via Satu Nou)",
       "TUR"
     ]
@@ -349,6 +398,13 @@
       24.50488,
       "3",
       "69 SCHULLERWALD"
+    ],
+    [
+      "08:00",
+      47.12973,
+      24.48198,
+      "3",
+      "69 SCHULLERWALD"
     ]
   ],
   "transmixt:169": [
@@ -386,6 +442,13 @@
       24.49057,
       "364 Bistrița - Milaș",
       "Milas - Bistrita"
+    ],
+    [
+      "08:00",
+      47.12683,
+      24.48156,
+      "364 Bistrița - Milaș",
+      "Bistrita - Milas"
     ]
   ],
   "transmixt:157": [
@@ -437,6 +500,13 @@
       24.47875,
       "1",
       "1 PASARELA"
+    ],
+    [
+      "08:00",
+      47.11734,
+      24.46773,
+      "1",
+      "tur"
     ]
   ],
   "transmixt:73": [
@@ -472,6 +542,13 @@
       "07:45",
       47.10629,
       24.45247,
+      "2",
+      "107 DR SLATINITEI"
+    ],
+    [
+      "08:00",
+      47.13939,
+      24.50232,
       "2",
       "107 DR SLATINITEI"
     ]
@@ -518,6 +595,13 @@
       24.50847,
       "1",
       "1 PASARELA"
+    ],
+    [
+      "08:00",
+      47.1317,
+      24.48882,
+      "1",
+      "1 PASARELA"
     ]
   ],
   "transmixt:189": [
@@ -555,6 +639,13 @@
       24.51791,
       "2",
       "28 VIISOARA"
+    ],
+    [
+      "08:00",
+      47.1215,
+      24.47389,
+      "2",
+      "28 VIISOARA"
     ]
   ],
   "transmixt:70": [
@@ -578,6 +669,13 @@
       24.47235,
       "1",
       "tur"
+    ],
+    [
+      "08:00",
+      47.13795,
+      24.51019,
+      "1",
+      "tur"
     ]
   ],
   "transmixt:66": [
@@ -594,6 +692,13 @@
       24.50639,
       "13",
       "181 LOGOS"
+    ],
+    [
+      "08:00",
+      47.14755,
+      24.4833,
+      "13",
+      "39 BIBL JUDETEANA"
     ]
   ],
   "transmixt:88": [
@@ -679,6 +784,13 @@
       24.5096,
       "615 Bistrița - Năsăud",
       "Bistrita Autogara/Rodnei"
+    ],
+    [
+      "08:00",
+      47.133,
+      24.48612,
+      "615 Bistrița - Năsăud",
+      "Nasaud Autogara"
     ]
   ],
   "transmixt:166": [
@@ -686,6 +798,13 @@
       "07:30",
       47.13188,
       24.48461,
+      "387 Bistrița - Silivașu de Câmpie",
+      "Bistrita - Silivasu de Campie"
+    ],
+    [
+      "08:00",
+      47.04712,
+      24.33036,
       "387 Bistrița - Silivașu de Câmpie",
       "Bistrita - Silivasu de Campie"
     ]
@@ -697,6 +816,15 @@
       24.49966,
       "13",
       "39 BIBL JUDETEANA"
+    ]
+  ],
+  "transmixt:89": [
+    [
+      "08:00",
+      47.16256,
+      24.53047,
+      "4",
+      "UNIREA- VIISOARA"
     ]
   ]
 }
