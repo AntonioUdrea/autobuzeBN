@@ -48,6 +48,13 @@
       24.804,
       "502 Bistrița - Mureșenii Bârgăului",
       "BISTRITA- MURESENII BARGAULUI"
+    ],
+    [
+      "08:30",
+      47.22265,
+      24.75246,
+      "502 Bistrița - Mureșenii Bârgăului",
+      "MURESENII BARGAULUI- BISTRITA"
     ]
   ],
   "transmixt:71": [
@@ -120,6 +127,13 @@
       24.50619,
       "3",
       "77 C R VIVU"
+    ],
+    [
+      "08:30",
+      47.13376,
+      24.50506,
+      "3",
+      "69 SCHULLERWALD"
     ]
   ],
   "transmixt:186": [
@@ -192,6 +206,13 @@
       24.49313,
       "2",
       "52 CASA AGRONOMULUI"
+    ],
+    [
+      "08:30",
+      47.15315,
+      24.52066,
+      "2",
+      "52 CASA AGRONOMULUI"
     ]
   ],
   "transmixt:124": [
@@ -243,6 +264,13 @@
       24.63978,
       "493 Bistrița - Gledin",
       "BISTRITA- GLEDIN"
+    ],
+    [
+      "08:30",
+      46.95707,
+      24.70617,
+      "493 Bistrița - Gledin",
+      "GLEDIN- BISTRITA"
     ]
   ],
   "transmixt:171": [
@@ -271,6 +299,13 @@
       "08:15",
       47.13271,
       24.42689,
+      "354 Bistrița - Caila",
+      "Bistrita - Caila"
+    ],
+    [
+      "08:30",
+      47.1666,
+      24.3587,
       "354 Bistrița - Caila",
       "Bistrita - Caila"
     ]
@@ -329,6 +364,13 @@
       "08:15",
       47.13616,
       24.49817,
+      "2",
+      "28 VIISOARA"
+    ],
+    [
+      "08:30",
+      47.11555,
+      24.46603,
       "2",
       "28 VIISOARA"
     ]
@@ -440,6 +482,13 @@
       24.46866,
       "3",
       "77 C R VIVU"
+    ],
+    [
+      "08:30",
+      47.13726,
+      24.50377,
+      "3",
+      "77 C R VIVU"
     ]
   ],
   "transmixt:169": [
@@ -489,6 +538,13 @@
       "08:15",
       47.04519,
       24.41815,
+      "364 Bistrița - Milaș",
+      "Bistrita - Milas"
+    ],
+    [
+      "08:30",
+      46.95665,
+      24.44271,
       "364 Bistrița - Milaș",
       "Bistrita - Milas"
     ]
@@ -556,6 +612,13 @@
       24.50282,
       "1",
       "tur"
+    ],
+    [
+      "08:30",
+      47.13793,
+      24.50692,
+      "1",
+      "1 PASARELA"
     ]
   ],
   "transmixt:73": [
@@ -600,6 +663,13 @@
       24.50232,
       "2",
       "107 DR SLATINITEI"
+    ],
+    [
+      "08:30",
+      47.15073,
+      24.5178,
+      "2",
+      "28 VIISOARA"
     ]
   ],
   "transmixt:159": [
@@ -658,6 +728,13 @@
       24.46777,
       "1",
       "tur"
+    ],
+    [
+      "08:30",
+      47.13048,
+      24.491,
+      "1",
+      "tur"
     ]
   ],
   "transmixt:189": [
@@ -707,6 +784,13 @@
       "08:15",
       47.09873,
       24.44244,
+      "2",
+      "107 DR SLATINITEI"
+    ],
+    [
+      "08:30",
+      47.12511,
+      24.48172,
       "2",
       "107 DR SLATINITEI"
     ]
@@ -792,6 +876,13 @@
       24.46227,
       "4",
       "UNIREA- VIISOARA"
+    ],
+    [
+      "08:30",
+      47.16215,
+      24.53019,
+      "4",
+      "UNIREA- VIISOARA"
     ]
   ],
   "transmixt:95": [
@@ -845,6 +936,13 @@
       24.47998,
       "3",
       "77 C R VIVU"
+    ],
+    [
+      "08:30",
+      47.12388,
+      24.47626,
+      "3",
+      "69 SCHULLERWALD"
     ]
   ],
   "ani-tour:4": [
@@ -905,6 +1003,13 @@
       24.36071,
       "387 Bistrița - Silivașu de Câmpie",
       "Bistrita - Silivasu de Campie"
+    ],
+    [
+      "08:30",
+      46.85702,
+      24.31113,
+      "387 Bistrița - Silivașu de Câmpie",
+      "Bistrita - Silivasu de Campie"
     ]
   ],
   "transmixt:149": [
@@ -921,6 +1026,13 @@
       24.49331,
       "13",
       "174 CARTIER RAAL"
+    ],
+    [
+      "08:30",
+      47.1095,
+      24.49974,
+      "13",
+      "39 BIBL JUDETEANA"
     ]
   ],
   "transmixt:89": [
@@ -937,6 +1049,13 @@
       24.48779,
       "4",
       "UNIREA- VIISOARA"
+    ],
+    [
+      "08:30",
+      47.09912,
+      24.44271,
+      "4",
+      "tur"
     ]
   ]
 }
