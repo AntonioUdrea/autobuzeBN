@@ -97,6 +97,13 @@
       24.4653,
       "364 Bistrița - Milaș",
       "Milas - Bistrita"
+    ],
+    [
+      "16:00",
+      47.13203,
+      24.48508,
+      "364 Bistrița - Milaș",
+      "Bistrita - Milas"
     ]
   ],
   "transmixt:95": [
@@ -232,6 +239,13 @@
       24.49965,
       "4",
       "tur"
+    ],
+    [
+      "16:00",
+      47.15925,
+      24.52744,
+      "4",
+      "UNIREA- VIISOARA"
     ]
   ],
   "transmixt:92": [
@@ -714,6 +728,13 @@
       24.50019,
       "615 Bistrița - Năsăud",
       "Nasaud Autogara"
+    ],
+    [
+      "16:00",
+      47.24749,
+      24.42802,
+      "615 Bistrița - Năsăud",
+      "Nasaud Autogara"
     ]
   ],
   "transmixt:159": [
@@ -947,6 +968,13 @@
       24.50021,
       "1",
       "tur"
+    ],
+    [
+      "16:00",
+      47.13778,
+      24.50733,
+      "1",
+      "1 PASARELA"
     ]
   ],
   "transmixt:93": [
@@ -1096,6 +1124,13 @@
       24.49321,
       "4",
       "UNIREA- VIISOARA"
+    ],
+    [
+      "16:00",
+      47.09809,
+      24.44146,
+      "4",
+      "tur"
     ]
   ],
   "transmixt:149": [
@@ -1415,6 +1450,13 @@
       24.46985,
       "3",
       "69 SCHULLERWALD"
+    ],
+    [
+      "16:00",
+      47.12945,
+      24.46883,
+      "3",
+      "77 C R VIVU"
     ]
   ],
   "transmixt:73": [
@@ -1583,6 +1625,13 @@
       "15:45",
       47.14026,
       24.50396,
+      "2",
+      "28 VIISOARA"
+    ],
+    [
+      "16:00",
+      47.11267,
+      24.46092,
       "2",
       "28 VIISOARA"
     ]
@@ -1755,6 +1804,13 @@
       24.49626,
       "2",
       "107 DR SLATINITEI"
+    ],
+    [
+      "16:00",
+      47.17166,
+      24.52741,
+      "2",
+      "28 VIISOARA"
     ]
   ],
   "transmixt:154": [
@@ -2246,6 +2302,13 @@
       24.7421,
       "503 Bistrița - Bistrița Bârgăului - Colibița",
       "BISTRITA- COLIBITA"
+    ],
+    [
+      "16:00",
+      47.13317,
+      24.48633,
+      "476 Bistrița - Budacu de Sus (via Satu Nou)",
+      "TUR"
     ]
   ],
   "transmixt:151": [
@@ -2476,6 +2539,13 @@
       "15:30",
       47.13203,
       24.48467,
+      "358 Bistrița - Fântânele",
+      "Bistrita - Fintinele"
+    ],
+    [
+      "16:00",
+      47.04425,
+      24.33228,
       "358 Bistrița - Fântânele",
       "Bistrita - Fintinele"
     ]
