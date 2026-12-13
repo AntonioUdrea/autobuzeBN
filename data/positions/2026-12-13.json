@@ -43,6 +43,13 @@
       24.46528,
       "4",
       "UNIREA- VIISOARA"
+    ],
+    [
+      "07:45",
+      47.13486,
+      24.5001,
+      "4",
+      "tur"
     ]
   ],
   "transmixt:92": [
@@ -98,6 +105,22 @@
       24.46806,
       "615 Bistrița - Năsăud",
       "Bistrita Autogara/Rodnei"
+    ],
+    [
+      "07:45",
+      47.14691,
+      24.5132,
+      "615 Bistrița - Năsăud",
+      "Bistrita Autogara/Rodnei"
+    ]
+  ],
+  "transmixt:159": [
+    [
+      "07:45",
+      47.14222,
+      24.50141,
+      "1",
+      "tur"
     ]
   ]
 }
