@@ -6,6 +6,13 @@
       24.22841,
       "633 Bistrița - Săsarm",
       "Bistrita Autogara/Rodnei"
+    ],
+    [
+      "05:15",
+      47.26599,
+      24.29652,
+      "633 Bistrița - Săsarm",
+      "Bistrita Autogara/Rodnei"
     ]
   ],
   "ani-tour:12": [
@@ -15,6 +22,49 @@
       24.38909,
       "632 Năsăud - Runcu Salvei",
       "Runcu Salvei"
+    ],
+    [
+      "05:15",
+      47.31795,
+      24.32506,
+      "632 Năsăud - Runcu Salvei",
+      "Runcu Salvei"
+    ]
+  ],
+  "transmixt:122": [
+    [
+      "05:15",
+      47.21484,
+      24.84623,
+      "502 Bistrița - Mureșenii Bârgăului",
+      "MURESENII BARGAULUI- BISTRITA"
+    ]
+  ],
+  "transmixt:164": [
+    [
+      "05:15",
+      47.02379,
+      24.25899,
+      "358 Bistrița - Fântânele",
+      "Fintinele - Bistrita"
+    ]
+  ],
+  "transmixt:167": [
+    [
+      "05:15",
+      46.76277,
+      24.37886,
+      "363 Bistrița - Urmeniș",
+      "Urmenis - Bistrita"
+    ]
+  ],
+  "transmixt:103": [
+    [
+      "05:15",
+      47.35125,
+      24.06053,
+      "142 Bistrița - Breaza",
+      "BREAZA- BISTRITA"
     ]
   ]
 }
