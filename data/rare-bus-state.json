@@ -2,7 +2,7 @@
   "date": "2026-12-14",
   "buses": {
     "transmixt:145": {
-      "route": "12",
+      "route": "8",
       "rare": true,
       "unusual": false
     },
@@ -12,6 +12,11 @@
       "unusual": false
     },
     "transmixt:156": {
+      "route": "1",
+      "rare": false,
+      "unusual": true
+    },
+    "transmixt:72": {
       "route": "1",
       "rare": false,
       "unusual": true
