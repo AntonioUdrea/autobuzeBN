@@ -13,6 +13,13 @@
       24.3221,
       "358 Bistrița - Fântânele",
       "Fintinele - Bistrita"
+    ],
+    [
+      "06:15",
+      47.13194,
+      24.48476,
+      "358 Bistrița - Fântânele",
+      "Bistrita - Fintinele"
     ]
   ],
   "ani-tour:9": [
@@ -103,6 +110,13 @@
       24.51104,
       "502 Bistrița - Mureșenii Bârgăului",
       "MURESENII BARGAULUI- BISTRITA"
+    ],
+    [
+      "06:15",
+      47.14516,
+      24.51139,
+      "502 Bistrița - Mureșenii Bârgăului",
+      "BISTRITA- MURESENII BARGAULUI"
     ]
   ],
   "transmixt:167": [
@@ -133,6 +147,13 @@
       24.42985,
       "363 Bistrița - Urmeniș",
       "Urmenis - Bistrita"
+    ],
+    [
+      "06:15",
+      46.84487,
+      24.47985,
+      "363 Bistrița - Urmeniș",
+      "Urmenis - Bistrita"
     ]
   ],
   "transmixt:181": [
@@ -149,6 +170,13 @@
       24.49164,
       "2",
       "53 AVICOLA"
+    ],
+    [
+      "06:15",
+      47.17376,
+      24.53688,
+      "2",
+      "28 VIISOARA"
     ]
   ],
   "transmixt:71": [
@@ -172,6 +200,13 @@
       24.50617,
       "3",
       "69 SCHULLERWALD"
+    ],
+    [
+      "06:15",
+      47.12896,
+      24.48317,
+      "3",
+      "69 SCHULLERWALD"
     ]
   ],
   "transmixt:70": [
@@ -193,6 +228,13 @@
       "06:00",
       47.13746,
       24.50786,
+      "1",
+      "1 PASARELA"
+    ],
+    [
+      "06:15",
+      47.12494,
+      24.48125,
       "1",
       "1 PASARELA"
     ]
@@ -234,6 +276,13 @@
       24.49244,
       "2",
       "28 VIISOARA"
+    ],
+    [
+      "06:15",
+      47.09843,
+      24.4418,
+      "2",
+      "53 AVICOLA"
     ]
   ],
   "ani-tour:1": [
@@ -257,6 +306,13 @@
       24.8016,
       "808 Bistrița - Lunca Ilvei",
       "Bistrita Autogara/Rodnei"
+    ],
+    [
+      "06:15",
+      47.33377,
+      24.70906,
+      "808 Bistrița - Lunca Ilvei",
+      "Bistrita Autogara/Rodnei"
     ]
   ],
   "transmixt:107": [
@@ -273,6 +329,13 @@
       24.5807,
       "493 Bistrița - Gledin",
       "GLEDIN- BISTRITA"
+    ],
+    [
+      "06:15",
+      47.03064,
+      24.48866,
+      "493 Bistrița - Gledin",
+      "GLEDIN- BISTRITA"
     ]
   ],
   "transmixt:157": [
@@ -282,6 +345,13 @@
       24.4786,
       "1",
       "1 PASARELA"
+    ],
+    [
+      "06:15",
+      47.13953,
+      24.49764,
+      "1",
+      "12 STEFAN CEL MARE"
     ]
   ],
   "transmixt:121": [
@@ -296,6 +366,13 @@
       "06:00",
       47.40095,
       24.74625,
+      "911 Bistrița - Șanț",
+      "SANT- BISTRITA"
+    ],
+    [
+      "06:15",
+      47.35518,
+      24.66636,
       "911 Bistrița - Șanț",
       "SANT- BISTRITA"
     ]
@@ -314,6 +391,13 @@
       24.41909,
       "367 Bistrița - Pinticu",
       "Pinticu - Bistrita"
+    ],
+    [
+      "06:15",
+      47.13235,
+      24.48774,
+      "367 Bistrița - Pinticu",
+      "Pinticu - Bistrita"
     ]
   ],
   "transmixt:69": [
@@ -328,6 +412,13 @@
       "06:00",
       47.12988,
       24.46865,
+      "3",
+      "77 C R VIVU"
+    ],
+    [
+      "06:15",
+      47.13911,
+      24.50928,
       "3",
       "77 C R VIVU"
     ]
@@ -346,6 +437,13 @@
       24.558,
       "9",
       "141 GHINDA"
+    ],
+    [
+      "06:15",
+      47.14044,
+      24.51705,
+      "9",
+      "84 AUTOGARA"
     ]
   ],
   "transmixt:43": [
@@ -362,6 +460,13 @@
       24.51123,
       "3",
       "77 C R VIVU"
+    ],
+    [
+      "06:15",
+      47.13931,
+      24.50705,
+      "3",
+      "69 SCHULLERWALD"
     ]
   ],
   "transmixt:109": [
@@ -378,6 +483,13 @@
       24.50637,
       "478 Bistrița - Satu Nou",
       "SATU NOU- BISTRITA"
+    ],
+    [
+      "06:15",
+      47.14013,
+      24.50743,
+      "478 Bistrița - Satu Nou",
+      "BISTRITA- SATU NOU"
     ]
   ],
   "ani-tour:26": [
@@ -392,6 +504,13 @@
       "06:00",
       47.32404,
       24.49746,
+      "818 Năsăud - Parva",
+      "Parva"
+    ],
+    [
+      "06:15",
+      47.37865,
+      24.51723,
       "818 Năsăud - Parva",
       "Parva"
     ]
@@ -412,6 +531,13 @@
       24.38305,
       "354 Bistrița - Caila",
       "Caila - Bistrita"
+    ],
+    [
+      "06:15",
+      47.12806,
+      24.4673,
+      "354 Bistrița - Caila",
+      "Caila - Bistrita"
     ]
   ],
   "transmixt:182": [
@@ -419,6 +545,13 @@
       "06:00",
       47.10066,
       24.44453,
+      "2",
+      "53 AVICOLA"
+    ],
+    [
+      "06:15",
+      47.12874,
+      24.49336,
       "2",
       "53 AVICOLA"
     ]
@@ -430,6 +563,13 @@
       24.42635,
       "8",
       "84 AUTOGARA"
+    ],
+    [
+      "06:15",
+      47.13106,
+      24.48989,
+      "8",
+      "84 AUTOGARA"
     ]
   ],
   "transmixt:55": [
@@ -439,6 +579,13 @@
       24.49737,
       "1",
       "12 STEFAN CEL MARE"
+    ],
+    [
+      "06:15",
+      47.14272,
+      24.5018,
+      "1",
+      "1 PASARELA"
     ]
   ],
   "transmixt:66": [
@@ -457,6 +604,13 @@
       24.4374,
       "10",
       "84 AUTOGARA"
+    ],
+    [
+      "06:15",
+      47.12154,
+      24.47398,
+      "10",
+      "84 AUTOGARA"
     ]
   ],
   "transmixt:149": [
@@ -466,6 +620,13 @@
       24.49938,
       "13A",
       "18 POLICLINICA"
+    ],
+    [
+      "06:15",
+      47.1317,
+      24.48873,
+      "13A",
+      "174 CARTIER RAAL"
     ]
   ],
   "transmixt:193": [
@@ -473,6 +634,13 @@
       "06:00",
       47.17376,
       24.53689,
+      "2",
+      "28 VIISOARA"
+    ],
+    [
+      "06:15",
+      47.14049,
+      24.50501,
       "2",
       "28 VIISOARA"
     ]
@@ -484,6 +652,13 @@
       24.77782,
       "807 Bistrița - Leșu Ilvei",
       "Bistrita Autogara/Rodnei"
+    ],
+    [
+      "06:15",
+      47.30768,
+      24.67049,
+      "807 Bistrița - Leșu Ilvei",
+      "Bistrita Autogara/Rodnei"
     ]
   ],
   "ani-tour:7": [
@@ -492,6 +667,112 @@
       47.43602,
       24.25858,
       "628 Bistrița - Suplai",
+      "Bistrita Autogara/Rodnei"
+    ],
+    [
+      "06:15",
+      47.35756,
+      24.25815,
+      "628 Bistrița - Suplai",
+      "Bistrita Autogara/Rodnei"
+    ]
+  ],
+  "transmixt:73": [
+    [
+      "06:15",
+      47.17093,
+      24.52871,
+      "2",
+      "1 PASARELA"
+    ]
+  ],
+  "transmixt:186": [
+    [
+      "06:15",
+      47.1137,
+      24.46236,
+      "2",
+      "53 AVICOLA"
+    ]
+  ],
+  "transmixt:122": [
+    [
+      "06:15",
+      47.20952,
+      24.86897,
+      "502 Bistrița - Mureșenii Bârgăului",
+      "MURESENII BARGAULUI- BISTRITA via STRAMBA"
+    ]
+  ],
+  "transmixt:52": [
+    [
+      "06:15",
+      47.13391,
+      24.50652,
+      "5",
+      "(doar cand lucreaza Rombat)"
+    ]
+  ],
+  "transmixt:154": [
+    [
+      "06:15",
+      47.13638,
+      24.57324,
+      "1A",
+      "104 STEFAN CEL MARE"
+    ]
+  ],
+  "transmixt:54": [
+    [
+      "06:15",
+      47.12473,
+      24.47751,
+      "3",
+      "77 C R VIVU"
+    ]
+  ],
+  "transmixt:68": [
+    [
+      "06:15",
+      47.12453,
+      24.48073,
+      "1",
+      "12 STEFAN CEL MARE"
+    ]
+  ],
+  "transmixt:49": [
+    [
+      "06:15",
+      47.12897,
+      24.49306,
+      "13",
+      "181 LOGOS"
+    ]
+  ],
+  "transmixt:172": [
+    [
+      "06:15",
+      47.43433,
+      24.12873,
+      "136 Bistrița - Molișet",
+      "MOLISET- BECLEAN- BISTRITA"
+    ]
+  ],
+  "ani-tour:21": [
+    [
+      "06:15",
+      47.38729,
+      24.54239,
+      "817 Bistrița - Parva",
+      "Bistrita Autogara/Rodnei"
+    ]
+  ],
+  "ani-tour:4": [
+    [
+      "06:15",
+      47.26667,
+      24.42881,
+      "615 Bistrița - Năsăud",
       "Bistrita Autogara/Rodnei"
     ]
   ]
