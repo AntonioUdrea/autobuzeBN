@@ -25,6 +25,11 @@
       "route": "359 Bistrița - Țăgșor",
       "rare": false,
       "unusual": false
+    },
+    "transmixt:55": {
+      "route": "10",
+      "rare": false,
+      "unusual": true
     }
   }
 }
