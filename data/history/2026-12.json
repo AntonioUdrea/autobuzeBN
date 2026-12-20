@@ -1554,6 +1554,6 @@
     "transmixt:199": [{"route":"502 Bistrița - Mureșenii Bârgăului","from":"11:00","to":"12:30","polls":6,"directions":["BISTRITA- MURESENII BARGAULUI","MURESENII BARGAULUI- BISTRITA"]},{"route":"502 Bistrița - Mureșenii Bârgăului","from":"14:45","to":"16:15","polls":7,"directions":["MURESENII BARGAULUI- BISTRITA","BISTRITA- MURESENII BARGAULUI"]},{"route":"502 Bistrița - Mureșenii Bârgăului","from":"18:45","to":"20:15","polls":7,"directions":["MURESENII BARGAULUI- BISTRITA","BISTRITA- MURESENII BARGAULUI"]}]
   },
   "2026-12-20": {
-    "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:15","to":"06:15","polls":1,"directions":["Milas - Bistrita"]}]
+    "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:15","to":"06:31","polls":2,"directions":["Milas - Bistrita"]}]
   }
 }
