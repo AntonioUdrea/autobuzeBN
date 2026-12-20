@@ -20,8 +20,8 @@
     },
     "3.3606": {
       "first": "19:00",
-      "last": "19:00",
-      "pings": 1,
+      "last": "19:15",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -67,12 +67,21 @@
     },
     "3.3236": {
       "first": "19:00",
-      "last": "19:00",
-      "pings": 1,
+      "last": "19:15",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
       "destination": "1 PASARELA"
+    },
+    "3.3235": {
+      "first": "19:15",
+      "last": "19:15",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:2": {
@@ -114,8 +123,8 @@
     },
     "3.3290": {
       "first": "19:00",
-      "last": "19:00",
-      "pings": 1,
+      "last": "19:15",
+      "pings": 2,
       "vehicles": [
         "186"
       ],
@@ -123,12 +132,21 @@
     },
     "3.19291": {
       "first": "19:00",
-      "last": "19:00",
-      "pings": 1,
+      "last": "19:15",
+      "pings": 2,
       "vehicles": [
         "180"
       ],
       "destination": "28 VIISOARA"
+    },
+    "3.3292": {
+      "first": "19:15",
+      "last": "19:15",
+      "pings": 1,
+      "vehicles": [
+        "181"
+      ],
+      "destination": "53 AVICOLA"
     }
   },
   "transmixt:502 Bistrița - Mureșenii Bârgăului": {
@@ -190,8 +208,8 @@
     },
     "3.3344": {
       "first": "19:00",
-      "last": "19:00",
-      "pings": 1,
+      "last": "19:15",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -199,8 +217,8 @@
     },
     "3.3343": {
       "first": "19:00",
-      "last": "19:00",
-      "pings": 1,
+      "last": "19:15",
+      "pings": 2,
       "vehicles": [
         "77"
       ],
@@ -239,8 +257,8 @@
     },
     "45.21222": {
       "first": "19:00",
-      "last": "19:00",
-      "pings": 1,
+      "last": "19:15",
+      "pings": 2,
       "vehicles": [
         "89"
       ],
