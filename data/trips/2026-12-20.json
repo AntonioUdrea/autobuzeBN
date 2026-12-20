@@ -217,6 +217,15 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "3.3247": {
+      "first": "22:01",
+      "last": "22:01",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "transmixt:2": {
