@@ -20,6 +20,7 @@
  *   from / to   first and last time the bus was seen in that stint (Bucharest time)
  *   polls       how many checks saw it
  *   directions  destinations seen during the stint (optional)
+ *   trips       trip IDs seen during the stint (optional)
  * Rows imported from the old history.csv only have `route` (no times).
  */
 const fs = require("fs");
@@ -82,33 +83,39 @@ function saveMonth(month, data) {
  * Extends the vehicle's latest stint if it is the same route and recent enough,
  * otherwise starts a new one. Changes `monthData` in place.
  */
-function recordSighting(monthData, { date, key, route, time, destination = "" }) {
+function recordSighting(monthData, { date, key, route, time, destination = "", tripId = "" }) {
   const day = (monthData[date] ??= {});
   const stints = (day[key] ??= []);
   const last = stints[stints.length - 1];
 
-  const addDestination = stint => {
-    if (!destination) return;
-    stint.directions ??= [];
-    if (!stint.directions.includes(destination)) stint.directions.push(destination);
+  const addDetails = stint => {
+    if (destination) {
+      stint.directions ??= [];
+      if (!stint.directions.includes(destination)) stint.directions.push(destination);
+    }
+
+    if (tripId) {
+      stint.trips ??= [];
+      if (!stint.trips.includes(tripId)) stint.trips.push(tripId);
+    }
   };
 
   // A row imported from the old CSV has no times yet: fill it in
   if (last && last.route === route && !last.to) {
     Object.assign(last, { from: time, to: time, polls: 1 });
-    addDestination(last);
+    addDetails(last);
     return;
   }
 
   if (last && last.route === route && toMinutes(time) - toMinutes(last.to) <= MAX_GAP_MINUTES) {
     last.to = time;
     last.polls += 1;
-    addDestination(last);
+    addDetails(last);
     return;
   }
 
   const stint = { route, from: time, to: time, polls: 1 };
-  addDestination(stint);
+  addDetails(stint);
   stints.push(stint);
 }
 

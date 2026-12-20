@@ -3,7 +3,8 @@
  *   2. Fetch the live vehicles and stops from both operators.
  *   3. Record every vehicle in the detailed history (data/history/YYYY-MM.json).
  *   4. Update data/last-seen.json.
- *      Also record each vehicle's position (data/positions/YYYY-MM-DD.json).
+ *      Also record each vehicle's position (data/positions/YYYY-MM-DD.json)
+ *      and the trips each route was seen on (data/trips/YYYY-MM-DD.json).
  *   5. Send Discord alerts for rare vehicles / vehicles on an unusual route.
  *   6. Write the files and push them to git.
  */
@@ -45,6 +46,11 @@ const LAST_SEEN_FILE = "data/last-seen.json";
 // plus data/positions/index.json = { days: ["2026-11-06", ...] }
 const POSITIONS_DIR = "data/positions";
 const POSITIONS_INDEX_FILE = `${POSITIONS_DIR}/index.json`;
+
+// One file per day: data/trips/YYYY-MM-DD.json
+// plus data/trips/index.json = { days: ["2026-12-20", ...] }
+const TRIPS_DIR = "data/trips";
+const TRIPS_INDEX_FILE = `${TRIPS_DIR}/index.json`;
 
 
 // ============================================================
@@ -104,6 +110,33 @@ function recordPositions(positions, buses, time) {
         last[3] === bus.routeIndicative && (last[4] ?? "") === destination) continue;
 
     list.push([time, point[0], point[1], bus.routeIndicative, destination]);
+  }
+}
+
+
+// ============================================================
+// Trips (data/trips/YYYY-MM-DD.json)
+//
+// { "operator:route": { "tripId": { first, last, pings, vehicles[], destination } } }
+// ============================================================
+
+function recordTrips(trips, buses, time) {
+  for (const bus of buses) {
+    if (bus.tripId == null || bus.tripId === "") continue;
+
+    const route = (trips[`${bus.operator}:${bus.routeIndicative}`] ??= {});
+    const trip = (route[bus.tripId] ??= {
+      first: time,
+      last: time,
+      pings: 0,
+      vehicles: [],
+      destination: ""
+    });
+
+    trip.last = time;
+    trip.pings++;
+    if (!trip.vehicles.includes(bus.id)) trip.vehicles.push(bus.id);
+    if (bus.destination !== "Unknown") trip.destination = bus.destination;
   }
 }
 
@@ -283,6 +316,9 @@ async function run(now = new Date()) {
   const positionsFile = `${POSITIONS_DIR}/${date}.json`;
   const positions = readJson(positionsFile, {});
   const positionsIndex = readJson(POSITIONS_INDEX_FILE, { days: [] });
+  const tripsFile = `${TRIPS_DIR}/${date}.json`;
+  const trips = readJson(tripsFile, {});
+  const tripsIndex = readJson(TRIPS_INDEX_FILE, { days: [] });
 
   // 2. Fetch
   const [{ buses, failed }, { stops, patterns }] = await Promise.all([
@@ -310,7 +346,8 @@ async function run(now = new Date()) {
       time,
       key: bus.key,
       route: bus.routeIndicative,
-      destination: bus.destination === "Unknown" ? "" : bus.destination
+      destination: bus.destination === "Unknown" ? "" : bus.destination,
+      tripId: bus.tripId == null ? "" : String(bus.tripId)
     });
 
     (lastSeen[bus.operator] ??= {})[bus.id] = { date, time, route: bus.routeIndicative };
@@ -324,6 +361,14 @@ async function run(now = new Date()) {
     positionsIndex.days.sort();
   }
 
+  // 3c. Trips
+  recordTrips(trips, current, time);
+
+  if (Object.keys(trips).length > 0 && !tripsIndex.days.includes(date)) {
+    tripsIndex.days.push(date);
+    tripsIndex.days.sort();
+  }
+
   // 5. Alerts
   const newAlertState = await sendAlerts(current, alertState, webhookUrl);
 
@@ -333,9 +378,11 @@ async function run(now = new Date()) {
   writeJson(STATE_FILE, { date, buses: newAlertState });
   writeJson(positionsFile, positions);
   writeJson(POSITIONS_INDEX_FILE, positionsIndex);
+  writeJson(tripsFile, trips);
+  writeJson(TRIPS_INDEX_FILE, tripsIndex);
 
   persistToGit(
-    [STATE_FILE, LAST_SEEN_FILE, store.HISTORY_DIR, POSITIONS_DIR],
+    [STATE_FILE, LAST_SEEN_FILE, store.HISTORY_DIR, POSITIONS_DIR, TRIPS_DIR],
     "Update bus data [skip ci]"
   );
 
@@ -343,7 +390,7 @@ async function run(now = new Date()) {
 }
 
 
-module.exports = { resolveDuplicates, sendAlerts, recordPositions, run };
+module.exports = { resolveDuplicates, sendAlerts, recordPositions, recordTrips, run };
 
 if (require.main === module) {
   run().catch(err => {

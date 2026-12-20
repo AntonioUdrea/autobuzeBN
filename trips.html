@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curse pe rută - Bistrița Bus Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    header a { color: white; }
+    main { overflow: auto; padding: 12px 16px; }
+    table { border-collapse: collapse; width: 100%; max-width: 900px; }
+    th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid #ddd; font-size: 14px; white-space: nowrap; }
+    th { background: #f2f2f2; }
+    .muted { color: #999; }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Curse pe rută</h1>
+
+    <div class="controls">
+      <a href="index.html">&larr; Hartă</a>
+
+      <select id="operatorFilter">
+        <option value="all">Toți operatorii</option>
+        <option value="transmixt">Transmixt</option>
+        <option value="ani-tour">Ani Tour</option>
+      </select>
+
+      <select id="routeFilter"></select>
+      <select id="dayFilter"></select>
+    </div>
+
+    <div id="status">Se încarcă...</div>
+  </header>
+
+  <main>
+    <table>
+      <thead>
+        <tr>
+          <th>Cursă</th>
+          <th>Vehicul</th>
+          <th>Prima oară</th>
+          <th>Ultima oară</th>
+          <th>Pinguri</th>
+          <th>Destinație</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </main>
+
+  <script src="common.js"></script>
+  <script>
+    const { OPERATOR_NAMES, escapeHtml, naturalCompare } = Common;
+
+    const el = id => document.getElementById(id);
+
+    let vehicles = {};
+    let days = [];
+    let dayData = {};   // { "operator:route": { tripId: {...} } } for the selected day
+
+    async function getJson(url, fallback) {
+      try {
+        const r = await fetch(url, { cache: "no-store" });
+        return r.ok ? await r.json() : fallback;
+      } catch {
+        return fallback;
+      }
+    }
+
+    async function load() {
+      const [index, vehiclesData] = await Promise.all([
+        getJson("data/trips/index.json", { days: [] }),
+        getJson("data/vehicles.json", {})
+      ]);
+
+      vehicles = vehiclesData;
+      days = [...(index.days ?? [])].sort().reverse();   // newest first
+
+      if (!days.length) {
+        el("status").textContent = "Nu există încă curse înregistrate.";
+        return;
+      }
+
+      el("dayFilter").innerHTML = days
+        .map(d => `<option value="${d}">${d}</option>`).join("");
+
+      const wantedDay = new URLSearchParams(location.search).get("day");
+      if (days.includes(wantedDay)) el("dayFilter").value = wantedDay;
+
+      await loadDay();
+    }
+
+    async function loadDay() {
+      el("status").textContent = "Se încarcă...";
+      dayData = await getJson(`data/trips/${el("dayFilter").value}.json`, {});
+      fillRoutes();
+      render();
+    }
+
+    function fillRoutes() {
+      const op = el("operatorFilter").value;
+      const current = el("routeFilter").value;
+
+      const routes = Object.keys(dayData)
+        .filter(key => op === "all" || key.startsWith(`${op}:`))
+        .sort((a, b) => naturalCompare(a.split(":")[1], b.split(":")[1]));
+
+      el("routeFilter").innerHTML = routes.map(key => {
+        const [operator, route] = key.split(":");
+        const label = `Ruta ${route} (${OPERATOR_NAMES[operator] ?? operator})`;
+        return `<option value="${escapeHtml(key)}">${escapeHtml(label)}</option>`;
+      }).join("");
+
+      if (routes.includes(current)) el("routeFilter").value = current;
+    }
+
+    function vehicleText(operator, id) {
+      const plate = vehicles[operator]?.[id]?.licensePlate;
+      return plate ? `${plate} (${id})` : `Vehicul ${id}`;
+    }
+
+    function render() {
+      const key = el("routeFilter").value;
+      const trips = Object.entries(dayData[key] ?? {})
+        .sort((a, b) => a[1].first.localeCompare(b[1].first));
+
+      if (!trips.length) {
+        el("rows").innerHTML = "";
+        el("status").textContent = "Nicio cursă pentru această selecție";
+        return;
+      }
+
+      const operator = key.split(":")[0];
+
+      el("rows").innerHTML = trips.map(([tripId, t]) => {
+        const buses = t.vehicles.map(id =>
+          `<a href="history.html?operator=${encodeURIComponent(operator)}&id=${encodeURIComponent(id)}">${escapeHtml(vehicleText(operator, id))}</a>`
+        ).join(", ");
+
+        return `<tr>
+          <td>${escapeHtml(tripId)}</td>
+          <td>${buses}</td>
+          <td>${escapeHtml(t.first)}</td>
+          <td>${escapeHtml(t.last)}</td>
+          <td>${t.pings}</td>
+          <td class="${t.destination ? "" : "muted"}">${escapeHtml(t.destination || "-")}</td>
+        </tr>`;
+      }).join("");
+
+      el("status").textContent = `${trips.length} curse înregistrate`;
+    }
+
+    el("operatorFilter").addEventListener("change", () => { fillRoutes(); render(); });
+    el("routeFilter").addEventListener("change", render);
+    el("dayFilter").addEventListener("change", loadDay);
+
+    load();
+  </script>
+
+</body>
+
+</html>
