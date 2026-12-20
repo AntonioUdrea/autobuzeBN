@@ -17,6 +17,15 @@
         "153"
       ],
       "destination": "181 LOGOS"
+    },
+    "3.3606": {
+      "first": "19:00",
+      "last": "19:00",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "transmixt:1": {
@@ -55,6 +64,15 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "3.3236": {
+      "first": "19:00",
+      "last": "19:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "transmixt:2": {
@@ -87,10 +105,28 @@
     },
     "3.19301": {
       "first": "18:30",
-      "last": "18:45",
-      "pings": 2,
+      "last": "19:00",
+      "pings": 3,
       "vehicles": [
         "181"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "3.3290": {
+      "first": "19:00",
+      "last": "19:00",
+      "pings": 1,
+      "vehicles": [
+        "186"
+      ],
+      "destination": "107 DR SLATINITEI"
+    },
+    "3.19291": {
+      "first": "19:00",
+      "last": "19:00",
+      "pings": 1,
+      "vehicles": [
+        "180"
       ],
       "destination": "28 VIISOARA"
     }
@@ -107,8 +143,8 @@
     },
     "28.20638": {
       "first": "18:45",
-      "last": "18:45",
-      "pings": 1,
+      "last": "19:00",
+      "pings": 2,
       "vehicles": [
         "199"
       ],
@@ -151,6 +187,24 @@
         "154"
       ],
       "destination": "77 C R VIVU"
+    },
+    "3.3344": {
+      "first": "19:00",
+      "last": "19:00",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "3.3343": {
+      "first": "19:00",
+      "last": "19:00",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:7": {
@@ -182,13 +236,22 @@
         "90"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21222": {
+      "first": "19:00",
+      "last": "19:00",
+      "pings": 1,
+      "vehicles": [
+        "89"
+      ],
+      "destination": "UNIREA- VIISOARA"
     }
   },
   "transmixt:10": {
     "3.14199": {
       "first": "18:30",
-      "last": "18:45",
-      "pings": 2,
+      "last": "19:00",
+      "pings": 3,
       "vehicles": [
         "151"
       ],
@@ -209,8 +272,8 @@
   "ani-tour:615 Bistrița - Năsăud": {
     "9.293": {
       "first": "18:45",
-      "last": "18:45",
-      "pings": 1,
+      "last": "19:00",
+      "pings": 2,
       "vehicles": [
         "10"
       ],
