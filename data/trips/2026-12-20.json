@@ -62,6 +62,15 @@
         "153"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "3.3623": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:1": {
@@ -188,6 +197,24 @@
       "pings": 2,
       "vehicles": [
         "70"
+      ],
+      "destination": "tur"
+    },
+    "3.3245": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "3.3246": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
       ],
       "destination": "tur"
     }
@@ -524,6 +551,15 @@
         "89"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21227": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "89"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:10": {
