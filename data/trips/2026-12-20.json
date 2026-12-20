@@ -26,6 +26,15 @@
         "153"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "3.3621": {
+      "first": "19:30",
+      "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:1": {
@@ -82,6 +91,24 @@
         "70"
       ],
       "destination": "tur"
+    },
+    "3.3237": {
+      "first": "19:30",
+      "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "3.3238": {
+      "first": "19:30",
+      "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:2": {
@@ -132,8 +159,8 @@
     },
     "3.19291": {
       "first": "19:00",
-      "last": "19:15",
-      "pings": 2,
+      "last": "19:30",
+      "pings": 3,
       "vehicles": [
         "180"
       ],
@@ -141,12 +168,21 @@
     },
     "3.3292": {
       "first": "19:15",
-      "last": "19:15",
-      "pings": 1,
+      "last": "19:30",
+      "pings": 2,
       "vehicles": [
         "181"
       ],
       "destination": "53 AVICOLA"
+    },
+    "3.3293": {
+      "first": "19:30",
+      "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "186"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:502 Bistrița - Mureșenii Bârgăului": {
@@ -167,6 +203,15 @@
         "199"
       ],
       "destination": "MURESENII BARGAULUI- BISTRITA"
+    },
+    "28.20639": {
+      "first": "19:30",
+      "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "199"
+      ],
+      "destination": "BISTRITA- MURESENII BARGAULUI"
     }
   },
   "transmixt:3": {
@@ -223,6 +268,24 @@
         "77"
       ],
       "destination": "77 C R VIVU"
+    },
+    "3.3345": {
+      "first": "19:30",
+      "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "3.3346": {
+      "first": "19:30",
+      "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:7": {
@@ -234,6 +297,15 @@
         "149"
       ],
       "destination": "84 AUTOGARA"
+    },
+    "3.1652": {
+      "first": "19:30",
+      "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "110 SLATINITA"
     }
   },
   "transmixt:4": {
@@ -263,6 +335,15 @@
         "89"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21223": {
+      "first": "19:30",
+      "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "89"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:10": {
@@ -280,6 +361,15 @@
     "3.16805": {
       "first": "18:30",
       "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
+    },
+    "3.16807": {
+      "first": "19:30",
+      "last": "19:30",
       "pings": 1,
       "vehicles": [
         "150"
