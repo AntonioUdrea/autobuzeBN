@@ -8,6 +8,15 @@
         "153"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "3.3620": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:1": {
@@ -28,13 +37,31 @@
         "70"
       ],
       "destination": "tur"
+    },
+    "3.3233": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "3.3234": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:2": {
     "3.19305": {
       "first": "18:15",
-      "last": "18:15",
-      "pings": 1,
+      "last": "18:30",
+      "pings": 2,
       "vehicles": [
         "180"
       ],
@@ -51,10 +78,19 @@
     },
     "3.3288": {
       "first": "18:15",
-      "last": "18:15",
-      "pings": 1,
+      "last": "18:30",
+      "pings": 2,
       "vehicles": [
         "186"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "3.19301": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "181"
       ],
       "destination": "28 VIISOARA"
     }
@@ -88,13 +124,31 @@
         "77"
       ],
       "destination": "77 C R VIVU"
+    },
+    "3.3341": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "3.3342": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:7": {
     "3.1651": {
       "first": "18:15",
-      "last": "18:15",
-      "pings": 1,
+      "last": "18:30",
+      "pings": 2,
       "vehicles": [
         "149"
       ],
@@ -110,6 +164,28 @@
         "89"
       ],
       "destination": "tur"
+    }
+  },
+  "transmixt:10": {
+    "3.14199": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "84 AUTOGARA"
+    }
+  },
+  "transmixt:16": {
+    "3.16805": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
     }
   }
 }
