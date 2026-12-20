@@ -44,6 +44,15 @@
         "153"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "3.3622": {
+      "first": "20:30",
+      "last": "20:30",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:1": {
@@ -136,6 +145,15 @@
         "70"
       ],
       "destination": "tur"
+    },
+    "3.3241": {
+      "first": "20:30",
+      "last": "20:30",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "transmixt:2": {
@@ -213,8 +231,8 @@
     },
     "3.5875": {
       "first": "20:00",
-      "last": "20:15",
-      "pings": 2,
+      "last": "20:30",
+      "pings": 3,
       "vehicles": [
         "181"
       ],
@@ -222,8 +240,8 @@
     },
     "3.3295": {
       "first": "20:15",
-      "last": "20:15",
-      "pings": 1,
+      "last": "20:30",
+      "pings": 2,
       "vehicles": [
         "186"
       ],
@@ -349,6 +367,24 @@
         "77"
       ],
       "destination": "77 C R VIVU"
+    },
+    "3.3349": {
+      "first": "20:30",
+      "last": "20:30",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "3.3350": {
+      "first": "20:30",
+      "last": "20:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:7": {
@@ -425,6 +461,15 @@
         "89"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21225": {
+      "first": "20:30",
+      "last": "20:30",
+      "pings": 1,
+      "vehicles": [
+        "89"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:10": {
@@ -451,6 +496,15 @@
     "3.16807": {
       "first": "19:30",
       "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
+    },
+    "3.16835": {
+      "first": "20:30",
+      "last": "20:30",
       "pings": 1,
       "vehicles": [
         "150"
