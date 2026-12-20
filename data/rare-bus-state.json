@@ -1,4 +1,10 @@
 {
   "date": "2026-12-20",
-  "buses": {}
+  "buses": {
+    "ani-tour:10": {
+      "route": "615 Bistrița - Năsăud",
+      "rare": false,
+      "unusual": true
+    }
+  }
 }
