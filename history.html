@@ -142,7 +142,7 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="common.js"></script>
   <script>
-    const { OPERATOR_NAMES, escapeHtml, naturalCompare } = Common;
+    const { OPERATOR_NAMES, escapeHtml, naturalCompare, describeDelay } = Common;
 
     const el = id => document.getElementById(id);
 
@@ -261,6 +261,15 @@
 
     let dayMap, dayLayer, mapRequest = 0;
 
+    // delay is in seconds; older points have none
+    function delayText(seconds) {
+      if (typeof seconds !== "number") return "";
+      const { kind, minutes } = describeDelay(seconds);
+      return kind === "early" ? `${minutes} min în avans`
+        : kind === "late" ? `${minutes} min întârziere`
+        : "la timp";
+    }
+
     function routeColor(route) {
       let hash = 0;
       for (const ch of String(route)) hash = (hash * 31 + ch.charCodeAt(0)) % 360;
@@ -308,7 +317,7 @@
       };
 
       points.forEach((p, i) => {
-        const [time, lat, lng, route, destination] = p;
+        const [time, lat, lng, route, destination, delay] = p;
 
         if (segment.length && segment[0][3] !== route) {
           const last = segment[segment.length - 1];
@@ -328,7 +337,8 @@
         })
           .bindTooltip(
             `${escapeHtml(time)} - linia ${escapeHtml(route)}` +
-            (destination ? ` &rarr; ${escapeHtml(destination)}` : "")
+            (destination ? ` &rarr; ${escapeHtml(destination)}` : "") +
+            (delayText(delay) ? `<br>${delayText(delay)}` : "")
           )
           .addTo(dayLayer);
       });
