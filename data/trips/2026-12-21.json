@@ -1688,6 +1688,24 @@
         "159"
       ],
       "destination": "1 PASARELA"
+    },
+    "1.4664": {
+      "first": "21:45",
+      "last": "21:45",
+      "pings": 1,
+      "vehicles": [
+        "156"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4499": {
+      "first": "21:45",
+      "last": "21:45",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "12 STEFAN CEL MARE"
     }
   },
   "transmixt:367 Bistrița - Pinticu": {
@@ -3040,6 +3058,24 @@
       "pings": 1,
       "vehicles": [
         "142"
+      ],
+      "destination": "77 C R VIVU"
+    },
+    "1.3681": {
+      "first": "21:45",
+      "last": "21:45",
+      "pings": 1,
+      "vehicles": [
+        "142"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "1.3684": {
+      "first": "21:45",
+      "last": "21:45",
+      "pings": 1,
+      "vehicles": [
+        "71"
       ],
       "destination": "77 C R VIVU"
     }
@@ -4437,8 +4473,8 @@
     },
     "1.4933": {
       "first": "21:15",
-      "last": "21:30",
-      "pings": 2,
+      "last": "21:45",
+      "pings": 3,
       "vehicles": [
         "188"
       ],
@@ -4446,8 +4482,8 @@
     },
     "1.4846": {
       "first": "21:30",
-      "last": "21:30",
-      "pings": 1,
+      "last": "21:45",
+      "pings": 2,
       "vehicles": [
         "177"
       ],
@@ -8852,8 +8888,8 @@
     },
     "1.21166": {
       "first": "21:30",
-      "last": "21:30",
-      "pings": 1,
+      "last": "21:45",
+      "pings": 2,
       "vehicles": [
         "93"
       ],
@@ -8861,8 +8897,8 @@
     },
     "1.21137": {
       "first": "21:30",
-      "last": "21:30",
-      "pings": 1,
+      "last": "21:45",
+      "pings": 2,
       "vehicles": [
         "92"
       ],
