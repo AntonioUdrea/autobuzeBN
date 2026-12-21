@@ -1572,5 +1572,9 @@
     "transmixt:181": [{"route":"2","from":"08:01","to":"20:30","polls":48,"directions":["28 VIISOARA","52 CASA AGRONOMULUI","53 AVICOLA","107 DR SLATINITEI"],"trips":["3.19300","3.19301","3.3292","3.5875"]}],
     "transmixt:186": [{"route":"2","from":"08:30","to":"20:45","polls":46,"directions":["107 DR SLATINITEI","28 VIISOARA","52 CASA AGRONOMULUI","53 AVICOLA"],"trips":["3.3288","3.3290","3.3293","3.3295"]}],
     "transmixt:199": [{"route":"502 Bistrița - Mureșenii Bârgăului","from":"08:45","to":"09:15","polls":3,"directions":["MURESENII BARGAULUI- BISTRITA"]},{"route":"502 Bistrița - Mureșenii Bârgăului","from":"13:01","to":"14:00","polls":5,"directions":["BISTRITA- MURESENII BARGAULUI"]},{"route":"502 Bistrița - Mureșenii Bârgăului","from":"16:38","to":"20:15","polls":14,"directions":["MURESENII BARGAULUI- BISTRITA","BISTRITA- MURESENII BARGAULUI"],"trips":["28.20637","28.20638","28.20639"]}]
+  },
+  "2026-12-21": {
+    "ani-tour:9": [{"route":"633 Bistrița - Săsarm","from":"05:00","to":"05:00","polls":1,"directions":["Bistrita Autogara/Rodnei"],"trips":["8.299"]}],
+    "ani-tour:12": [{"route":"632 Năsăud - Runcu Salvei","from":"05:00","to":"05:00","polls":1,"directions":["Runcu Salvei"],"trips":["8.310"]}]
   }
 }

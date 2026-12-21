@@ -1,0 +1,24 @@
+{
+  "ani-tour:633 Bistrița - Săsarm": {
+    "8.299": {
+      "first": "05:00",
+      "last": "05:00",
+      "pings": 1,
+      "vehicles": [
+        "9"
+      ],
+      "destination": "Bistrita Autogara/Rodnei"
+    }
+  },
+  "ani-tour:632 Năsăud - Runcu Salvei": {
+    "8.310": {
+      "first": "05:00",
+      "last": "05:00",
+      "pings": 1,
+      "vehicles": [
+        "12"
+      ],
+      "destination": "Runcu Salvei"
+    }
+  }
+}
