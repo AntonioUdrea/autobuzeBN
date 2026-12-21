@@ -2,8 +2,8 @@
   "ani-tour:633 Bistrița - Săsarm": {
     "8.299": {
       "first": "05:00",
-      "last": "05:15",
-      "pings": 2,
+      "last": "05:30",
+      "pings": 3,
       "vehicles": [
         "9"
       ],
@@ -19,17 +19,112 @@
         "12"
       ],
       "destination": "Runcu Salvei"
+    },
+    "8.313": {
+      "first": "05:30",
+      "last": "05:30",
+      "pings": 1,
+      "vehicles": [
+        "12"
+      ],
+      "destination": "Nasaud Autogara"
     }
   },
   "transmixt:502 Bistrița - Mureșenii Bârgăului": {
     "25.20579": {
       "first": "05:15",
-      "last": "05:15",
-      "pings": 1,
+      "last": "05:30",
+      "pings": 2,
       "vehicles": [
         "122"
       ],
       "destination": "MURESENII BARGAULUI- BISTRITA"
+    }
+  },
+  "transmixt:1": {
+    "1.4583": {
+      "first": "05:30",
+      "last": "05:30",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "1 PASARELA"
+    }
+  },
+  "transmixt:367 Bistrița - Pinticu": {
+    "25.21682": {
+      "first": "05:30",
+      "last": "05:30",
+      "pings": 1,
+      "vehicles": [
+        "168"
+      ],
+      "destination": "Pinticu - Bistrita"
+    }
+  },
+  "transmixt:3": {
+    "1.1228": {
+      "first": "05:30",
+      "last": "05:30",
+      "pings": 1,
+      "vehicles": [
+        "34"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "1.1229": {
+      "first": "05:30",
+      "last": "05:30",
+      "pings": 1,
+      "vehicles": [
+        "142"
+      ],
+      "destination": "77 C R VIVU"
+    }
+  },
+  "transmixt:247 Beclean - Jimbor": {
+    "25.21639": {
+      "first": "05:30",
+      "last": "05:30",
+      "pings": 1,
+      "vehicles": [
+        "161"
+      ],
+      "destination": "Jimbor - Beclean"
+    }
+  },
+  "transmixt:363 Bistrița - Urmeniș": {
+    "50.21766": {
+      "first": "05:30",
+      "last": "05:30",
+      "pings": 1,
+      "vehicles": [
+        "167"
+      ],
+      "destination": "Urmenis - Bistrita"
+    }
+  },
+  "transmixt:2": {
+    "1.4849": {
+      "first": "05:30",
+      "last": "05:30",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "28 VIISOARA"
+    }
+  },
+  "ani-tour:808 Bistrița - Lunca Ilvei": {
+    "8.335": {
+      "first": "05:30",
+      "last": "05:30",
+      "pings": 1,
+      "vehicles": [
+        "1"
+      ],
+      "destination": "Bistrita Autogara/Rodnei"
     }
   }
 }
