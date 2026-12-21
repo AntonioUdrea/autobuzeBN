@@ -1706,6 +1706,24 @@
         "159"
       ],
       "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4665": {
+      "first": "22:00",
+      "last": "22:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.3640": {
+      "first": "22:00",
+      "last": "22:00",
+      "pings": 1,
+      "vehicles": [
+        "156"
+      ],
+      "destination": "12 STEFAN CEL MARE"
     }
   },
   "transmixt:367 Bistrița - Pinticu": {
@@ -3078,6 +3096,15 @@
         "71"
       ],
       "destination": "77 C R VIVU"
+    },
+    "1.3685": {
+      "first": "22:00",
+      "last": "22:00",
+      "pings": 1,
+      "vehicles": [
+        "71"
+      ],
+      "destination": "69 SCHULLERWALD"
     }
   },
   "transmixt:247 Beclean - Jimbor": {
@@ -4486,6 +4513,24 @@
       "pings": 2,
       "vehicles": [
         "177"
+      ],
+      "destination": "53 AVICOLA"
+    },
+    "1.4934": {
+      "first": "22:00",
+      "last": "22:00",
+      "pings": 1,
+      "vehicles": [
+        "177"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "1.4847": {
+      "first": "22:00",
+      "last": "22:00",
+      "pings": 1,
+      "vehicles": [
+        "188"
       ],
       "destination": "53 AVICOLA"
     }
