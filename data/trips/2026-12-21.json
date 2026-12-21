@@ -2,8 +2,8 @@
   "ani-tour:633 Bistrița - Săsarm": {
     "8.299": {
       "first": "05:00",
-      "last": "05:00",
-      "pings": 1,
+      "last": "05:15",
+      "pings": 2,
       "vehicles": [
         "9"
       ],
@@ -13,12 +13,23 @@
   "ani-tour:632 Năsăud - Runcu Salvei": {
     "8.310": {
       "first": "05:00",
-      "last": "05:00",
-      "pings": 1,
+      "last": "05:15",
+      "pings": 2,
       "vehicles": [
         "12"
       ],
       "destination": "Runcu Salvei"
+    }
+  },
+  "transmixt:502 Bistrița - Mureșenii Bârgăului": {
+    "25.20579": {
+      "first": "05:15",
+      "last": "05:15",
+      "pings": 1,
+      "vehicles": [
+        "122"
+      ],
+      "destination": "MURESENII BARGAULUI- BISTRITA"
     }
   }
 }

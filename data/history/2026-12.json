@@ -1574,7 +1574,8 @@
     "transmixt:199": [{"route":"502 Bistrița - Mureșenii Bârgăului","from":"08:45","to":"09:15","polls":3,"directions":["MURESENII BARGAULUI- BISTRITA"]},{"route":"502 Bistrița - Mureșenii Bârgăului","from":"13:01","to":"14:00","polls":5,"directions":["BISTRITA- MURESENII BARGAULUI"]},{"route":"502 Bistrița - Mureșenii Bârgăului","from":"16:38","to":"20:15","polls":14,"directions":["MURESENII BARGAULUI- BISTRITA","BISTRITA- MURESENII BARGAULUI"],"trips":["28.20637","28.20638","28.20639"]}]
   },
   "2026-12-21": {
-    "ani-tour:9": [{"route":"633 Bistrița - Săsarm","from":"05:00","to":"05:00","polls":1,"directions":["Bistrita Autogara/Rodnei"],"trips":["8.299"]}],
-    "ani-tour:12": [{"route":"632 Năsăud - Runcu Salvei","from":"05:00","to":"05:00","polls":1,"directions":["Runcu Salvei"],"trips":["8.310"]}]
+    "ani-tour:9": [{"route":"633 Bistrița - Săsarm","from":"05:00","to":"05:15","polls":2,"directions":["Bistrita Autogara/Rodnei"],"trips":["8.299"]}],
+    "ani-tour:12": [{"route":"632 Năsăud - Runcu Salvei","from":"05:00","to":"05:15","polls":2,"directions":["Runcu Salvei"],"trips":["8.310"]}],
+    "transmixt:122": [{"route":"502 Bistrița - Mureșenii Bârgăului","from":"05:15","to":"05:15","polls":1,"directions":["MURESENII BARGAULUI- BISTRITA"],"trips":["25.20579"]}]
   }
 }
