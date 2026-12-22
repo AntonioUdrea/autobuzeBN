@@ -2,8 +2,8 @@
   "transmixt:4": {
     "1.21162": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "95"
       ],
@@ -17,13 +17,22 @@
         "90"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "1.21133": {
+      "first": "19:45",
+      "last": "19:45",
+      "pings": 1,
+      "vehicles": [
+        "90"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:10": {
     "1.4011": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "150"
       ],
@@ -51,8 +60,8 @@
     },
     "1.4838": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "185"
       ],
@@ -69,8 +78,8 @@
     },
     "1.4839": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "193"
       ],
@@ -78,8 +87,8 @@
     },
     "1.4925": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "73"
       ],
@@ -93,6 +102,15 @@
         "181"
       ],
       "destination": "28 VIISOARA"
+    },
+    "1.4840": {
+      "first": "19:45",
+      "last": "19:45",
+      "pings": 1,
+      "vehicles": [
+        "186"
+      ],
+      "destination": "107 DR SLATINITEI"
     }
   },
   "transmixt:14": {
@@ -104,13 +122,22 @@
         "149"
       ],
       "destination": "84 AUTOGARA"
+    },
+    "1.3799": {
+      "first": "19:45",
+      "last": "19:45",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "186 LUCIAN BLAGA"
     }
   },
   "transmixt:1": {
     "1.4656": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -127,8 +154,8 @@
     },
     "1.4491": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "70"
       ],
@@ -142,24 +169,51 @@
         "157"
       ],
       "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4657": {
+      "first": "19:45",
+      "last": "19:45",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4492": {
+      "first": "19:45",
+      "last": "19:45",
+      "pings": 1,
+      "vehicles": [
+        "68"
+      ],
+      "destination": "12 STEFAN CEL MARE"
     }
   },
   "transmixt:8": {
     "1.21317": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "67"
       ],
       "destination": "84 AUTOGARA"
+    },
+    "1.21292": {
+      "first": "19:45",
+      "last": "19:45",
+      "pings": 1,
+      "vehicles": [
+        "62"
+      ],
+      "destination": "TUR"
     }
   },
   "transmixt:7": {
     "1.899": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "47"
       ],
@@ -169,8 +223,8 @@
   "transmixt:3": {
     "1.1356": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "71"
       ],
@@ -187,8 +241,8 @@
     },
     "1.3676": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "69"
       ],
@@ -202,13 +256,31 @@
         "34"
       ],
       "destination": "77 C R VIVU"
+    },
+    "1.1287": {
+      "first": "19:45",
+      "last": "19:45",
+      "pings": 1,
+      "vehicles": [
+        "34"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "1.3688": {
+      "first": "19:45",
+      "last": "19:45",
+      "pings": 1,
+      "vehicles": [
+        "142"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:503 Bistrița - Bistrița Bârgăului - Colibița": {
     "25.21544": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "123"
       ],
@@ -218,8 +290,8 @@
   "transmixt:470 Bistrița - Posmuș": {
     "25.21528": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "173"
       ],
@@ -229,8 +301,8 @@
   "transmixt:13": {
     "1.21351": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "156"
       ],
@@ -244,13 +316,22 @@
         "41"
       ],
       "destination": "181 LOGOS"
+    },
+    "1.21407": {
+      "first": "19:45",
+      "last": "19:45",
+      "pings": 1,
+      "vehicles": [
+        "41"
+      ],
+      "destination": "66 AL ODOBESCU"
     }
   },
   "transmixt:13A": {
     "1.3877": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -260,8 +341,8 @@
   "transmixt:16": {
     "1.20198": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -271,12 +352,34 @@
   "ani-tour:615 Bistrița - Năsăud": {
     "8.276": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "3"
       ],
       "destination": "Nasaud Autogara"
+    }
+  },
+  "transmixt:354 Bistrița - Caila": {
+    "25.21723": {
+      "first": "19:45",
+      "last": "19:45",
+      "pings": 1,
+      "vehicles": [
+        "171"
+      ],
+      "destination": "Bistrita - Caila"
+    }
+  },
+  "transmixt:9": {
+    "1.20468": {
+      "first": "19:45",
+      "last": "19:45",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "141 GHINDA"
     }
   }
 }
