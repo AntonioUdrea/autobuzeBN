@@ -1,35 +1,4 @@
 {
-  "date": "2026-12-21",
-  "buses": {
-    "transmixt:62": {
-      "route": "8",
-      "rare": true,
-      "unusual": false
-    },
-    "transmixt:53": {
-      "route": "3",
-      "rare": true,
-      "unusual": false
-    },
-    "transmixt:156": {
-      "route": "1",
-      "rare": false,
-      "unusual": true
-    },
-    "transmixt:41": {
-      "route": "13",
-      "rare": true,
-      "unusual": false
-    },
-    "transmixt:42": {
-      "route": "2",
-      "rare": false,
-      "unusual": true
-    },
-    "transmixt:54": {
-      "route": "2",
-      "rare": false,
-      "unusual": true
-    }
-  }
+  "date": "2026-12-22",
+  "buses": {}
 }
