@@ -80,6 +80,24 @@
         "95"
       ],
       "destination": "tur"
+    },
+    "1.21166": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "95"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "1.21137": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "90"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:10": {
@@ -258,8 +276,8 @@
     },
     "1.4932": {
       "first": "21:00",
-      "last": "21:15",
-      "pings": 2,
+      "last": "21:30",
+      "pings": 3,
       "vehicles": [
         "73"
       ],
@@ -276,12 +294,21 @@
     },
     "1.4933": {
       "first": "21:15",
-      "last": "21:15",
-      "pings": 1,
+      "last": "21:30",
+      "pings": 2,
       "vehicles": [
         "180"
       ],
       "destination": "28 VIISOARA"
+    },
+    "1.4846": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "181"
+      ],
+      "destination": "53 AVICOLA"
     }
   },
   "transmixt:14": {
@@ -437,6 +464,24 @@
       "pings": 1,
       "vehicles": [
         "159"
+      ],
+      "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4663": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.2564": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "157"
       ],
       "destination": "12 STEFAN CEL MARE"
     }
@@ -625,6 +670,24 @@
         "71"
       ],
       "destination": "77 C R VIVU"
+    },
+    "1.3683": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "71"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "1.3680": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "69"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:503 Bistrița - Bistrița Bârgăului - Colibița": {
@@ -721,6 +784,24 @@
         "41"
       ],
       "destination": "181 LOGOS"
+    },
+    "1.21411": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "41"
+      ],
+      "destination": "66 AL ODOBESCU"
+    },
+    "1.21355": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "156"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:13A": {
@@ -759,6 +840,15 @@
         "154"
       ],
       "destination": "18 POLICLINICA"
+    },
+    "1.3881": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "18 POLICLINICA"
     }
   },
   "transmixt:16": {
@@ -793,8 +883,8 @@
     },
     "8.277": {
       "first": "21:00",
-      "last": "21:15",
-      "pings": 2,
+      "last": "21:30",
+      "pings": 3,
       "vehicles": [
         "4"
       ],
