@@ -309,6 +309,24 @@
         "181"
       ],
       "destination": "53 AVICOLA"
+    },
+    "1.4934": {
+      "first": "22:00",
+      "last": "22:00",
+      "pings": 1,
+      "vehicles": [
+        "181"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "1.4847": {
+      "first": "22:00",
+      "last": "22:00",
+      "pings": 1,
+      "vehicles": [
+        "180"
+      ],
+      "destination": "53 AVICOLA"
     }
   },
   "transmixt:14": {
@@ -487,8 +505,8 @@
     },
     "1.4664": {
       "first": "21:45",
-      "last": "21:45",
-      "pings": 1,
+      "last": "22:00",
+      "pings": 2,
       "vehicles": [
         "157"
       ],
@@ -502,6 +520,15 @@
         "159"
       ],
       "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4665": {
+      "first": "22:00",
+      "last": "22:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "transmixt:8": {
@@ -718,8 +745,8 @@
     },
     "1.3684": {
       "first": "21:45",
-      "last": "21:45",
-      "pings": 1,
+      "last": "22:00",
+      "pings": 2,
       "vehicles": [
         "71"
       ],
@@ -879,8 +906,8 @@
     },
     "1.3881": {
       "first": "21:30",
-      "last": "21:45",
-      "pings": 2,
+      "last": "22:00",
+      "pings": 3,
       "vehicles": [
         "154"
       ],
