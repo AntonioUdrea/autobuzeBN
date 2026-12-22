@@ -17,6 +17,10 @@
     tbody tr:hover { background: #f7f7f7; }
     tbody tr.selected { background: #e3f0ff; }
     .muted { color: #999; }
+    .late { color: #c62828; font-weight: bold; }
+    .early { color: #1565c0; font-weight: bold; }
+    .ontime { color: #2e7d32; }
+    .copyBtn { margin-left: 6px; padding: 1px 6px; font-size: 12px; cursor: pointer; }
     .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
     #mapNote { margin: 14px 0 6px; font-size: 14px; color: #555; max-width: 900px; }
     #map { height: 420px; max-width: 900px; border: 1px solid #ccc; border-radius: 6px; }
@@ -58,6 +62,7 @@
             <th>Prima oară</th>
             <th>Ultima oară</th>
             <th>Pinguri</th>
+            <th>Întârziere</th>
             <th>Destinație</th>
           </tr>
         </thead>
@@ -72,7 +77,7 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="common.js"></script>
   <script>
-    const { OPERATOR_NAMES, escapeHtml, naturalCompare } = Common;
+    const { OPERATOR_NAMES, escapeHtml, naturalCompare, describeDelay } = Common;
 
     const el = id => document.getElementById(id);
     const COLORS = ["#e6194b", "#3cb44b", "#4363d8", "#f58231", "#911eb4", "#008080", "#9a6324", "#800000", "#808000", "#000075"];
@@ -115,6 +120,37 @@
         if (p[6]) return p[6] === row.tripId;
         return p[3] === row.route && p[0] >= row.first && p[0] <= row.last;
       });
+    }
+
+    // seconds -> { text, cls }; null when the ping has no delay value
+    function delayInfo(seconds) {
+      if (seconds == null || !Number.isFinite(Number(seconds))) return { text: "-", cls: "muted" };
+      const { kind, minutes } = describeDelay(Number(seconds));
+      if (kind === "late") return { text: `${minutes} min întârziere`, cls: "late" };
+      if (kind === "early") return { text: `${minutes} min în avans`, cls: "early" };
+      return { text: "La timp", cls: "ontime" };
+    }
+
+    // Delay at the last ping of the trip that has a delay value
+    function tripDelay(row) {
+      const withDelay = pointsFor(row).filter(p => p[5] != null);
+      return delayInfo(withDelay.length ? withDelay[withDelay.length - 1][5] : null);
+    }
+
+    async function copyText(text) {
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        // Fallback for browsers that block the clipboard API
+        const box = document.createElement("textarea");
+        box.value = text;
+        box.style.position = "fixed";
+        box.style.opacity = "0";
+        document.body.appendChild(box);
+        box.select();
+        document.execCommand("copy");
+        box.remove();
+      }
     }
 
     // ---------- loading ----------
@@ -242,16 +278,20 @@
 
       const colorOf = new Map(shown.map((r, i) => [r.key, COLORS[i % COLORS.length]]));
 
-      el("rows").innerHTML = shown.map(r => `
+      el("rows").innerHTML = shown.map(r => {
+        const delay = tripDelay(r);
+        return `
         <tr data-key="${escapeHtml(r.key)}" class="${r.key === selectedKey ? "selected" : ""}">
           <td><span class="swatch" style="background:${colorOf.get(r.key)}"></span>${escapeHtml(r.route)}</td>
-          <td>${escapeHtml(r.tripId)}</td>
+          <td>${escapeHtml(r.tripId)}<button type="button" class="copyBtn" data-trip="${escapeHtml(r.tripId)}" title="Copiază ID-ul cursei">Copiază</button></td>
           <td>${escapeHtml(vehicleText(r.operator, r.id))}</td>
           <td>${escapeHtml(r.first)}</td>
           <td>${escapeHtml(r.last)}</td>
           <td>${r.pings}</td>
+          <td class="${delay.cls}">${escapeHtml(delay.text)}</td>
           <td class="${r.destination ? "" : "muted"}">${escapeHtml(r.destination || "-")}</td>
-        </tr>`).join("");
+        </tr>`;
+      }).join("");
 
       el("status").textContent = shown.length
         ? `${shown.length} curse pe ${el("dayFilter").value}`
@@ -296,7 +336,8 @@
             .bindPopup(
               `<strong>${escapeHtml(p[0])}</strong><br>` +
               `Ruta ${escapeHtml(row.route)} &bull; cursa ${escapeHtml(row.tripId)}<br>` +
-              `${escapeHtml(vehicleText(row.operator, row.id))}` +
+              `${escapeHtml(vehicleText(row.operator, row.id))}<br>` +
+              `Întârziere: ${escapeHtml(delayInfo(p[5]).text)}` +
               (p[4] ? `<br>${escapeHtml(p[4])}` : "")
             )
             .addTo(layer);
@@ -317,7 +358,16 @@
 
     // ---------- events ----------
 
-    el("rows").addEventListener("click", e => {
+    el("rows").addEventListener("click", async e => {
+      const copy = e.target.closest(".copyBtn");
+      if (copy) {
+        e.stopPropagation();
+        await copyText(copy.dataset.trip);
+        copy.textContent = "Copiat ✓";
+        setTimeout(() => { copy.textContent = "Copiază"; }, 1500);
+        return;
+      }
+
       const tr = e.target.closest("tr");
       if (!tr) return;
       selectedKey = selectedKey === tr.dataset.key ? null : tr.dataset.key;
