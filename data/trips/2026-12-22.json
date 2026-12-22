@@ -312,8 +312,8 @@
     },
     "1.4934": {
       "first": "22:00",
-      "last": "22:00",
-      "pings": 1,
+      "last": "22:15",
+      "pings": 2,
       "vehicles": [
         "181"
       ],
@@ -321,8 +321,8 @@
     },
     "1.4847": {
       "first": "22:00",
-      "last": "22:00",
-      "pings": 1,
+      "last": "22:15",
+      "pings": 2,
       "vehicles": [
         "180"
       ],
@@ -529,6 +529,15 @@
         "159"
       ],
       "destination": "1 PASARELA"
+    },
+    "1.3640": {
+      "first": "22:15",
+      "last": "22:15",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "12 STEFAN CEL MARE"
     }
   },
   "transmixt:8": {
@@ -906,8 +915,8 @@
     },
     "1.3881": {
       "first": "21:30",
-      "last": "22:00",
-      "pings": 3,
+      "last": "22:15",
+      "pings": 4,
       "vehicles": [
         "154"
       ],
