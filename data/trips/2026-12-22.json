@@ -330,12 +330,21 @@
     },
     "1.4935": {
       "first": "22:30",
-      "last": "22:30",
-      "pings": 1,
+      "last": "22:45",
+      "pings": 2,
       "vehicles": [
         "180"
       ],
       "destination": "28 VIISOARA"
+    },
+    "1.4848": {
+      "first": "22:45",
+      "last": "22:45",
+      "pings": 1,
+      "vehicles": [
+        "181"
+      ],
+      "destination": "53 AVICOLA"
     }
   },
   "transmixt:14": {
@@ -1026,8 +1035,8 @@
   "transmixt:5": {
     "1.4084": {
       "first": "22:30",
-      "last": "22:30",
-      "pings": 1,
+      "last": "22:45",
+      "pings": 2,
       "vehicles": [
         "52"
       ],
