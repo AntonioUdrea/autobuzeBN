@@ -56,8 +56,8 @@
     },
     "1.21135": {
       "first": "20:45",
-      "last": "20:45",
-      "pings": 1,
+      "last": "21:00",
+      "pings": 2,
       "vehicles": [
         "90"
       ],
@@ -222,8 +222,8 @@
     },
     "1.4844": {
       "first": "20:45",
-      "last": "20:45",
-      "pings": 1,
+      "last": "21:00",
+      "pings": 2,
       "vehicles": [
         "180"
       ],
@@ -231,12 +231,30 @@
     },
     "1.4931": {
       "first": "20:45",
-      "last": "20:45",
-      "pings": 1,
+      "last": "21:00",
+      "pings": 2,
       "vehicles": [
         "181"
       ],
       "destination": "28 VIISOARA"
+    },
+    "1.4932": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "73"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "1.4845": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "193"
+      ],
+      "destination": "53 AVICOLA"
     }
   },
   "transmixt:14": {
@@ -370,10 +388,19 @@
     },
     "1.4661": {
       "first": "20:45",
-      "last": "20:45",
-      "pings": 1,
+      "last": "21:00",
+      "pings": 2,
       "vehicles": [
         "157"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4662": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "70"
       ],
       "destination": "1 PASARELA"
     }
@@ -538,12 +565,30 @@
     },
     "1.1291": {
       "first": "20:45",
-      "last": "20:45",
-      "pings": 1,
+      "last": "21:00",
+      "pings": 2,
       "vehicles": [
         "34"
       ],
       "destination": "69 SCHULLERWALD"
+    },
+    "1.3679": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "69"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "1.3682": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "71"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:503 Bistrița - Bistrița Bârgăului - Colibița": {
@@ -625,10 +670,19 @@
     },
     "1.21353": {
       "first": "20:31",
-      "last": "20:45",
-      "pings": 2,
+      "last": "21:00",
+      "pings": 3,
       "vehicles": [
         "156"
+      ],
+      "destination": "181 LOGOS"
+    },
+    "1.21410": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "41"
       ],
       "destination": "181 LOGOS"
     }
@@ -656,6 +710,15 @@
       "first": "20:31",
       "last": "20:45",
       "pings": 2,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "18 POLICLINICA"
+    },
+    "1.3880": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
       "vehicles": [
         "154"
       ],
@@ -689,6 +752,15 @@
       "pings": 3,
       "vehicles": [
         "3"
+      ],
+      "destination": "Nasaud Autogara"
+    },
+    "8.277": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "4"
       ],
       "destination": "Nasaud Autogara"
     }
@@ -727,8 +799,8 @@
   "transmixt:502 Bistrița - Mureșenii Bârgăului": {
     "25.20586": {
       "first": "20:31",
-      "last": "20:45",
-      "pings": 2,
+      "last": "21:00",
+      "pings": 3,
       "vehicles": [
         "116"
       ],
