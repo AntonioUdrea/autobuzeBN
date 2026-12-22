@@ -312,8 +312,8 @@
     },
     "1.4934": {
       "first": "22:00",
-      "last": "22:15",
-      "pings": 2,
+      "last": "22:30",
+      "pings": 3,
       "vehicles": [
         "181"
       ],
@@ -327,6 +327,15 @@
         "180"
       ],
       "destination": "53 AVICOLA"
+    },
+    "1.4935": {
+      "first": "22:30",
+      "last": "22:30",
+      "pings": 1,
+      "vehicles": [
+        "180"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:14": {
@@ -538,6 +547,15 @@
         "157"
       ],
       "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4666": {
+      "first": "22:30",
+      "last": "22:30",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "transmixt:8": {
@@ -915,8 +933,8 @@
     },
     "1.3881": {
       "first": "21:30",
-      "last": "22:15",
-      "pings": 4,
+      "last": "22:30",
+      "pings": 5,
       "vehicles": [
         "154"
       ],
@@ -1003,6 +1021,17 @@
         "116"
       ],
       "destination": "BISTRITA- MURESENII BARGAULUI"
+    }
+  },
+  "transmixt:5": {
+    "1.4084": {
+      "first": "22:30",
+      "last": "22:30",
+      "pings": 1,
+      "vehicles": [
+        "52"
+      ],
+      "destination": "164 TARPIULUI"
     }
   }
 }
