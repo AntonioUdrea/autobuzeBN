@@ -4,25 +4,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Curse pe rută - Bistrița Bus Tracker</title>
+  <title>Curse - Bistrița Bus Tracker</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="style.css">
   <style>
     header a { color: white; }
-    main { overflow: auto; padding: 12px 16px; }
+    main { overflow: auto; padding: 12px 16px; display: block; }
     table { border-collapse: collapse; width: 100%; max-width: 900px; }
     th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid #ddd; font-size: 14px; white-space: nowrap; }
     th { background: #f2f2f2; }
+    tbody tr { cursor: pointer; }
+    tbody tr:hover { background: #f7f7f7; }
+    tbody tr.selected { background: #e3f0ff; }
     .muted { color: #999; }
+    .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
+    #mapNote { margin: 14px 0 6px; font-size: 14px; color: #555; max-width: 900px; }
+    #map { height: 420px; max-width: 900px; border: 1px solid #ccc; border-radius: 6px; }
+    .tableWrap { overflow-x: auto; max-width: 900px; }
   </style>
 </head>
 
 <body>
 
   <header>
-    <h1>Curse pe rută</h1>
+    <h1>Curse</h1>
 
     <div class="controls">
       <a href="index.html">&larr; Hartă</a>
+
+      <select id="dayFilter"></select>
 
       <select id="operatorFilter">
         <option value="all">Toți operatorii</option>
@@ -31,37 +41,57 @@
       </select>
 
       <select id="routeFilter"></select>
-      <select id="dayFilter"></select>
+      <select id="vehicleFilter"></select>
     </div>
 
     <div id="status">Se încarcă...</div>
   </header>
 
   <main>
-    <table>
-      <thead>
-        <tr>
-          <th>Cursă</th>
-          <th>Vehicul</th>
-          <th>Prima oară</th>
-          <th>Ultima oară</th>
-          <th>Pinguri</th>
-          <th>Destinație</th>
-        </tr>
-      </thead>
-      <tbody id="rows"></tbody>
-    </table>
+    <div class="tableWrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Rută</th>
+            <th>Cursă</th>
+            <th>Vehicul</th>
+            <th>Prima oară</th>
+            <th>Ultima oară</th>
+            <th>Pinguri</th>
+            <th>Destinație</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+
+    <div id="mapNote"></div>
+    <div id="map"></div>
   </main>
 
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="common.js"></script>
   <script>
     const { OPERATOR_NAMES, escapeHtml, naturalCompare } = Common;
 
     const el = id => document.getElementById(id);
+    const COLORS = ["#e6194b", "#3cb44b", "#4363d8", "#f58231", "#911eb4", "#008080", "#9a6324", "#800000", "#808000", "#000075"];
 
-    let vehicles = {};
-    let days = [];
-    let dayData = {};   // { "operator:route": { tripId: {...} } } for the selected day
+    let vehicles = {};     // data/vehicles.json
+    let rows = [];         // one row per trip + vehicle, for the selected day
+    let positions = {};    // data/positions/<day>.json
+    let selectedKey = null;
+
+    // ---------- map ----------
+
+    const map = L.map("map").setView([47.133, 24.500], 13);
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19,
+      attribution: "&copy; OpenStreetMap contributors"
+    }).addTo(map);
+    const layer = L.layerGroup().addTo(map);
+
+    // ---------- helpers ----------
 
     async function getJson(url, fallback) {
       try {
@@ -72,6 +102,23 @@
       }
     }
 
+    function vehicleText(operator, id) {
+      const plate = vehicles[operator]?.[id]?.licensePlate;
+      return plate && plate.toLowerCase() !== "unknown" ? `${plate} (${id})` : `Vehicul ${id}`;
+    }
+
+    // Points of one vehicle that belong to one trip.
+    // Newer points carry the trip id; older ones are matched by route + time range.
+    function pointsFor(row) {
+      const list = positions[`${row.operator}:${row.id}`] ?? [];
+      return list.filter(p => {
+        if (p[6]) return p[6] === row.tripId;
+        return p[3] === row.route && p[0] >= row.first && p[0] <= row.last;
+      });
+    }
+
+    // ---------- loading ----------
+
     async function load() {
       const [index, vehiclesData] = await Promise.all([
         getJson("data/trips/index.json", { days: [] }),
@@ -79,85 +126,208 @@
       ]);
 
       vehicles = vehiclesData;
-      days = [...(index.days ?? [])].sort().reverse();   // newest first
+      const days = [...(index.days ?? [])].sort().reverse();   // newest first
 
       if (!days.length) {
         el("status").textContent = "Nu există încă curse înregistrate.";
         return;
       }
 
-      el("dayFilter").innerHTML = days
-        .map(d => `<option value="${d}">${d}</option>`).join("");
+      el("dayFilter").innerHTML = days.map(d => `<option value="${d}">${d}</option>`).join("");
 
-      const wantedDay = new URLSearchParams(location.search).get("day");
-      if (days.includes(wantedDay)) el("dayFilter").value = wantedDay;
+      const params = new URLSearchParams(location.search);
+      if (days.includes(params.get("day"))) el("dayFilter").value = params.get("day");
 
       await loadDay();
+
+      // Optional: trips.html?operator=transmixt&vehicle=70
+      const op = params.get("operator");
+      const veh = params.get("vehicle");
+      if (op && veh && [...el("vehicleFilter").options].some(o => o.value === `${op}:${veh}`)) {
+        el("operatorFilter").value = op;
+        fillRoutes();
+        fillVehicles();
+        el("vehicleFilter").value = `${op}:${veh}`;
+        render();
+      }
     }
 
     async function loadDay() {
       el("status").textContent = "Se încarcă...";
-      dayData = await getJson(`data/trips/${el("dayFilter").value}.json`, {});
+      selectedKey = null;
+      const day = el("dayFilter").value;
+
+      const [tripsData, positionsData] = await Promise.all([
+        getJson(`data/trips/${day}.json`, {}),
+        getJson(`data/positions/${day}.json`, {})
+      ]);
+      positions = positionsData;
+
+      rows = [];
+      for (const [key, trips] of Object.entries(tripsData)) {
+        const sep = key.indexOf(":");
+        const operator = key.slice(0, sep);
+        const route = key.slice(sep + 1);
+
+        for (const [tripId, t] of Object.entries(trips)) {
+          for (const id of t.vehicles ?? []) {
+            rows.push({
+              key: `${operator}|${route}|${tripId}|${id}`,
+              operator, route, tripId, id,
+              first: t.first, last: t.last, pings: t.pings,
+              destination: t.destination ?? ""
+            });
+          }
+        }
+      }
+
       fillRoutes();
+      fillVehicles();
       render();
     }
 
-    function fillRoutes() {
+    // ---------- filters ----------
+
+    function operatorRows() {
       const op = el("operatorFilter").value;
+      return rows.filter(r => op === "all" || r.operator === op);
+    }
+
+    function fillRoutes() {
       const current = el("routeFilter").value;
+      const routes = [...new Set(operatorRows().map(r => r.route))].sort(naturalCompare);
 
-      const routes = Object.keys(dayData)
-        .filter(key => op === "all" || key.startsWith(`${op}:`))
-        .sort((a, b) => naturalCompare(a.split(":")[1], b.split(":")[1]));
+      el("routeFilter").innerHTML =
+        `<option value="all">Toate rutele</option>` +
+        routes.map(r => `<option value="${escapeHtml(r)}">Ruta ${escapeHtml(r)}</option>`).join("");
 
-      el("routeFilter").innerHTML = routes.map(key => {
-        const [operator, route] = key.split(":");
-        const label = `Ruta ${route} (${OPERATOR_NAMES[operator] ?? operator})`;
-        return `<option value="${escapeHtml(key)}">${escapeHtml(label)}</option>`;
-      }).join("");
-
-      if (routes.includes(current)) el("routeFilter").value = current;
+      el("routeFilter").value = routes.includes(current) ? current : "all";
     }
 
-    function vehicleText(operator, id) {
-      const plate = vehicles[operator]?.[id]?.licensePlate;
-      return plate ? `${plate} (${id})` : `Vehicul ${id}`;
+    function fillVehicles() {
+      const current = el("vehicleFilter").value;
+      const route = el("routeFilter").value;
+
+      const options = new Map();
+      for (const r of operatorRows()) {
+        if (route !== "all" && r.route !== route) continue;
+        options.set(`${r.operator}:${r.id}`, vehicleText(r.operator, r.id));
+      }
+
+      const sorted = [...options.entries()].sort((a, b) => naturalCompare(a[1], b[1]));
+
+      el("vehicleFilter").innerHTML =
+        `<option value="all">Toate vehiculele</option>` +
+        sorted.map(([value, label]) => `<option value="${escapeHtml(value)}">${escapeHtml(label)}</option>`).join("");
+
+      el("vehicleFilter").value = options.has(current) ? current : "all";
     }
+
+    function filteredRows() {
+      const route = el("routeFilter").value;
+      const vehicle = el("vehicleFilter").value;
+
+      return operatorRows()
+        .filter(r => (route === "all" || r.route === route) &&
+                     (vehicle === "all" || `${r.operator}:${r.id}` === vehicle))
+        .sort((a, b) => a.first.localeCompare(b.first) || naturalCompare(a.route, b.route));
+    }
+
+    // ---------- rendering ----------
 
     function render() {
-      const key = el("routeFilter").value;
-      const trips = Object.entries(dayData[key] ?? {})
-        .sort((a, b) => a[1].first.localeCompare(b[1].first));
+      const shown = filteredRows();
 
-      if (!trips.length) {
-        el("rows").innerHTML = "";
-        el("status").textContent = "Nicio cursă pentru această selecție";
+      if (!shown.some(r => r.key === selectedKey)) selectedKey = null;
+
+      const colorOf = new Map(shown.map((r, i) => [r.key, COLORS[i % COLORS.length]]));
+
+      el("rows").innerHTML = shown.map(r => `
+        <tr data-key="${escapeHtml(r.key)}" class="${r.key === selectedKey ? "selected" : ""}">
+          <td><span class="swatch" style="background:${colorOf.get(r.key)}"></span>${escapeHtml(r.route)}</td>
+          <td>${escapeHtml(r.tripId)}</td>
+          <td>${escapeHtml(vehicleText(r.operator, r.id))}</td>
+          <td>${escapeHtml(r.first)}</td>
+          <td>${escapeHtml(r.last)}</td>
+          <td>${r.pings}</td>
+          <td class="${r.destination ? "" : "muted"}">${escapeHtml(r.destination || "-")}</td>
+        </tr>`).join("");
+
+      el("status").textContent = shown.length
+        ? `${shown.length} curse pe ${el("dayFilter").value}`
+        : "Nicio cursă pentru această selecție";
+
+      drawMap(shown, colorOf);
+    }
+
+    function drawMap(shown, colorOf) {
+      layer.clearLayers();
+
+      let toDraw = [];
+      if (selectedKey) {
+        toDraw = shown.filter(r => r.key === selectedKey);
+      } else if (el("vehicleFilter").value !== "all") {
+        toDraw = shown;
+      }
+
+      if (!toDraw.length) {
+        el("mapNote").textContent = shown.length
+          ? "Alege un vehicul sau apasă pe o cursă ca să vezi pe hartă unde a fost pingul."
+          : "";
         return;
       }
 
-      const operator = key.split(":")[0];
+      const bounds = [];
+      let pointCount = 0;
 
-      el("rows").innerHTML = trips.map(([tripId, t]) => {
-        const buses = t.vehicles.map(id =>
-          `<a href="history.html?operator=${encodeURIComponent(operator)}&id=${encodeURIComponent(id)}">${escapeHtml(vehicleText(operator, id))}</a>`
-        ).join(", ");
+      for (const row of toDraw) {
+        const color = colorOf.get(row.key);
+        const points = pointsFor(row);
 
-        return `<tr>
-          <td>${escapeHtml(tripId)}</td>
-          <td>${buses}</td>
-          <td>${escapeHtml(t.first)}</td>
-          <td>${escapeHtml(t.last)}</td>
-          <td>${t.pings}</td>
-          <td class="${t.destination ? "" : "muted"}">${escapeHtml(t.destination || "-")}</td>
-        </tr>`;
-      }).join("");
+        const latlngs = points.map(p => [p[1], p[2]]);
+        if (latlngs.length > 1) {
+          L.polyline(latlngs, { color, weight: 3, opacity: 0.6, dashArray: "6 6" }).addTo(layer);
+        }
 
-      el("status").textContent = `${trips.length} curse înregistrate`;
+        for (const p of points) {
+          L.circleMarker([p[1], p[2]], {
+            radius: 7, color: "#fff", weight: 2, fillColor: color, fillOpacity: 0.95
+          })
+            .bindPopup(
+              `<strong>${escapeHtml(p[0])}</strong><br>` +
+              `Ruta ${escapeHtml(row.route)} &bull; cursa ${escapeHtml(row.tripId)}<br>` +
+              `${escapeHtml(vehicleText(row.operator, row.id))}` +
+              (p[4] ? `<br>${escapeHtml(p[4])}` : "")
+            )
+            .addTo(layer);
+
+          bounds.push([p[1], p[2]]);
+          pointCount++;
+        }
+      }
+
+      if (!pointCount) {
+        el("mapNote").textContent = "Nu există poziții înregistrate pentru această selecție.";
+        return;
+      }
+
+      el("mapNote").textContent = `${pointCount} poziții afișate`;
+      map.fitBounds(bounds, { padding: [30, 30], maxZoom: 16 });
     }
 
-    el("operatorFilter").addEventListener("change", () => { fillRoutes(); render(); });
-    el("routeFilter").addEventListener("change", render);
+    // ---------- events ----------
+
+    el("rows").addEventListener("click", e => {
+      const tr = e.target.closest("tr");
+      if (!tr) return;
+      selectedKey = selectedKey === tr.dataset.key ? null : tr.dataset.key;
+      render();
+    });
+
     el("dayFilter").addEventListener("change", loadDay);
+    el("operatorFilter").addEventListener("change", () => { fillRoutes(); fillVehicles(); render(); });
+    el("routeFilter").addEventListener("change", () => { fillVehicles(); render(); });
+    el("vehicleFilter").addEventListener("change", render);
 
     load();
   </script>
