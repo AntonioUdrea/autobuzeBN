@@ -1680,7 +1680,8 @@
     "transmixt:200": [{"route":"358 Bistrița - Fântânele","from":"06:30","to":"07:15","polls":4,"directions":["Fintinele - Bistrita"],"trips":["30.21777"]},{"route":"358 Bistrița - Fântânele","from":"14:15","to":"15:30","polls":3,"directions":["Bistrita - Fintinele"],"trips":["30.21776"]}]
   },
   "2026-12-22": {
-    "ani-tour:9": [{"route":"633 Bistrița - Săsarm","from":"05:01","to":"05:01","polls":1,"directions":["Bistrita Autogara/Rodnei"]}],
-    "ani-tour:12": [{"route":"632 Năsăud - Runcu Salvei","from":"05:01","to":"05:01","polls":1,"directions":["Runcu Salvei"]}]
+    "ani-tour:9": [{"route":"633 Bistrița - Săsarm","from":"05:01","to":"05:15","polls":2,"directions":["Bistrita Autogara/Rodnei"]}],
+    "ani-tour:12": [{"route":"632 Năsăud - Runcu Salvei","from":"05:01","to":"05:15","polls":2,"directions":["Runcu Salvei"]}],
+    "transmixt:167": [{"route":"363 Bistrița - Urmeniș","from":"05:15","to":"05:15","polls":1,"directions":["Urmenis - Bistrita"]}]
   }
 }
