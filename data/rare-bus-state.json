@@ -1,4 +1,15 @@
 {
   "date": "2026-12-22",
-  "buses": {}
+  "buses": {
+    "transmixt:62": {
+      "route": "8",
+      "rare": true,
+      "unusual": false
+    },
+    "transmixt:41": {
+      "route": "13",
+      "rare": true,
+      "unusual": false
+    }
+  }
 }
