@@ -3099,8 +3099,8 @@
     },
     "1.3685": {
       "first": "22:00",
-      "last": "22:15",
-      "pings": 2,
+      "last": "22:30",
+      "pings": 3,
       "vehicles": [
         "71"
       ],
@@ -4596,6 +4596,24 @@
         "188"
       ],
       "destination": "53 AVICOLA"
+    },
+    "1.4848": {
+      "first": "22:30",
+      "last": "22:30",
+      "pings": 1,
+      "vehicles": [
+        "177"
+      ],
+      "destination": "53 AVICOLA"
+    },
+    "1.4935": {
+      "first": "22:30",
+      "last": "22:30",
+      "pings": 1,
+      "vehicles": [
+        "188"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "ani-tour:808 Bistrița - Lunca Ilvei": {
@@ -6562,6 +6580,15 @@
         "63"
       ],
       "destination": "77 C R VIVU"
+    },
+    "1.4084": {
+      "first": "22:30",
+      "last": "22:30",
+      "pings": 1,
+      "vehicles": [
+        "63"
+      ],
+      "destination": "164 TARPIULUI"
     }
   },
   "transmixt:7": {
