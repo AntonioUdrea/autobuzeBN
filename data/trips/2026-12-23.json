@@ -1,0 +1,24 @@
+{
+  "transmixt:358 Bistrița - Fântânele": {
+    "25.21648": {
+      "first": "05:00",
+      "last": "05:00",
+      "pings": 1,
+      "vehicles": [
+        "164"
+      ],
+      "destination": "Fintinele - Bistrita"
+    }
+  },
+  "ani-tour:633 Bistrița - Săsarm": {
+    "8.299": {
+      "first": "05:00",
+      "last": "05:00",
+      "pings": 1,
+      "vehicles": [
+        "9"
+      ],
+      "destination": "Bistrita Autogara/Rodnei"
+    }
+  }
+}
