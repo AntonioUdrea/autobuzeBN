@@ -2,8 +2,8 @@
   "transmixt:358 Bistrița - Fântânele": {
     "25.21648": {
       "first": "05:00",
-      "last": "05:00",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "164"
       ],
@@ -13,8 +13,8 @@
   "ani-tour:633 Bistrița - Săsarm": {
     "8.299": {
       "first": "05:00",
-      "last": "05:30",
-      "pings": 3,
+      "last": "05:45",
+      "pings": 4,
       "vehicles": [
         "9"
       ],
@@ -24,8 +24,8 @@
   "transmixt:502 Bistrița - Mureșenii Bârgăului": {
     "52.21949": {
       "first": "05:15",
-      "last": "05:30",
-      "pings": 2,
+      "last": "05:45",
+      "pings": 3,
       "vehicles": [
         "122"
       ],
@@ -35,8 +35,8 @@
   "transmixt:363 Bistrița - Urmeniș": {
     "50.21766": {
       "first": "05:15",
-      "last": "05:30",
-      "pings": 2,
+      "last": "05:45",
+      "pings": 3,
       "vehicles": [
         "167"
       ],
@@ -46,19 +46,37 @@
   "transmixt:1": {
     "1.4583": {
       "first": "05:30",
-      "last": "05:30",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "70"
       ],
       "destination": "1 PASARELA"
+    },
+    "1.4418": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "75"
+      ],
+      "destination": "12 STEFAN CEL MARE"
+    },
+    "1.20510": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "12 STEFAN CEL MARE"
     }
   },
   "transmixt:3": {
     "1.1228": {
       "first": "05:30",
-      "last": "05:30",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "34"
       ],
@@ -66,8 +84,8 @@
     },
     "1.1229": {
       "first": "05:30",
-      "last": "05:30",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "142"
       ],
@@ -77,8 +95,8 @@
   "transmixt:476 Bistrița - Budacu de Sus (via Satu Nou)": {
     "52.21933": {
       "first": "05:30",
-      "last": "05:30",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "8"
       ],
@@ -88,8 +106,8 @@
   "transmixt:247 Beclean - Jimbor": {
     "25.21639": {
       "first": "05:30",
-      "last": "05:30",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "161"
       ],
@@ -99,23 +117,76 @@
   "transmixt:2": {
     "1.4849": {
       "first": "05:30",
-      "last": "05:30",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "197"
       ],
       "destination": "28 VIISOARA"
+    },
+    "1.4762": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "72"
+      ],
+      "destination": "53 AVICOLA"
     }
   },
   "ani-tour:808 Bistrița - Lunca Ilvei": {
     "8.335": {
       "first": "05:30",
-      "last": "05:30",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "1"
       ],
       "destination": "Bistrita Autogara/Rodnei"
+    }
+  },
+  "transmixt:493 Bistrița - Gledin": {
+    "25.20717": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "107"
+      ],
+      "destination": "GLEDIN- BISTRITA"
+    }
+  },
+  "transmixt:911 Bistrița - Șanț": {
+    "25.20654": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "120"
+      ],
+      "destination": "SANT- BISTRITA"
+    }
+  },
+  "transmixt:367 Bistrița - Pinticu": {
+    "25.21682": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "168"
+      ],
+      "destination": "Pinticu - Bistrita"
+    }
+  },
+  "transmixt:9": {
+    "1.4016": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "61"
+      ],
+      "destination": "141 GHINDA"
     }
   }
 }
