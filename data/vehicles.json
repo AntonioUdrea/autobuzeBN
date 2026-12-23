@@ -243,6 +243,10 @@
       "licensePlate": "B 161 TMX",
       "model": "Mercedes-Benz Sprinter"
     },
+    "102": {
+      "licensePlate": "B 163 TMX",
+      "model": "Mercedes-Benz Sprinter"
+    },
     "103": {
       "licensePlate": "B 166 TMX",
       "model": "Mercedes-Benz Sprinter"
@@ -418,7 +422,7 @@
       "assignedRoutes": ["244 Beclean - Cireșoaia", "247 Beclean - Jimbor"]
     },
     "162": {
-      "licensePlate": "B 163 TMX",
+      "licensePlate": "B 176 TMX",
       "model": "Mercedes-Benz Sprinter",
       "assignedRoutes": ["244 Beclean - Cireșoaia", "252 Beclean - Agrișu de Jos"]
     },
@@ -694,8 +698,8 @@
       "assignedRoutes": ["723 Bistrița - Romuli", "721 Bistrița - Dealul Ștefăniței", "818 Năsăud - Parva"]
     },
     "33": {
-      "licensePlate": "BN 07 EXM",
-      "model": "Akia Hess Ultra LF9",
+      "licensePlate": "",
+      "model": "",
       "assignedRoutes": ["818 Năsăud - Parva"]
     }
   }
