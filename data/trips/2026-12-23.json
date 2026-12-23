@@ -13,12 +13,34 @@
   "ani-tour:633 Bistrița - Săsarm": {
     "8.299": {
       "first": "05:00",
-      "last": "05:00",
-      "pings": 1,
+      "last": "05:15",
+      "pings": 2,
       "vehicles": [
         "9"
       ],
       "destination": "Bistrita Autogara/Rodnei"
+    }
+  },
+  "transmixt:502 Bistrița - Mureșenii Bârgăului": {
+    "52.21949": {
+      "first": "05:15",
+      "last": "05:15",
+      "pings": 1,
+      "vehicles": [
+        "122"
+      ],
+      "destination": "MURESENII BARGAULUI- BISTRITA"
+    }
+  },
+  "transmixt:363 Bistrița - Urmeniș": {
+    "50.21766": {
+      "first": "05:15",
+      "last": "05:15",
+      "pings": 1,
+      "vehicles": [
+        "167"
+      ],
+      "destination": "Urmenis - Bistrita"
     }
   }
 }

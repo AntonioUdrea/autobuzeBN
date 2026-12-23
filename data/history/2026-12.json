@@ -1785,7 +1785,9 @@
     "transmixt:200": [{"route":"358 Bistrița - Fântânele","from":"06:31","to":"07:15","polls":4,"directions":["Fintinele - Bistrita"]}]
   },
   "2026-12-23": {
-    "ani-tour:9": [{"route":"633 Bistrița - Săsarm","from":"05:00","to":"05:00","polls":1,"directions":["Bistrita Autogara/Rodnei"],"trips":["8.299"]}],
-    "transmixt:164": [{"route":"358 Bistrița - Fântânele","from":"05:00","to":"05:00","polls":1,"directions":["Fintinele - Bistrita"],"trips":["25.21648"]}]
+    "ani-tour:9": [{"route":"633 Bistrița - Săsarm","from":"05:00","to":"05:15","polls":2,"directions":["Bistrita Autogara/Rodnei"],"trips":["8.299"]}],
+    "transmixt:122": [{"route":"502 Bistrița - Mureșenii Bârgăului","from":"05:15","to":"05:15","polls":1,"directions":["MURESENII BARGAULUI- BISTRITA"],"trips":["52.21949"]}],
+    "transmixt:164": [{"route":"358 Bistrița - Fântânele","from":"05:00","to":"05:00","polls":1,"directions":["Fintinele - Bistrita"],"trips":["25.21648"]}],
+    "transmixt:167": [{"route":"363 Bistrița - Urmeniș","from":"05:15","to":"05:15","polls":1,"directions":["Urmenis - Bistrita"],"trips":["50.21766"]}]
   }
 }
