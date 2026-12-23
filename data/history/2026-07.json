@@ -48,6 +48,7 @@
     "transmixt:49": [{"route":"6"}],
     "transmixt:62": [{"route":"13"}],
     "transmixt:83": [{"route":"18"}],
+    "transmixt:87": [{"route":"4","from":"07:00","to":"21:30","polls":59,"directions":["tur","UNIREA- VIISOARA"]}],
     "transmixt:145": [{"route":"2"}]
   },
   "2026-07-11": {
