@@ -18,9 +18,12 @@
     li.next { background: #e3f0ff; font-weight: bold; }
     #legend { margin-top: 12px; font-size: 13px; color: #555; }
     .tabs button.on { font-weight: bold; background: #e3f0ff; border-color: #4363d8; }
-    .tour { max-width: 700px; margin-bottom: 18px; }
-    .tour h3 { margin: 0 0 4px; font-size: 16px; }
-    .tour.wanted h3 { background: #ffe9a8; }
+    [hidden] { display: none !important; }
+    .tour { max-width: 700px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 8px; background: #fff; }
+    .tour summary { padding: 10px 12px; cursor: pointer; font-size: 15px; }
+    .tour summary button { margin-left: 10px; }
+    .tour[open] summary { border-bottom: 1px solid #ddd; }
+    .tour.wanted summary { background: #ffe9a8; }
     .tour table { width: 100%; border-collapse: collapse; font-size: 14px; }
     .tour td { padding: 5px 6px; border-bottom: 1px solid #ddd; vertical-align: top; }
     tr.live { background: #e3f0ff; font-weight: bold; }
@@ -181,6 +184,9 @@
           .flatMap(([, tours]) => Object.entries(tours).flatMap(([tour, list]) =>
             list.map(t => ({ ...t, tour, routeId: rid })))));
 
+      // Keep opened cards open when the list is redrawn
+      const open = new Set([...el("tours").querySelectorAll("details[open]")].map(d => d.dataset.key));
+
       const names = [...new Set(all.filter(t => t.routeId === routeId).map(t => t.tour))].sort(naturalCompare);
 
       el("tours").innerHTML = names.map(name => {
@@ -188,17 +194,17 @@
         const blocks = new Set(own.map(t => t.block).filter(Boolean));
         const trips = all.filter(t => own.includes(t) || blocks.has(t.block)).sort((a, b) => a.time.localeCompare(b.time));
 
-        let lastVehicle = null;
+        let lastVehicle = null, liveVehicle = null;
         const rows = trips.map(t => {
           const bus = today ? live.find(b => b.operator === operator && String(b.tripId) === t.trip) : null;
           const ids = bus ? [String(bus.vehicleId)] : recorded[`${operator}|${t.trip}`] ?? [];
+          if (bus) liveVehicle = String(bus.vehicleId);
           if (ids.length) lastVehicle = ids[ids.length - 1];
 
           const expected = !ids.length && lastVehicle && today && t.time > now;
           const shown = expected ? [lastVehicle] : ids;
           const cell = shown.map(id =>
-            `<a href="history.html?operator=${encodeURIComponent(operator)}&id=${encodeURIComponent(id)}">${escapeHtml(plate(operator, id))}</a>` +
-            ` <button type="button" data-key="${escapeHtml(`${operator}:${id}`)}">Harta</button>`).join("<br>");
+            `<a href="history.html?operator=${encodeURIComponent(operator)}&id=${encodeURIComponent(id)}">${escapeHtml(plate(operator, id))}</a>`).join("<br>");
 
           const other = t.routeId !== routeId;
           const line = other ? `<br>linia ${escapeHtml(routes[operator]?.[t.routeId]?.indicative ?? t.routeId)}` : "";
@@ -217,8 +223,14 @@
           </tr>`;
         }).join("");
 
-        return `<section class="tour ${name === wantedTour ? "wanted" : ""}" data-tour="${escapeHtml(name)}">
-          <h3>Grafic ${escapeHtml(name)}</h3><table>${rows}</table></section>`;
+        const current = liveVehicle ?? lastVehicle;
+        const cardKey = `${operator}|${routeId}|${name}`;
+        const isOpen = open.has(cardKey) || name === wantedTour;
+
+        return `<details class="tour ${name === wantedTour ? "wanted" : ""}" data-key="${escapeHtml(cardKey)}" ${isOpen ? "open" : ""}>
+          <summary><strong>Grafic: ${escapeHtml(name)}</strong> (${current ? escapeHtml(plate(operator, current)) : "fără vehicul"})
+            ${current ? `<button type="button" data-vehicle="${escapeHtml(`${operator}:${current}`)}">Harta</button>` : ""}</summary>
+          <table>${rows}</table></details>`;
       }).join("");
 
       el("status").textContent = (names.length ? `${names.length} grafice` : "Nu există grafice pentru această zi.") + (today ? liveNote : "");
@@ -264,9 +276,10 @@
     }
 
     el("tours").addEventListener("click", e => {
-      const button = e.target.closest("button[data-key]");
+      const button = e.target.closest("button[data-vehicle]");
       if (!button) return;
-      mapKey = button.dataset.key;
+      e.preventDefault();   // do not open or close the card
+      mapKey = button.dataset.vehicle;
       el("mapTitle").textContent = plate(...mapKey.split(":"));
       el("mapNote").textContent = "Se încarcă...";
       el("mapDialog").showModal();
