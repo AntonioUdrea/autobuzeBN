@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Orare - Bistrița Bus Tracker</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="style.css">
   <style>
     header a { color: white; }
@@ -16,6 +17,17 @@
     li.past { color: #999; }
     li.next { background: #e3f0ff; font-weight: bold; }
     #legend { margin-top: 12px; font-size: 13px; color: #555; }
+    .tabs button.on { font-weight: bold; background: #e3f0ff; border-color: #4363d8; }
+    .tour { max-width: 700px; margin-bottom: 18px; }
+    .tour h3 { margin: 0 0 4px; font-size: 16px; }
+    .tour.wanted h3 { background: #ffe9a8; }
+    .tour table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .tour td { padding: 5px 6px; border-bottom: 1px solid #ddd; vertical-align: top; }
+    tr.live { background: #e3f0ff; font-weight: bold; }
+    tr.other, .expected { color: #888; }
+    .expected { font-style: italic; }
+    #mapDialog { width: min(520px, 94vw); padding: 10px; border: 0; border-radius: 8px; }
+    #dayMap { height: min(380px, 60vh); margin-top: 8px; }
   </style>
 </head>
 <body>
@@ -23,6 +35,7 @@
     <h1>Orare</h1>
     <div class="controls">
       <a href="index.html">&larr; Hartă</a>
+      <span class="tabs"><button type="button" data-tab="orar">Orar</button> <button type="button" data-tab="rep">Repartizări</button></span>
       <select id="routeFilter" aria-label="Linia"></select>
       <input type="date" id="dateFilter" aria-label="Data">
     </div>
@@ -32,8 +45,16 @@
   <main>
     <div class="columns" id="columns"></div>
     <div id="legend"></div>
+    <div id="tours"></div>
   </main>
 
+  <dialog id="mapDialog">
+    <strong id="mapTitle"></strong> <button type="button" id="mapClose">Închide</button>
+    <div id="mapNote"></div>
+    <div id="dayMap"></div>
+  </dialog>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="common.js"></script>
   <script>
     const { OPERATOR_NAMES, escapeHtml, naturalCompare, bucharestDate, bucharestTime } = Common;
@@ -60,6 +81,16 @@
       const date = el("dateFilter").value;
       const route = schedules[operator]?.[routeId];
       if (!route || !date) return;
+
+      const url = new URL(location.href);
+      url.searchParams.set("route", el("routeFilter").value);
+      url.searchParams.set("tab", tab);
+      history.replaceState(null, "", url);
+
+      document.querySelectorAll("[data-tab]").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
+      el("columns").hidden = el("legend").hidden = tab !== "orar";
+      el("tours").hidden = tab !== "rep";
+      if (tab === "rep") return renderTours(operator, routeId, date);
 
       const trips = Object.entries(route.calendars)
         .filter(([number]) => runs(calendars[operator]?.[number], date))
@@ -94,11 +125,173 @@
       el("status").textContent = trips.length
         ? `${trips.length} plecări`
         : "Nu există orar introdus pentru această zi.";
-
-      const url = new URL(location.href);
-      url.searchParams.set("route", el("routeFilter").value);
-      history.replaceState(null, "", url);
     }
+
+    // ---------- Repartizări ----------
+
+    const params = new URLSearchParams(location.search);
+    let tab = params.get("tab") === "rep" ? "rep" : "orar";
+    let wantedTour = params.get("tour");
+    let vehicles = {}, live = [], recorded = {}, recordedDate = "", recordedAt = 0;
+    let liveNote = "", busy = false, map, marker, mapKey = null;
+
+    const plate = (op, id) => {
+      const p = vehicles[op]?.[id]?.licensePlate;
+      return p && p.toLowerCase() !== "unknown" ? `${p} (${id})` : `Vehicul ${id}`;
+    };
+
+    async function refresh() {
+      if (busy || document.hidden || tab !== "rep") return;
+      busy = true;
+      try {
+        const date = el("dateFilter").value;
+
+        // What the bot recorded on the selected day (re-read once a minute)
+        if (date !== recordedDate || Date.now() - recordedAt > 60000) {
+          const data = await getJson(`data/trips/${date}.json`).catch(() => ({}));
+          recorded = {};   // "operator|tripId" -> vehicle ids
+          for (const [key, trips] of Object.entries(data)) {
+            const operator = key.split(":")[0];
+            for (const [trip, t] of Object.entries(trips)) (recorded[`${operator}|${trip}`] ??= []).push(...t.vehicles);
+          }
+          recordedDate = date;
+          recordedAt = Date.now();
+        }
+
+        if (date === bucharestDate()) {
+          const { buses, failed } = await Common.fetchAllVehicles();
+          live = buses.filter(b => b.vehicleId != null && !failed.includes(b.operatorName));
+          liveNote = failed.length ? ` • Nu s-a putut încărca: ${failed.join(", ")}` : "";
+        }
+        render();
+        updateMap();
+      } finally {
+        busy = false;
+      }
+    }
+
+    function renderTours(operator, routeId, date) {
+      const today = date === bucharestDate();
+      const now = bucharestTime();
+
+      // Every trip of this operator that runs on the date, on all routes
+      const all = Object.entries(schedules[operator] ?? {}).flatMap(([rid, r]) =>
+        Object.entries(r.calendars)
+          .filter(([number]) => runs(calendars[operator]?.[number], date))
+          .flatMap(([, tours]) => Object.entries(tours).flatMap(([tour, list]) =>
+            list.map(t => ({ ...t, tour, routeId: rid })))));
+
+      const names = [...new Set(all.filter(t => t.routeId === routeId).map(t => t.tour))].sort(naturalCompare);
+
+      el("tours").innerHTML = names.map(name => {
+        const own = all.filter(t => t.routeId === routeId && t.tour === name);
+        const blocks = new Set(own.map(t => t.block).filter(Boolean));
+        const trips = all.filter(t => own.includes(t) || blocks.has(t.block)).sort((a, b) => a.time.localeCompare(b.time));
+
+        let lastVehicle = null;
+        const rows = trips.map(t => {
+          const bus = today ? live.find(b => b.operator === operator && String(b.tripId) === t.trip) : null;
+          const ids = bus ? [String(bus.vehicleId)] : recorded[`${operator}|${t.trip}`] ?? [];
+          if (ids.length) lastVehicle = ids[ids.length - 1];
+
+          const expected = !ids.length && lastVehicle && today && t.time > now;
+          const shown = expected ? [lastVehicle] : ids;
+          const cell = shown.map(id =>
+            `<a href="history.html?operator=${encodeURIComponent(operator)}&id=${encodeURIComponent(id)}">${escapeHtml(plate(operator, id))}</a>` +
+            ` <button type="button" data-key="${escapeHtml(`${operator}:${id}`)}">Harta</button>`).join("<br>");
+
+          const other = t.routeId !== routeId;
+          const line = other ? `<br>linia ${escapeHtml(routes[operator]?.[t.routeId]?.indicative ?? t.routeId)}` : "";
+
+          let note = "";
+          if (bus && Number.isFinite(Number(bus.delaySeconds))) {
+            const d = Common.describeDelay(Number(bus.delaySeconds));
+            note = d.kind === "late" ? `${d.minutes} min întârziere` : d.kind === "early" ? `${d.minutes} min în avans` : "la timp";
+          }
+
+          return `<tr class="${bus ? "live" : other ? "other" : ""}">
+            <td>${escapeHtml(t.time)}</td>
+            <td>${escapeHtml(t.dir)}${line}</td>
+            <td class="${expected ? "expected" : ""}">${cell || "-"}${expected ? "<br>estimat" : ""}</td>
+            <td>${note}</td>
+          </tr>`;
+        }).join("");
+
+        return `<section class="tour ${name === wantedTour ? "wanted" : ""}" data-tour="${escapeHtml(name)}">
+          <h3>Grafic ${escapeHtml(name)}</h3><table>${rows}</table></section>`;
+      }).join("");
+
+      el("status").textContent = (names.length ? `${names.length} grafice` : "Nu există grafice pentru această zi.") + (today ? liveNote : "");
+
+      const target = wantedTour && el("tours").querySelector(".wanted");
+      if (target && (!today || live.length)) {
+        target.scrollIntoView();
+        wantedTour = null;
+      }
+    }
+
+    // ---------- map for one vehicle ----------
+
+    async function updateMap() {
+      if (!mapKey) return;
+      const key = mapKey;
+      const [operator, id] = key.split(":");
+      const bus = el("dateFilter").value === bucharestDate()
+        ? live.find(b => b.operator === operator && String(b.vehicleId) === id) : null;
+      let position = bus && Common.getPosition(bus);
+      let note = "Poziție în timp real";
+
+      if (!position) {
+        const data = await getJson(`data/positions/${el("dateFilter").value}.json`).catch(() => ({}));
+        const last = data[key]?.at(-1);
+        if (last) position = [last[1], last[2]];
+        note = last ? `Ultima poziție înregistrată: ${last[0]}` : "Nu există poziții pentru acest vehicul.";
+      }
+      if (key !== mapKey) return;
+
+      el("mapNote").textContent = note;
+      if (!position) return;
+
+      if (!marker) {
+        marker = L.marker(position, {
+          icon: L.icon({ iconUrl: "markerBus.png", iconSize: [75, 65], iconAnchor: [35, 32] })
+        }).addTo(map);
+        map.setView(position, 15);
+      } else {
+        marker.setLatLng(position);
+        map.panTo(position);
+      }
+    }
+
+    el("tours").addEventListener("click", e => {
+      const button = e.target.closest("button[data-key]");
+      if (!button) return;
+      mapKey = button.dataset.key;
+      el("mapTitle").textContent = plate(...mapKey.split(":"));
+      el("mapNote").textContent = "Se încarcă...";
+      el("mapDialog").showModal();
+
+      if (!map) {
+        map = L.map("dayMap").setView([47.133, 24.5], 13);
+        L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+          maxZoom: 19, attribution: "&copy; OpenStreetMap contributors"
+        }).addTo(map);
+      }
+      marker?.remove();
+      marker = null;
+      map.invalidateSize();
+      updateMap();
+    });
+
+    el("mapClose").addEventListener("click", () => el("mapDialog").close());
+    el("mapDialog").addEventListener("close", () => { mapKey = null; });
+    document.querySelectorAll("[data-tab]").forEach(b => b.addEventListener("click", () => {
+      tab = b.dataset.tab;
+      render();
+      refresh();
+    }));
+    el("dateFilter").addEventListener("change", () => { live = []; recorded = {}; refresh(); });
+    setInterval(refresh, 10000);
 
     async function load() {
       try {
@@ -124,7 +317,9 @@
         if (options.some(o => o.value === wanted)) el("routeFilter").value = wanted;
 
         el("dateFilter").value = bucharestDate();
+        vehicles = await getJson("data/vehicles.json").catch(() => ({}));
         render();
+        refresh();
       } catch (error) {
         console.error(error);
         el("status").textContent = `Eroare la încărcare: ${error.message}`;
