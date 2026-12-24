@@ -2671,6 +2671,575 @@
     }
    }
   },
+  "21": {
+   "dirs": {
+    "Odobescu - Subcetate ANL": {
+     "col": 0,
+     "short": false
+    },
+    "Subcetate ANL - Odobescu": {
+     "col": 1,
+     "short": false
+    }
+   },
+   "calendars": {
+    "1": {
+     "13A": [
+      {
+       "trip": "1.21381",
+       "time": "06:00",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21382",
+       "time": "06:30",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21383",
+       "time": "07:00",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21384",
+       "time": "07:30",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21385",
+       "time": "08:00",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21386",
+       "time": "08:30",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21387",
+       "time": "09:00",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21388",
+       "time": "09:30",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21393",
+       "time": "10:00",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21390",
+       "time": "10:30",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21391",
+       "time": "11:00",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21392",
+       "time": "11:30",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21394",
+       "time": "13:00",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21395",
+       "time": "13:30",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21396",
+       "time": "14:00",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21397",
+       "time": "14:30",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21398",
+       "time": "15:00",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21399",
+       "time": "15:30",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21400",
+       "time": "16:00",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21401",
+       "time": "16:30",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21402",
+       "time": "17:00",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21403",
+       "time": "17:30",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21404",
+       "time": "18:00",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21405",
+       "time": "18:30",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21406",
+       "time": "19:00",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21407",
+       "time": "19:30",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21408",
+       "time": "20:00",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21409",
+       "time": "20:30",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21410",
+       "time": "21:00",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21411",
+       "time": "21:30",
+       "dir": "Subcetate ANL - Odobescu"
+      }
+     ],
+     "13B": [
+      {
+       "trip": "1.21326",
+       "time": "06:00",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21327",
+       "time": "06:30",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21328",
+       "time": "07:00",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21329",
+       "time": "07:30",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21330",
+       "time": "08:00",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21331",
+       "time": "08:30",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21332",
+       "time": "09:00",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21333",
+       "time": "09:30",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21334",
+       "time": "10:00",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21335",
+       "time": "10:30",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21336",
+       "time": "12:00",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21337",
+       "time": "12:30",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21338",
+       "time": "13:00",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21339",
+       "time": "13:30",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21340",
+       "time": "14:00",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21341",
+       "time": "14:30",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21342",
+       "time": "15:00",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21343",
+       "time": "15:30",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21344",
+       "time": "16:00",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21345",
+       "time": "16:30",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21346",
+       "time": "17:00",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21347",
+       "time": "17:30",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21348",
+       "time": "18:00",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21349",
+       "time": "18:30",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21350",
+       "time": "19:00",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21351",
+       "time": "19:30",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21352",
+       "time": "20:00",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21353",
+       "time": "20:30",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21354",
+       "time": "21:00",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21355",
+       "time": "21:30",
+       "dir": "Odobescu - Subcetate ANL"
+      }
+     ],
+     "13C": [
+      {
+       "trip": "1.21356",
+       "time": "06:15",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21357",
+       "time": "06:45",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21358",
+       "time": "07:15",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21359",
+       "time": "07:45",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21360",
+       "time": "08:15",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21361",
+       "time": "08:45",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21362",
+       "time": "09:15",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21363",
+       "time": "09:45",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21364",
+       "time": "10:15",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21365",
+       "time": "10:45",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21366",
+       "time": "11:15",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21367",
+       "time": "11:45",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21368",
+       "time": "12:15",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21369",
+       "time": "12:45",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21370",
+       "time": "13:15",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21371",
+       "time": "13:45",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21372",
+       "time": "14:15",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21373",
+       "time": "14:45",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21374",
+       "time": "15:15",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21375",
+       "time": "15:45",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21376",
+       "time": "16:15",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21377",
+       "time": "16:45",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21378",
+       "time": "17:15",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21379",
+       "time": "17:45",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21380",
+       "time": "18:15",
+       "dir": "Subcetate ANL - Odobescu"
+      }
+     ],
+     "13D": [
+      {
+       "trip": "1.21412",
+       "time": "06:15",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21413",
+       "time": "06:45",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21414",
+       "time": "07:15",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21415",
+       "time": "07:45",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21416",
+       "time": "08:15",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21417",
+       "time": "08:45",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21418",
+       "time": "09:15",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21419",
+       "time": "09:45",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21421",
+       "time": "10:15",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21420",
+       "time": "10:45",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21422",
+       "time": "11:15",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21423",
+       "time": "11:45",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21424",
+       "time": "12:15",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21425",
+       "time": "12:45",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21426",
+       "time": "13:15",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21427",
+       "time": "13:45",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21428",
+       "time": "14:15",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21429",
+       "time": "14:45",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21430",
+       "time": "15:15",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21431",
+       "time": "15:45",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21432",
+       "time": "16:15",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21433",
+       "time": "16:45",
+       "dir": "Subcetate ANL - Odobescu"
+      },
+      {
+       "trip": "1.21434",
+       "time": "17:15",
+       "dir": "Odobescu - Subcetate ANL"
+      },
+      {
+       "trip": "1.21435",
+       "time": "17:45",
+       "dir": "Subcetate ANL - Odobescu"
+      }
+     ]
+    }
+   }
+  },
   "40": {
    "dirs": {
     "Viișoara - Unirea": {
