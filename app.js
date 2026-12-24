@@ -19,6 +19,7 @@ let refreshTimer = null;
 
 const markers = new Map();        // vehicle.key -> Leaflet marker
 const warnedRoutes = new Set();
+const tourByTrip = new Map();     // "operator|tripId" -> { routeId, tour }
 
 const $ = id => document.getElementById(id);
 
@@ -53,6 +54,40 @@ function delayText(seconds) {
   return "La timp";
 }
 
+// Reads data/schedules.json. The map still works if this fails.
+async function loadTours() {
+  try {
+    const response = await fetch("data/schedules.json", { cache: "no-store" });
+    if (!response.ok) return;
+
+    for (const [operator, routes] of Object.entries(await response.json())) {
+      for (const [routeId, route] of Object.entries(routes)) {
+        for (const tours of Object.values(route.calendars)) {
+          for (const [tour, trips] of Object.entries(tours)) {
+            for (const t of trips) tourByTrip.set(`${operator}|${t.trip}`, { routeId, tour });
+          }
+        }
+      }
+    }
+  } catch (error) {
+    console.warn("Could not load schedules.json:", error);
+  }
+}
+
+// "Grafic: 1D" link, or nothing when the trip has no tour
+function tourRow(v) {
+  const found = tourByTrip.get(`${v.operator}|${v.tripId}`);
+  if (!found) return "";
+
+  const query = new URLSearchParams({
+    route: `${v.operator}|${found.routeId}`,
+    tab: "rep",
+    tour: found.tour
+  });
+
+  return `<p><strong>Grafic:</strong> <a href="schedules.html?${escapeHtml(query.toString())}">${escapeHtml(found.tour)}</a></p>`;
+}
+
 function popupHtml(v) {
   const row = (label, value) => `<p><strong>${label}:</strong> ${escapeHtml(value)}</p>`;
 
@@ -61,6 +96,7 @@ function popupHtml(v) {
     row("Nr. Inmatriculare", v.unknownPlate ? `Unknown (vehicle ${v.id})` : v.licensePlate),
     row("Model", v.model),
     row("Linia", v.routeIndicative),
+    tourRow(v),
     v.stopName ? row("Următoarea stație", v.stopName) : "",
     row("Întârziere", delayText(Number(v.delaySeconds ?? 0)))
   ].join("")}</div>`;
@@ -283,7 +319,7 @@ document.addEventListener("visibilitychange", () => {
 (async function startApp() {
   try {
     $("status").textContent = "Loading local data...";
-    const [local, stopData] = await Promise.all([loadLocalData(), fetchStops()]);
+    const [local, stopData] = await Promise.all([loadLocalData(), fetchStops(), loadTours()]);
     Object.assign(ctx, local, stopData);
 
     $("status").textContent = "Loading buses...";
