@@ -13,8 +13,8 @@
   "ani-tour:633 Bistrița - Săsarm": {
     "8.299": {
       "first": "05:00",
-      "last": "05:15",
-      "pings": 2,
+      "last": "05:31",
+      "pings": 3,
       "vehicles": [
         "9"
       ],
@@ -24,8 +24,8 @@
   "transmixt:502 Bistrița - Mureșenii Bârgăului": {
     "52.21949": {
       "first": "05:15",
-      "last": "05:15",
-      "pings": 1,
+      "last": "05:31",
+      "pings": 2,
       "vehicles": [
         "115"
       ],
@@ -35,12 +35,105 @@
   "transmixt:363 Bistrița - Urmeniș": {
     "50.21766": {
       "first": "05:15",
-      "last": "05:15",
-      "pings": 1,
+      "last": "05:31",
+      "pings": 2,
       "vehicles": [
         "167"
       ],
       "destination": "Urmenis - Bistrita"
+    }
+  },
+  "transmixt:1": {
+    "1.4583": {
+      "first": "05:31",
+      "last": "05:31",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.20510": {
+      "first": "05:31",
+      "last": "05:31",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "12 STEFAN CEL MARE"
+    }
+  },
+  "transmixt:2": {
+    "1.4762": {
+      "first": "05:31",
+      "last": "05:31",
+      "pings": 1,
+      "vehicles": [
+        "186"
+      ],
+      "destination": "53 AVICOLA"
+    },
+    "1.4849": {
+      "first": "05:31",
+      "last": "05:31",
+      "pings": 1,
+      "vehicles": [
+        "187"
+      ],
+      "destination": "28 VIISOARA"
+    }
+  },
+  "transmixt:7": {
+    "1.5965": {
+      "first": "05:31",
+      "last": "05:31",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "110 SLATINITA"
+    }
+  },
+  "transmixt:3": {
+    "1.1228": {
+      "first": "05:31",
+      "last": "05:31",
+      "pings": 1,
+      "vehicles": [
+        "34"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "1.1229": {
+      "first": "05:31",
+      "last": "05:31",
+      "pings": 1,
+      "vehicles": [
+        "69"
+      ],
+      "destination": "77 C R VIVU"
+    }
+  },
+  "transmixt:247 Beclean - Jimbor": {
+    "52.21811": {
+      "first": "05:31",
+      "last": "05:31",
+      "pings": 1,
+      "vehicles": [
+        "161"
+      ],
+      "destination": "Jimbor - Beclean"
+    }
+  },
+  "ani-tour:808 Bistrița - Lunca Ilvei": {
+    "8.335": {
+      "first": "05:31",
+      "last": "05:31",
+      "pings": 1,
+      "vehicles": [
+        "1"
+      ],
+      "destination": "Bistrita Autogara/Rodnei"
     }
   }
 }
