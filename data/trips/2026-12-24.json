@@ -20,8 +20,8 @@
     },
     "25.21667": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "164"
       ],
@@ -114,8 +114,8 @@
     },
     "52.21962": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "116"
       ],
@@ -883,8 +883,8 @@
     },
     "1.4625": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -901,10 +901,37 @@
     },
     "1.4460": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "70"
+      ],
+      "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4626": {
+      "first": "13:45",
+      "last": "13:45",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4462": {
+      "first": "13:45",
+      "last": "13:45",
+      "pings": 1,
+      "vehicles": [
+        "55"
+      ],
+      "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4461": {
+      "first": "13:45",
+      "last": "13:45",
+      "pings": 1,
+      "vehicles": [
+        "75"
       ],
       "destination": "12 STEFAN CEL MARE"
     }
@@ -1659,8 +1686,8 @@
     },
     "1.4804": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "187"
       ],
@@ -1668,8 +1695,8 @@
     },
     "1.4805": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "180"
       ],
@@ -1677,10 +1704,46 @@
     },
     "1.4891": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "181"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "1.4893": {
+      "first": "13:45",
+      "last": "13:45",
+      "pings": 1,
+      "vehicles": [
+        "182"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.5834": {
+      "first": "13:45",
+      "last": "13:45",
+      "pings": 1,
+      "vehicles": [
+        "185"
+      ],
+      "destination": "107 DR SLATINITEI"
+    },
+    "1.4892": {
+      "first": "13:45",
+      "last": "13:45",
+      "pings": 1,
+      "vehicles": [
+        "186"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4894": {
+      "first": "13:45",
+      "last": "13:45",
+      "pings": 1,
+      "vehicles": [
+        "73"
       ],
       "destination": "28 VIISOARA"
     }
@@ -2383,10 +2446,37 @@
     },
     "1.1264": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "69"
+      ],
+      "destination": "77 C R VIVU"
+    },
+    "1.1329": {
+      "first": "13:45",
+      "last": "13:45",
+      "pings": 1,
+      "vehicles": [
+        "53"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "1.1332": {
+      "first": "13:45",
+      "last": "13:45",
+      "pings": 1,
+      "vehicles": [
+        "71"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "1.1266": {
+      "first": "13:45",
+      "last": "13:45",
+      "pings": 1,
+      "vehicles": [
+        "142"
       ],
       "destination": "77 C R VIVU"
     }
@@ -2443,8 +2533,8 @@
     },
     "25.20720": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "107"
       ],
@@ -2557,8 +2647,8 @@
     },
     "1.945": {
       "first": "13:15",
-      "last": "13:31",
-      "pings": 2,
+      "last": "13:45",
+      "pings": 3,
       "vehicles": [
         "61"
       ],
@@ -2784,8 +2874,8 @@
     },
     "1.21306": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "67"
       ],
@@ -2793,8 +2883,8 @@
     },
     "1.21282": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "145"
       ],
@@ -3328,8 +3418,8 @@
     },
     "1.21395": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "66"
       ],
@@ -3346,8 +3436,8 @@
     },
     "1.21339": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "64"
       ],
@@ -3444,6 +3534,15 @@
         "28"
       ],
       "destination": "232 SARATA"
+    },
+    "1.21471": {
+      "first": "13:45",
+      "last": "13:45",
+      "pings": 1,
+      "vehicles": [
+        "28"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:13A": {
@@ -3728,10 +3827,19 @@
     },
     "1.3893": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "150"
+      ],
+      "destination": "18 POLICLINICA"
+    },
+    "1.3932": {
+      "first": "13:45",
+      "last": "13:45",
+      "pings": 1,
+      "vehicles": [
+        "149"
       ],
       "destination": "18 POLICLINICA"
     }
@@ -3860,8 +3968,8 @@
     },
     "52.21803": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "162"
       ],
@@ -3961,8 +4069,8 @@
     },
     "8.282": {
       "first": "13:15",
-      "last": "13:31",
-      "pings": 2,
+      "last": "13:45",
+      "pings": 3,
       "vehicles": [
         "27"
       ],
@@ -3981,8 +4089,8 @@
     },
     "25.20688": {
       "first": "13:15",
-      "last": "13:31",
-      "pings": 2,
+      "last": "13:45",
+      "pings": 3,
       "vehicles": [
         "76"
       ],
@@ -4082,8 +4190,8 @@
     },
     "1.3781": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
@@ -4171,8 +4279,8 @@
     },
     "8.316": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "32"
       ],
@@ -4191,8 +4299,8 @@
     },
     "25.21677": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "160"
       ],
@@ -4544,10 +4652,28 @@
     },
     "1.21197": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "86"
+      ],
+      "destination": "tur"
+    },
+    "1.21123": {
+      "first": "13:45",
+      "last": "13:45",
+      "pings": 1,
+      "vehicles": [
+        "94"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "1.21152": {
+      "first": "13:45",
+      "last": "13:45",
+      "pings": 1,
+      "vehicles": [
+        "91"
       ],
       "destination": "tur"
     }
@@ -4640,8 +4766,8 @@
     },
     "8.297": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "7"
       ],
@@ -5032,8 +5158,8 @@
     },
     "1.3390": {
       "first": "13:31",
-      "last": "13:31",
-      "pings": 1,
+      "last": "13:45",
+      "pings": 2,
       "vehicles": [
         "37"
       ],
