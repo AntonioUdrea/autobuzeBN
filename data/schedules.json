@@ -3147,6 +3147,116 @@
     }
    }
   },
+  "12": {
+   "dirs": {
+    "Dispecerat - Ghinda": {
+     "col": 0,
+     "short": false
+    },
+    "Ghinda - Dispecerat": {
+     "col": 1,
+     "short": false
+    }
+   },
+   "calendars": {
+    "1": {
+     "9A": [
+      {
+       "trip": "1.4016",
+       "time": "05:45",
+       "dir": "Dispecerat - Ghinda",
+       "block": "9"
+      },
+      {
+       "trip": "1.3365",
+       "time": "06:10",
+       "dir": "Ghinda - Dispecerat",
+       "block": "9"
+      },
+      {
+       "trip": "1.942",
+       "time": "06:45",
+       "dir": "Dispecerat - Ghinda",
+       "block": "9"
+      },
+      {
+       "trip": "1.950",
+       "time": "07:10",
+       "dir": "Ghinda - Dispecerat",
+       "block": "9"
+      },
+      {
+       "trip": "1.943",
+       "time": "07:45",
+       "dir": "Dispecerat - Ghinda",
+       "block": "9"
+      },
+      {
+       "trip": "1.951",
+       "time": "08:20",
+       "dir": "Ghinda - Dispecerat",
+       "block": "9"
+      },
+      {
+       "trip": "1.945",
+       "time": "13:20",
+       "dir": "Dispecerat - Ghinda",
+       "block": "9"
+      },
+      {
+       "trip": "1.953",
+       "time": "13:55",
+       "dir": "Ghinda - Dispecerat",
+       "block": "9"
+      },
+      {
+       "trip": "1.946",
+       "time": "14:20",
+       "dir": "Dispecerat - Ghinda",
+       "block": "9"
+      },
+      {
+       "trip": "1.954",
+       "time": "15:00",
+       "dir": "Ghinda - Dispecerat",
+       "block": "9"
+      },
+      {
+       "trip": "1.947",
+       "time": "16:10",
+       "dir": "Dispecerat - Ghinda",
+       "block": "9"
+      },
+      {
+       "trip": "1.1370",
+       "time": "16:55",
+       "dir": "Ghinda - Dispecerat",
+       "block": "9"
+      }
+     ],
+     "1A-A": [
+      {
+       "trip": "1.3459",
+       "time": "11:30",
+       "dir": "Dispecerat - Ghinda",
+       "block": "1A"
+      },
+      {
+       "trip": "1.20468",
+       "time": "19:30",
+       "dir": "Dispecerat - Ghinda",
+       "block": "1A"
+      },
+      {
+       "trip": "1.20469",
+       "time": "19:50",
+       "dir": "Ghinda - Dispecerat",
+       "block": "1A"
+      }
+     ]
+    }
+   }
+  },
   "21": {
    "dirs": {
     "Odobescu - Subcetate ANL": {
