@@ -3384,6 +3384,26 @@
     }
    }
   },
+  "16": {
+   "dirs": {
+    "Dispecerat - Leoni": {
+     "col": 0,
+     "short": false
+    }
+   },
+   "calendars": {
+    "1": {
+     "8A": [
+      {
+       "trip": "1.21473",
+       "time": "06:20",
+       "dir": "Dispecerat - Leoni",
+       "block": "8"
+      }
+     ]
+    }
+   }
+  },
   "21": {
    "dirs": {
     "Odobescu - Subcetate ANL": {
