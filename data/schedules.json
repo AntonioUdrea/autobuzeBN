@@ -3314,6 +3314,20 @@
        "time": "17:45",
        "dir": "Subcetate ANL - Odobescu"
       }
+     ],
+     "7A": [
+      {
+       "trip": "1.21475",
+       "time": "11:00",
+       "dir": "Subcetate ANL - Odobescu",
+       "block": "7"
+      },
+      {
+       "trip": "1.21476",
+       "time": "11:30",
+       "dir": "Odobescu - Subcetate ANL",
+       "block": "7"
+      }
      ]
     }
    }
