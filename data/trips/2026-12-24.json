@@ -2352,8 +2352,8 @@
     },
     "1.4824": {
       "first": "16:45",
-      "last": "17:15",
-      "pings": 3,
+      "last": "17:30",
+      "pings": 4,
       "vehicles": [
         "186"
       ],
@@ -2361,8 +2361,8 @@
     },
     "1.4825": {
       "first": "17:01",
-      "last": "17:15",
-      "pings": 2,
+      "last": "17:30",
+      "pings": 3,
       "vehicles": [
         "181"
       ],
@@ -2370,10 +2370,19 @@
     },
     "1.4826": {
       "first": "17:15",
-      "last": "17:15",
-      "pings": 1,
+      "last": "17:30",
+      "pings": 2,
       "vehicles": [
         "182"
+      ],
+      "destination": "107 DR SLATINITEI"
+    },
+    "1.4828": {
+      "first": "17:30",
+      "last": "17:30",
+      "pings": 1,
+      "vehicles": [
+        "187"
       ],
       "destination": "107 DR SLATINITEI"
     }
@@ -4005,6 +4014,15 @@
         "67"
       ],
       "destination": "125 SIGMIR"
+    },
+    "1.21313": {
+      "first": "17:30",
+      "last": "17:30",
+      "pings": 1,
+      "vehicles": [
+        "67"
+      ],
+      "destination": "RETUR"
     }
   },
   "transmixt:474 Bistrița - Buduș": {
@@ -4729,6 +4747,24 @@
         "141"
       ],
       "destination": "TUR"
+    },
+    "1.21403": {
+      "first": "17:30",
+      "last": "17:30",
+      "pings": 1,
+      "vehicles": [
+        "66"
+      ],
+      "destination": "66 AL ODOBESCU"
+    },
+    "1.21378": {
+      "first": "17:30",
+      "last": "17:30",
+      "pings": 1,
+      "vehicles": [
+        "141"
+      ],
+      "destination": "66 AL ODOBESCU"
     }
   },
   "transmixt:10": {
@@ -4878,8 +4914,8 @@
     },
     "1.988": {
       "first": "17:15",
-      "last": "17:15",
-      "pings": 1,
+      "last": "17:30",
+      "pings": 2,
       "vehicles": [
         "28"
       ],
@@ -5350,6 +5386,15 @@
       "first": "17:01",
       "last": "17:15",
       "pings": 2,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "18 POLICLINICA"
+    },
+    "1.3873": {
+      "first": "17:30",
+      "last": "17:30",
+      "pings": 1,
       "vehicles": [
         "149"
       ],
@@ -5855,8 +5900,8 @@
     },
     "1.3784": {
       "first": "16:45",
-      "last": "17:01",
-      "pings": 2,
+      "last": "17:30",
+      "pings": 3,
       "vehicles": [
         "151"
       ],
@@ -6602,8 +6647,8 @@
     },
     "8.295": {
       "first": "16:31",
-      "last": "17:15",
-      "pings": 4,
+      "last": "17:30",
+      "pings": 5,
       "vehicles": [
         "7"
       ],
