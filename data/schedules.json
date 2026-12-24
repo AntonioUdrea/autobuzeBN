@@ -3883,6 +3883,168 @@
     }
    }
   },
+  "18": {
+   "dirs": {
+    "Dispecerat - Lucian Blaga": {
+     "col": 0,
+     "short": false
+    },
+    "Lucian Blaga - Dispecerat": {
+     "col": 1,
+     "short": false
+    }
+   },
+   "calendars": {
+    "1": {
+     "14A": [
+      {
+       "trip": "1.13690",
+       "time": "06:20",
+       "dir": "Dispecerat - Lucian Blaga"
+      },
+      {
+       "trip": "1.13691",
+       "time": "06:35",
+       "dir": "Lucian Blaga - Dispecerat"
+      },
+      {
+       "trip": "1.3774",
+       "time": "06:50",
+       "dir": "Dispecerat - Lucian Blaga"
+      },
+      {
+       "trip": "1.3775",
+       "time": "07:30",
+       "dir": "Lucian Blaga - Dispecerat"
+      },
+      {
+       "trip": "1.3788",
+       "time": "08:00",
+       "dir": "Dispecerat - Lucian Blaga"
+      },
+      {
+       "trip": "1.3776",
+       "time": "08:30",
+       "dir": "Lucian Blaga - Dispecerat"
+      },
+      {
+       "trip": "1.3789",
+       "time": "09:00",
+       "dir": "Dispecerat - Lucian Blaga"
+      },
+      {
+       "trip": "1.3777",
+       "time": "09:30",
+       "dir": "Lucian Blaga - Dispecerat"
+      },
+      {
+       "trip": "1.3790",
+       "time": "10:00",
+       "dir": "Dispecerat - Lucian Blaga"
+      },
+      {
+       "trip": "1.3778",
+       "time": "10:30",
+       "dir": "Lucian Blaga - Dispecerat"
+      },
+      {
+       "trip": "1.3792",
+       "time": "12:10",
+       "dir": "Dispecerat - Lucian Blaga"
+      },
+      {
+       "trip": "1.19502",
+       "time": "12:30",
+       "dir": "Lucian Blaga - Dispecerat"
+      },
+      {
+       "trip": "1.19503",
+       "time": "13:10",
+       "dir": "Dispecerat - Lucian Blaga"
+      },
+      {
+       "trip": "1.3781",
+       "time": "13:30",
+       "dir": "Lucian Blaga - Dispecerat"
+      },
+      {
+       "trip": "1.3794",
+       "time": "14:10",
+       "dir": "Dispecerat - Lucian Blaga"
+      },
+      {
+       "trip": "1.3782",
+       "time": "14:30",
+       "dir": "Lucian Blaga - Dispecerat"
+      },
+      {
+       "trip": "1.3795",
+       "time": "15:10",
+       "dir": "Dispecerat - Lucian Blaga"
+      },
+      {
+       "trip": "1.3783",
+       "time": "15:30",
+       "dir": "Lucian Blaga - Dispecerat"
+      },
+      {
+       "trip": "1.3796",
+       "time": "16:10",
+       "dir": "Dispecerat - Lucian Blaga"
+      },
+      {
+       "trip": "1.3784",
+       "time": "16:30",
+       "dir": "Lucian Blaga - Dispecerat"
+      },
+      {
+       "trip": "1.3797",
+       "time": "17:10",
+       "dir": "Dispecerat - Lucian Blaga"
+      },
+      {
+       "trip": "1.3785",
+       "time": "17:30",
+       "dir": "Lucian Blaga - Dispecerat"
+      },
+      {
+       "trip": "1.3798",
+       "time": "18:10",
+       "dir": "Dispecerat - Lucian Blaga"
+      },
+      {
+       "trip": "1.3786",
+       "time": "18:30",
+       "dir": "Lucian Blaga - Dispecerat"
+      },
+      {
+       "trip": "1.3799",
+       "time": "19:10",
+       "dir": "Dispecerat - Lucian Blaga"
+      },
+      {
+       "trip": "1.3787",
+       "time": "19:30",
+       "dir": "Lucian Blaga - Dispecerat"
+      }
+     ],
+     "18B": [
+      {
+       "trip": "1.13705",
+       "time": "11:10",
+       "dir": "Dispecerat - Lucian Blaga",
+       "block": "18"
+      },
+      {
+       "trip": "1.13706",
+       "time": "11:30",
+       "dir": "Lucian Blaga - Dispecerat",
+       "block": "18"
+      }
+     ]
+    }
+   }
+  },
   "21": {
    "dirs": {
     "Odobescu - Subcetate ANL": {
