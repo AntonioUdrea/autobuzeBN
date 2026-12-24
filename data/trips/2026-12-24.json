@@ -29,8 +29,8 @@
     },
     "25.21669": {
       "first": "16:31",
-      "last": "17:01",
-      "pings": 3,
+      "last": "17:15",
+      "pings": 4,
       "vehicles": [
         "164"
       ],
@@ -159,8 +159,8 @@
     },
     "52.21952": {
       "first": "16:15",
-      "last": "17:01",
-      "pings": 4,
+      "last": "17:15",
+      "pings": 5,
       "vehicles": [
         "115"
       ],
@@ -1252,8 +1252,8 @@
     },
     "1.4644": {
       "first": "17:01",
-      "last": "17:01",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "70"
       ],
@@ -2334,8 +2334,8 @@
     },
     "1.4910": {
       "first": "16:31",
-      "last": "17:01",
-      "pings": 3,
+      "last": "17:15",
+      "pings": 4,
       "vehicles": [
         "73"
       ],
@@ -2352,8 +2352,8 @@
     },
     "1.4824": {
       "first": "16:45",
-      "last": "17:01",
-      "pings": 2,
+      "last": "17:15",
+      "pings": 3,
       "vehicles": [
         "186"
       ],
@@ -2361,12 +2361,21 @@
     },
     "1.4825": {
       "first": "17:01",
-      "last": "17:01",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "181"
       ],
       "destination": "53 AVICOLA"
+    },
+    "1.4826": {
+      "first": "17:15",
+      "last": "17:15",
+      "pings": 1,
+      "vehicles": [
+        "182"
+      ],
+      "destination": "107 DR SLATINITEI"
     }
   },
   "transmixt:7": {
@@ -3400,8 +3409,8 @@
     },
     "1.1344": {
       "first": "17:01",
-      "last": "17:01",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "53"
       ],
@@ -3646,8 +3655,8 @@
     },
     "1.1370": {
       "first": "17:01",
-      "last": "17:01",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "61"
       ],
@@ -3981,8 +3990,8 @@
     },
     "1.21287": {
       "first": "17:01",
-      "last": "17:01",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "145"
       ],
@@ -3990,8 +3999,8 @@
     },
     "1.21312": {
       "first": "17:01",
-      "last": "17:01",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "67"
       ],
@@ -4714,8 +4723,8 @@
     },
     "1.21377": {
       "first": "17:01",
-      "last": "17:01",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "141"
       ],
@@ -4866,6 +4875,15 @@
         "28"
       ],
       "destination": "232 SARATA"
+    },
+    "1.988": {
+      "first": "17:15",
+      "last": "17:15",
+      "pings": 1,
+      "vehicles": [
+        "28"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:13A": {
@@ -5330,8 +5348,8 @@
     },
     "1.3872": {
       "first": "17:01",
-      "last": "17:01",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "149"
       ],
@@ -5457,6 +5475,15 @@
         "154"
       ],
       "destination": "104 STEFAN CEL MARE"
+    },
+    "1.1140": {
+      "first": "17:15",
+      "last": "17:15",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "141 GHINDA"
     }
   },
   "transmixt:244 Beclean - Cireșoaia": {
@@ -5662,8 +5689,8 @@
     },
     "8.274": {
       "first": "17:01",
-      "last": "17:01",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "4"
       ],
@@ -5834,6 +5861,15 @@
         "151"
       ],
       "destination": "84 AUTOGARA"
+    },
+    "1.3797": {
+      "first": "17:15",
+      "last": "17:15",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "186 LUCIAN BLAGA"
     }
   },
   "transmixt:912 Bistrița - Șanț": {
@@ -6452,8 +6488,8 @@
     },
     "1.21157": {
       "first": "17:01",
-      "last": "17:01",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "89"
       ],
@@ -6461,8 +6497,8 @@
     },
     "1.21128": {
       "first": "17:01",
-      "last": "17:01",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "94"
       ],
@@ -6566,8 +6602,8 @@
     },
     "8.295": {
       "first": "16:31",
-      "last": "17:01",
-      "pings": 3,
+      "last": "17:15",
+      "pings": 4,
       "vehicles": [
         "7"
       ],
@@ -7210,8 +7246,8 @@
     },
     "1.3624": {
       "first": "17:01",
-      "last": "17:01",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "37"
       ],
@@ -7359,8 +7395,8 @@
     },
     "25.20685": {
       "first": "16:31",
-      "last": "17:01",
-      "pings": 3,
+      "last": "17:15",
+      "pings": 4,
       "vehicles": [
         "104"
       ],
