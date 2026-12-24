@@ -3759,6 +3759,114 @@
     }
    }
   },
+  "23": {
+   "dirs": {
+    "Ștefan cel Mare - Valea Jelnei": {
+     "col": 0,
+     "short": false
+    },
+    "Valea Jelnei - Ștefan cel Mare": {
+     "col": 1,
+     "short": false
+    }
+   },
+   "calendars": {
+    "1": {
+     "1A-A": [
+      {
+       "trip": "1.1170",
+       "time": "07:15",
+       "dir": "Ștefan cel Mare - Valea Jelnei",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1158",
+       "time": "07:25",
+       "dir": "Valea Jelnei - Ștefan cel Mare",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1171",
+       "time": "08:00",
+       "dir": "Ștefan cel Mare - Valea Jelnei",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1159",
+       "time": "08:10",
+       "dir": "Valea Jelnei - Ștefan cel Mare",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1172",
+       "time": "09:00",
+       "dir": "Ștefan cel Mare - Valea Jelnei",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1160",
+       "time": "09:10",
+       "dir": "Valea Jelnei - Ștefan cel Mare",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1175",
+       "time": "13:15",
+       "dir": "Ștefan cel Mare - Valea Jelnei",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1163",
+       "time": "13:25",
+       "dir": "Valea Jelnei - Ștefan cel Mare",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1176",
+       "time": "14:15",
+       "dir": "Ștefan cel Mare - Valea Jelnei",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1164",
+       "time": "14:25",
+       "dir": "Valea Jelnei - Ștefan cel Mare",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1169",
+       "time": "15:15",
+       "dir": "Ștefan cel Mare - Valea Jelnei",
+       "block": "1A"
+      },
+      {
+       "trip": "1.21320",
+       "time": "16:15",
+       "dir": "Ștefan cel Mare - Valea Jelnei",
+       "block": "1A"
+      },
+      {
+       "trip": "1.21321",
+       "time": "16:25",
+       "dir": "Valea Jelnei - Ștefan cel Mare",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1179",
+       "time": "18:00",
+       "dir": "Ștefan cel Mare - Valea Jelnei",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1168",
+       "time": "18:10",
+       "dir": "Valea Jelnei - Ștefan cel Mare",
+       "block": "1A"
+      }
+     ]
+    }
+   }
+  },
   "40": {
    "dirs": {
     "Viișoara - Unirea": {
