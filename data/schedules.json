@@ -3404,6 +3404,485 @@
     }
    }
   },
+  "17": {
+   "dirs": {
+    "Cartier RAAL - Gării": {
+     "col": 1,
+     "short": false
+    },
+    "Gării - Cartier RAAL": {
+     "col": 0,
+     "short": false
+    }
+   },
+   "calendars": {
+    "1": {
+     "13A-A": [
+      {
+       "trip": "1.3853",
+       "time": "06:00",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.3882",
+       "time": "06:15",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3854",
+       "time": "06:30",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.3883",
+       "time": "06:45",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3855",
+       "time": "07:00",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.3884",
+       "time": "07:15",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3856",
+       "time": "07:30",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.3885",
+       "time": "07:45",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3857",
+       "time": "08:00",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.3886",
+       "time": "08:15",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3858",
+       "time": "08:30",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.3887",
+       "time": "08:45",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3859",
+       "time": "09:00",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5451",
+       "time": "09:22",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3860",
+       "time": "09:30",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5452",
+       "time": "09:52",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3861",
+       "time": "10:00",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5453",
+       "time": "10:22",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3862",
+       "time": "10:30",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5454",
+       "time": "10:52",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3863",
+       "time": "11:00",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5455",
+       "time": "11:22",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3864",
+       "time": "11:30",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5842",
+       "time": "11:52",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3920",
+       "time": "12:00",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5843",
+       "time": "12:22",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3930",
+       "time": "12:52",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5844",
+       "time": "13:00",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3931",
+       "time": "13:15",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5456",
+       "time": "13:30",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3932",
+       "time": "13:45",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5457",
+       "time": "14:00",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3933",
+       "time": "14:15",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.3925",
+       "time": "14:30",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3934",
+       "time": "14:45",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.3926",
+       "time": "15:00",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3935",
+       "time": "15:15",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.3927",
+       "time": "15:30",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3936",
+       "time": "15:45",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.3898",
+       "time": "16:00",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.5852",
+       "time": "16:15",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5460",
+       "time": "16:22",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3871",
+       "time": "16:30",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5461",
+       "time": "16:52",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3872",
+       "time": "17:00",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5462",
+       "time": "17:22",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3873",
+       "time": "17:30",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5463",
+       "time": "17:52",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3874",
+       "time": "18:00",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5464",
+       "time": "18:22",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3875",
+       "time": "18:30",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5465",
+       "time": "18:52",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3876",
+       "time": "19:00",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5466",
+       "time": "19:22",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3877",
+       "time": "19:30",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5467",
+       "time": "19:52",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3878",
+       "time": "20:00",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5468",
+       "time": "20:22",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3879",
+       "time": "20:30",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5469",
+       "time": "20:52",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3880",
+       "time": "21:00",
+       "dir": "Cartier RAAL - Gării"
+      },
+      {
+       "trip": "1.5470",
+       "time": "21:22",
+       "dir": "Gării - Cartier RAAL"
+      },
+      {
+       "trip": "1.3881",
+       "time": "21:30",
+       "dir": "Cartier RAAL - Gării"
+      }
+     ],
+     "13A-B": [
+      {
+       "trip": "1.3915",
+       "time": "06:30",
+       "dir": "Gării - Cartier RAAL",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3910",
+       "time": "06:45",
+       "dir": "Cartier RAAL - Gării",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3916",
+       "time": "07:00",
+       "dir": "Gării - Cartier RAAL",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3911",
+       "time": "07:15",
+       "dir": "Cartier RAAL - Gării",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3917",
+       "time": "07:30",
+       "dir": "Gării - Cartier RAAL",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3912",
+       "time": "07:45",
+       "dir": "Cartier RAAL - Gării",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3918",
+       "time": "08:00",
+       "dir": "Gării - Cartier RAAL",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3913",
+       "time": "08:15",
+       "dir": "Cartier RAAL - Gării",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3919",
+       "time": "08:30",
+       "dir": "Gării - Cartier RAAL",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3914",
+       "time": "08:45",
+       "dir": "Cartier RAAL - Gării",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3921",
+       "time": "12:30",
+       "dir": "Cartier RAAL - Gării",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3922",
+       "time": "13:00",
+       "dir": "Cartier RAAL - Gării",
+       "block": "13A"
+      },
+      {
+       "trip": "1.5845",
+       "time": "13:15",
+       "dir": "Gării - Cartier RAAL",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3893",
+       "time": "13:30",
+       "dir": "Cartier RAAL - Gării",
+       "block": "13A"
+      },
+      {
+       "trip": "1.5846",
+       "time": "13:45",
+       "dir": "Gării - Cartier RAAL",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3894",
+       "time": "14:00",
+       "dir": "Cartier RAAL - Gării",
+       "block": "13A"
+      },
+      {
+       "trip": "1.5847",
+       "time": "14:15",
+       "dir": "Gării - Cartier RAAL",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3895",
+       "time": "14:30",
+       "dir": "Cartier RAAL - Gării",
+       "block": "13A"
+      },
+      {
+       "trip": "1.5848",
+       "time": "14:45",
+       "dir": "Gării - Cartier RAAL",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3896",
+       "time": "15:00",
+       "dir": "Cartier RAAL - Gării",
+       "block": "13A"
+      },
+      {
+       "trip": "1.5849",
+       "time": "15:15",
+       "dir": "Gării - Cartier RAAL",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3897",
+       "time": "15:30",
+       "dir": "Cartier RAAL - Gării",
+       "block": "13A"
+      },
+      {
+       "trip": "1.5850",
+       "time": "15:45",
+       "dir": "Gării - Cartier RAAL",
+       "block": "13A"
+      },
+      {
+       "trip": "1.3928",
+       "time": "16:00",
+       "dir": "Cartier RAAL - Gării",
+       "block": "13A"
+      }
+     ]
+    }
+   }
+  },
   "21": {
    "dirs": {
     "Odobescu - Subcetate ANL": {
