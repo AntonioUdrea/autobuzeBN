@@ -1,5 +1,858 @@
 {
  "transmixt": {
+  "4": {
+   "dirs": {
+    "C.R. Vivu - Poligonului": {
+     "col": 1,
+     "short": false
+    },
+    "Poligonului - C.R. Vivu": {
+     "col": 0,
+     "short": false
+    }
+   },
+   "calendars": {
+    "1": {
+     "3A": [
+      {
+       "trip": "1.1228",
+       "time": "05:30",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1295",
+       "time": "06:00",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1232",
+       "time": "06:20",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1299",
+       "time": "06:50",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1304",
+       "time": "07:20",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1237",
+       "time": "07:50",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1242",
+       "time": "08:20",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1247",
+       "time": "08:54",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1310",
+       "time": "09:24",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3672",
+       "time": "09:54",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1315",
+       "time": "10:24",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3673",
+       "time": "10:54",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1320",
+       "time": "11:24",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1252",
+       "time": "11:54",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1257",
+       "time": "12:24",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1262",
+       "time": "14:10",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1325",
+       "time": "14:40",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1267",
+       "time": "15:10",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1330",
+       "time": "15:40",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1272",
+       "time": "16:10",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1335",
+       "time": "16:40",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1277",
+       "time": "17:12",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1340",
+       "time": "17:40",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1282",
+       "time": "18:12",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1345",
+       "time": "18:42",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1350",
+       "time": "19:15",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1287",
+       "time": "19:42",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1355",
+       "time": "20:15",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1291",
+       "time": "20:45",
+       "dir": "C.R. Vivu - Poligonului"
+      }
+     ],
+     "3B": [
+      {
+       "trip": "1.1229",
+       "time": "05:30",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1296",
+       "time": "06:00",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1234",
+       "time": "06:30",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1301",
+       "time": "07:00",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1239",
+       "time": "07:30",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1306",
+       "time": "08:00",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1244",
+       "time": "08:30",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1311",
+       "time": "09:00",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1249",
+       "time": "09:30",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1316",
+       "time": "10:00",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1254",
+       "time": "11:30",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1321",
+       "time": "12:00",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1259",
+       "time": "12:30",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1326",
+       "time": "13:00",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1264",
+       "time": "13:30",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1331",
+       "time": "14:00",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1269",
+       "time": "14:30",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1336",
+       "time": "15:00",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1274",
+       "time": "15:30",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1341",
+       "time": "16:00",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1279",
+       "time": "16:30",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1346",
+       "time": "17:00",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1284",
+       "time": "17:36",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1351",
+       "time": "18:06",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3674",
+       "time": "18:36",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3675",
+       "time": "19:06",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3676",
+       "time": "19:30",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3677",
+       "time": "20:00",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3678",
+       "time": "20:30",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3679",
+       "time": "21:00",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3680",
+       "time": "21:20",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3681",
+       "time": "21:40",
+       "dir": "C.R. Vivu - Poligonului"
+      }
+     ],
+     "3C": [
+      {
+       "trip": "1.1298",
+       "time": "06:10",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1236",
+       "time": "06:40",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1303",
+       "time": "07:10",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1241",
+       "time": "07:40",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1308",
+       "time": "08:10",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1246",
+       "time": "08:42",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1313",
+       "time": "09:12",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1251",
+       "time": "09:42",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1318",
+       "time": "10:12",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1256",
+       "time": "10:42",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1323",
+       "time": "11:12",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1261",
+       "time": "12:42",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1328",
+       "time": "13:12",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1266",
+       "time": "13:42",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1333",
+       "time": "14:10",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1271",
+       "time": "14:40",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1338",
+       "time": "15:10",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1276",
+       "time": "15:40",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1343",
+       "time": "16:10",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1281",
+       "time": "16:40",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1348",
+       "time": "17:10",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1286",
+       "time": "17:48",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1353",
+       "time": "18:18",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3686",
+       "time": "18:48",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3687",
+       "time": "19:18",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3688",
+       "time": "19:45",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3689",
+       "time": "20:15",
+       "dir": "C.R. Vivu - Poligonului"
+      }
+     ],
+     "3D": [
+      {
+       "trip": "1.1230",
+       "time": "06:10",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1297",
+       "time": "06:30",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1235",
+       "time": "07:00",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1302",
+       "time": "07:30",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1240",
+       "time": "08:00",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1307",
+       "time": "08:30",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1245",
+       "time": "09:06",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1312",
+       "time": "09:36",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1250",
+       "time": "10:06",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1317",
+       "time": "10:36",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1255",
+       "time": "11:06",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1322",
+       "time": "11:36",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1260",
+       "time": "12:06",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1327",
+       "time": "12:36",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1265",
+       "time": "13:06",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1332",
+       "time": "13:36",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1270",
+       "time": "14:00",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1337",
+       "time": "14:30",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1275",
+       "time": "15:00",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1342",
+       "time": "15:30",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1280",
+       "time": "16:00",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1347",
+       "time": "16:30",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1285",
+       "time": "18:00",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1352",
+       "time": "18:30",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1289",
+       "time": "19:00",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1356",
+       "time": "19:30",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1293",
+       "time": "20:00",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1359",
+       "time": "20:30",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3682",
+       "time": "21:00",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3683",
+       "time": "21:20",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3684",
+       "time": "21:40",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3685",
+       "time": "22:00",
+       "dir": "C.R. Vivu - Poligonului"
+      }
+     ],
+     "3E": [
+      {
+       "trip": "1.1233",
+       "time": "06:20",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1300",
+       "time": "06:50",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1238",
+       "time": "07:20",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1305",
+       "time": "07:50",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1243",
+       "time": "08:20",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1309",
+       "time": "08:50",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1248",
+       "time": "10:18",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1314",
+       "time": "10:48",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1253",
+       "time": "11:18",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1319",
+       "time": "11:48",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1258",
+       "time": "12:18",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1324",
+       "time": "12:48",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1263",
+       "time": "13:18",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1329",
+       "time": "13:48",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1268",
+       "time": "14:20",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1334",
+       "time": "14:50",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1273",
+       "time": "15:20",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1339",
+       "time": "15:50",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1278",
+       "time": "16:20",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1344",
+       "time": "16:50",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.1283",
+       "time": "17:24",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1349",
+       "time": "17:54",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.2831",
+       "time": "18:24",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.1354",
+       "time": "18:54",
+       "dir": "C.R. Vivu - Poligonului"
+      }
+     ],
+     "3F": [
+      {
+       "trip": "1.3709",
+       "time": "06:40",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3690",
+       "time": "07:10",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3691",
+       "time": "07:40",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3692",
+       "time": "08:10",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.19426",
+       "time": "08:40",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3693",
+       "time": "09:18",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3694",
+       "time": "09:48",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3695",
+       "time": "10:30",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3696",
+       "time": "11:00",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3697",
+       "time": "11:42",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3698",
+       "time": "12:12",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3699",
+       "time": "12:54",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3700",
+       "time": "13:24",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3701",
+       "time": "13:52",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3702",
+       "time": "14:20",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3703",
+       "time": "14:50",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3704",
+       "time": "15:20",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3705",
+       "time": "15:50",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3706",
+       "time": "16:20",
+       "dir": "C.R. Vivu - Poligonului"
+      },
+      {
+       "trip": "1.3707",
+       "time": "17:00",
+       "dir": "Poligonului - C.R. Vivu"
+      },
+      {
+       "trip": "1.3708",
+       "time": "17:25",
+       "dir": "C.R. Vivu - Poligonului"
+      }
+     ]
+    }
+   }
+  },
   "5": {
    "dirs": {
     "Ștefan cel Mare - Moișan": {
