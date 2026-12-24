@@ -2671,6 +2671,66 @@
     }
    }
   },
+  "8": {
+   "dirs": {
+    "C. R. Vivu - Rombat": {
+     "col": 0,
+     "short": false
+    },
+    "Rombat - C. R. Vivu": {
+     "col": 1,
+     "short": false
+    }
+   },
+   "calendars": {
+    "1": {
+     "5A": [
+      {
+       "trip": "1.2841",
+       "time": "06:20",
+       "dir": "C. R. Vivu - Rombat"
+      },
+      {
+       "trip": "1.4079",
+       "time": "07:05",
+       "dir": "Rombat - C. R. Vivu"
+      },
+      {
+       "trip": "1.5349",
+       "time": "14:20",
+       "dir": "C. R. Vivu - Rombat"
+      },
+      {
+       "trip": "1.4082",
+       "time": "15:05",
+       "dir": "Rombat - C. R. Vivu"
+      },
+      {
+       "trip": "1.4083",
+       "time": "15:40",
+       "dir": "Rombat - C. R. Vivu"
+      },
+      {
+       "trip": "1.4084",
+       "time": "22:30",
+       "dir": "C. R. Vivu - Rombat"
+      },
+      {
+       "trip": "1.4085",
+       "time": "23:05",
+       "dir": "Rombat - C. R. Vivu"
+      }
+     ],
+     "5B": [
+      {
+       "trip": "1.2832",
+       "time": "06:25",
+       "dir": "C. R. Vivu - Rombat"
+      }
+     ]
+    }
+   }
+  },
   "10": {
    "dirs": {
     "Dispecerat - Slătinița": {
