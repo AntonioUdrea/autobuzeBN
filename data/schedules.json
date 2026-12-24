@@ -3633,6 +3633,132 @@
     }
    }
   },
+  "22": {
+   "dirs": {
+    "Ghinda - Ștefan cel Mare": {
+     "col": 1,
+     "short": false
+    },
+    "Ștefan cel Mare - Ghinda": {
+     "col": 0,
+     "short": false
+    }
+   },
+   "calendars": {
+    "1": {
+     "1A-A": [
+      {
+       "trip": "1.1144",
+       "time": "06:15",
+       "dir": "Ghinda - Ștefan cel Mare",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1130",
+       "time": "07:30",
+       "dir": "Ștefan cel Mare - Ghinda",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1145",
+       "time": "07:40",
+       "dir": "Ghinda - Ștefan cel Mare",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1131",
+       "time": "08:30",
+       "dir": "Ștefan cel Mare - Ghinda",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1146",
+       "time": "08:40",
+       "dir": "Ghinda - Ștefan cel Mare",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1132",
+       "time": "09:30",
+       "dir": "Ștefan cel Mare - Ghinda",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1147",
+       "time": "09:40",
+       "dir": "Ghinda - Ștefan cel Mare",
+       "block": "1A"
+      },
+      {
+       "trip": "1.20464",
+       "time": "12:00",
+       "dir": "Ghinda - Ștefan cel Mare",
+       "block": "1A"
+      },
+      {
+       "trip": "1.20465",
+       "time": "12:30",
+       "dir": "Ștefan cel Mare - Ghinda",
+       "block": "1A"
+      },
+      {
+       "trip": "1.5058",
+       "time": "12:40",
+       "dir": "Ghinda - Ștefan cel Mare",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1139",
+       "time": "15:30",
+       "dir": "Ștefan cel Mare - Ghinda",
+       "block": "1A"
+      },
+      {
+       "trip": "1.900000",
+       "time": "15:45",
+       "dir": "Ghinda - Ștefan cel Mare",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1140",
+       "time": "17:10",
+       "dir": "Ștefan cel Mare - Ghinda",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1154",
+       "time": "17:20",
+       "dir": "Ghinda - Ștefan cel Mare",
+       "block": "1A"
+      },
+      {
+       "trip": "1.3461",
+       "time": "17:40",
+       "dir": "Ștefan cel Mare - Ghinda",
+       "block": "1A"
+      },
+      {
+       "trip": "1.3462",
+       "time": "17:50",
+       "dir": "Ghinda - Ștefan cel Mare",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1141",
+       "time": "18:20",
+       "dir": "Ștefan cel Mare - Ghinda",
+       "block": "1A"
+      },
+      {
+       "trip": "1.1155",
+       "time": "18:30",
+       "dir": "Ghinda - Ștefan cel Mare",
+       "block": "1A"
+      }
+     ]
+    }
+   }
+  },
   "40": {
    "dirs": {
     "Viișoara - Unirea": {
