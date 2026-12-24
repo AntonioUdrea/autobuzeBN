@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orare - Bistrița Bus Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    header a { color: white; }
+    main { overflow: auto; padding: 12px 16px; }
+    input[type="date"] { padding: 5px 8px; font-size: 14px; }
+    .columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; max-width: 700px; }
+    h2 { font-size: 15px; min-height: 2.4em; margin: 0 0 6px; }
+    ul { list-style: none; margin: 0; padding: 0; font-variant-numeric: tabular-nums; }
+    li { padding: 6px 10px; border-bottom: 1px solid #ddd; }
+    li.past { color: #999; }
+    li.next { background: #e3f0ff; font-weight: bold; }
+    #legend { margin-top: 12px; font-size: 13px; color: #555; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Orare</h1>
+    <div class="controls">
+      <a href="index.html">&larr; Hartă</a>
+      <select id="routeFilter" aria-label="Linia"></select>
+      <input type="date" id="dateFilter" aria-label="Data">
+    </div>
+    <div id="status">Se încarcă...</div>
+  </header>
+
+  <main>
+    <div class="columns" id="columns"></div>
+    <div id="legend"></div>
+  </main>
+
+  <script src="common.js"></script>
+  <script>
+    const { OPERATOR_NAMES, escapeHtml, naturalCompare, bucharestDate, bucharestTime } = Common;
+    const el = id => document.getElementById(id);
+    let schedules = {}, calendars = {}, routes = {};
+
+    async function getJson(url) {
+      const r = await fetch(url, { cache: "no-store" });
+      if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`);
+      return r.json();
+    }
+
+    // Does this calendar run on this date? An exception wins over the weekday.
+    function runs(calendar, date) {
+      if (!calendar) return false;
+      const exception = calendar.exceptions?.[date];
+      if (exception) return exception === 1;
+      const weekday = (new Date(`${date}T12:00:00Z`).getUTCDay() + 6) % 7;   // Monday = 0
+      return Boolean(calendar.days[weekday]);
+    }
+
+    function render() {
+      const [operator, routeId] = el("routeFilter").value.split("|");
+      const date = el("dateFilter").value;
+      const route = schedules[operator]?.[routeId];
+      if (!route || !date) return;
+
+      const trips = Object.entries(route.calendars)
+        .filter(([number]) => runs(calendars[operator]?.[number], date))
+        .flatMap(([, tours]) => Object.values(tours).flat())
+        .sort((a, b) => a.time.localeCompare(b.time));
+
+      const today = date === bucharestDate();
+      const now = bucharestTime();
+      let hasShort = false;
+
+      el("columns").innerHTML = !trips.length ? "" : [0, 1].map(col => {
+        const names = Object.entries(route.dirs).filter(([, d]) => d.col === col);
+        const main = names.filter(([, d]) => !d.short);
+        const title = (main.length ? main : names).map(([name]) => name).join(" / ");
+
+        const list = trips.filter(t => (route.dirs[t.dir]?.col ?? 0) === col);
+        const next = today ? list.find(t => t.time >= now)?.time : null;
+
+        const items = list.map(t => {
+          const short = route.dirs[t.dir]?.short;
+          if (short) hasShort = true;
+          const cls = today && t.time < now ? "past" : t.time === next ? "next" : "";
+          return `<li class="${cls}" title="${escapeHtml(t.dir)}">${escapeHtml(t.time)}${short ? " *" : ""}</li>`;
+        }).join("");
+
+        return `<section><h2>${escapeHtml(title)}</h2><ul>${items}</ul></section>`;
+      }).join("");
+
+      const shortNames = Object.entries(route.dirs).filter(([, d]) => d.short).map(([name]) => name);
+      el("legend").textContent = hasShort ? `* traseu scurt: ${shortNames.join(", ")}` : "";
+
+      el("status").textContent = trips.length
+        ? `${trips.length} plecări`
+        : "Nu există orar introdus pentru această zi.";
+
+      const url = new URL(location.href);
+      url.searchParams.set("route", el("routeFilter").value);
+      history.replaceState(null, "", url);
+    }
+
+    async function load() {
+      try {
+        [schedules, calendars, routes] = await Promise.all(
+          ["data/schedules.json", "data/calendars.json", "data/routes.json"].map(getJson));
+
+        const options = Object.entries(schedules).flatMap(([operator, list]) =>
+          Object.entries(list)
+            .filter(([, r]) => Object.keys(r.calendars).length)
+            .map(([id]) => ({
+              value: `${operator}|${id}`,
+              label: `Linia ${routes[operator]?.[id]?.indicative ?? id} (${OPERATOR_NAMES[operator] ?? operator})`
+            })))
+          .sort((a, b) => naturalCompare(a.label, b.label));
+
+        if (!options.length) {
+          el("status").textContent = "Nu există încă orare.";
+          return;
+        }
+
+        el("routeFilter").replaceChildren(...options.map(o => new Option(o.label, o.value)));
+        const wanted = new URLSearchParams(location.search).get("route");
+        if (options.some(o => o.value === wanted)) el("routeFilter").value = wanted;
+
+        el("dateFilter").value = bucharestDate();
+        render();
+      } catch (error) {
+        console.error(error);
+        el("status").textContent = `Eroare la încărcare: ${error.message}`;
+      }
+    }
+
+    el("routeFilter").addEventListener("change", render);
+    el("dateFilter").addEventListener("change", render);
+    setInterval(render, 60000);   // keeps the next departure highlighted
+    load();
+  </script>
+</body>
+</html>
