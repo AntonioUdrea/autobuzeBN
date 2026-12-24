@@ -2679,7 +2679,7 @@
     },
     "Slătinița - Dispecerat": {
      "col": 1,
-     "short": true
+     "short": false
     }
    },
    "calendars": {
@@ -2688,62 +2688,74 @@
       {
        "trip": "1.894",
        "time": "06:20",
-       "dir": "Dispecerat - Slătinița"
+       "dir": "Dispecerat - Slătinița",
+       "block": "7"
       },
       {
        "trip": "1.901",
        "time": "06:45",
-       "dir": "Slătinița - Dispecerat"
+       "dir": "Slătinița - Dispecerat",
+       "block": "7"
       },
       {
        "trip": "1.895",
        "time": "07:20",
-       "dir": "Dispecerat - Slătinița"
+       "dir": "Dispecerat - Slătinița",
+       "block": "7"
       },
       {
        "trip": "1.902",
        "time": "08:10",
-       "dir": "Slătinița - Dispecerat"
+       "dir": "Slătinița - Dispecerat",
+       "block": "7"
       },
       {
        "trip": "1.896",
        "time": "12:15",
-       "dir": "Dispecerat - Slătinița"
+       "dir": "Dispecerat - Slătinița",
+       "block": "7"
       },
       {
        "trip": "1.903",
        "time": "13:00",
-       "dir": "Slătinița - Dispecerat"
+       "dir": "Slătinița - Dispecerat",
+       "block": "7"
       },
       {
        "trip": "1.897",
        "time": "14:30",
-       "dir": "Dispecerat - Slătinița"
+       "dir": "Dispecerat - Slătinița",
+       "block": "7"
       },
       {
        "trip": "1.904",
        "time": "15:00",
-       "dir": "Slătinița - Dispecerat"
+       "dir": "Slătinița - Dispecerat",
+       "block": "7"
       },
       {
        "trip": "1.898",
        "time": "16:00",
-       "dir": "Dispecerat - Slătinița"
+       "dir": "Dispecerat - Slătinița",
+       "block": "7"
       },
       {
        "trip": "1.905",
        "time": "16:45",
-       "dir": "Slătinița - Dispecerat"
+       "dir": "Slătinița - Dispecerat",
+       "block": "7"
       },
       {
        "trip": "1.899",
        "time": "19:30",
-       "dir": "Dispecerat - Slătinița"
+       "dir": "Dispecerat - Slătinița",
+       "block": "7"
       },
       {
        "trip": "1.906",
        "time": "20:00",
-       "dir": "Slătinița - Dispecerat"
+       "dir": "Slătinița - Dispecerat",
+       "block": "7"
       }
      ]
     }
