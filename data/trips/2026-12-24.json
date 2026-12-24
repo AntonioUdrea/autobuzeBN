@@ -2379,8 +2379,8 @@
     },
     "1.4828": {
       "first": "17:30",
-      "last": "17:45",
-      "pings": 2,
+      "last": "18:00",
+      "pings": 3,
       "vehicles": [
         "187"
       ],
@@ -2388,8 +2388,8 @@
     },
     "1.4917": {
       "first": "17:45",
-      "last": "17:45",
-      "pings": 1,
+      "last": "18:00",
+      "pings": 2,
       "vehicles": [
         "182"
       ],
@@ -5417,6 +5417,15 @@
         "149"
       ],
       "destination": "18 POLICLINICA"
+    },
+    "1.3874": {
+      "first": "18:00",
+      "last": "18:00",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "18 POLICLINICA"
     }
   },
   "ani-tour:807 Bistrița - Leșu Ilvei": {
@@ -5765,6 +5774,15 @@
       "pings": 2,
       "vehicles": [
         "4"
+      ],
+      "destination": "Nasaud Autogara"
+    },
+    "8.275": {
+      "first": "18:00",
+      "last": "18:00",
+      "pings": 1,
+      "vehicles": [
+        "27"
       ],
       "destination": "Nasaud Autogara"
     }
@@ -6578,8 +6596,8 @@
     },
     "1.21129": {
       "first": "17:45",
-      "last": "17:45",
-      "pings": 1,
+      "last": "18:00",
+      "pings": 2,
       "vehicles": [
         "94"
       ],
