@@ -2761,6 +2761,295 @@
     }
    }
   },
+  "11": {
+   "dirs": {
+    "Sigmir - Dispecerat": {
+     "col": 1,
+     "short": false
+    },
+    "Dispecerat - Sigmir": {
+     "col": 0,
+     "short": false
+    }
+   },
+   "calendars": {
+    "1": {
+     "8A": [
+      {
+       "trip": "1.21270",
+       "time": "06:00",
+       "dir": "Sigmir - Dispecerat",
+       "block": "8"
+      },
+      {
+       "trip": "1.21271",
+       "time": "07:00",
+       "dir": "Sigmir - Dispecerat",
+       "block": "8"
+      },
+      {
+       "trip": "1.21272",
+       "time": "07:30",
+       "dir": "Dispecerat - Sigmir",
+       "block": "8"
+      },
+      {
+       "trip": "1.21273",
+       "time": "08:00",
+       "dir": "Sigmir - Dispecerat",
+       "block": "8"
+      },
+      {
+       "trip": "1.21274",
+       "time": "08:30",
+       "dir": "Dispecerat - Sigmir",
+       "block": "8"
+      },
+      {
+       "trip": "1.21275",
+       "time": "09:00",
+       "dir": "Sigmir - Dispecerat",
+       "block": "8"
+      },
+      {
+       "trip": "1.21276",
+       "time": "09:30",
+       "dir": "Dispecerat - Sigmir",
+       "block": "8"
+      },
+      {
+       "trip": "1.21277",
+       "time": "10:00",
+       "dir": "Sigmir - Dispecerat",
+       "block": "8"
+      },
+      {
+       "trip": "1.21278",
+       "time": "10:30",
+       "dir": "Dispecerat - Sigmir",
+       "block": "8"
+      },
+      {
+       "trip": "1.21279",
+       "time": "11:00",
+       "dir": "Sigmir - Dispecerat",
+       "block": "8"
+      },
+      {
+       "trip": "1.21280",
+       "time": "12:30",
+       "dir": "Dispecerat - Sigmir",
+       "block": "8"
+      },
+      {
+       "trip": "1.21281",
+       "time": "13:00",
+       "dir": "Sigmir - Dispecerat",
+       "block": "8"
+      },
+      {
+       "trip": "1.21282",
+       "time": "13:30",
+       "dir": "Dispecerat - Sigmir",
+       "block": "8"
+      },
+      {
+       "trip": "1.21283",
+       "time": "14:00",
+       "dir": "Sigmir - Dispecerat",
+       "block": "8"
+      },
+      {
+       "trip": "1.21284",
+       "time": "14:30",
+       "dir": "Dispecerat - Sigmir",
+       "block": "8"
+      },
+      {
+       "trip": "1.21285",
+       "time": "14:55",
+       "dir": "Sigmir - Dispecerat",
+       "block": "8"
+      },
+      {
+       "trip": "1.21286",
+       "time": "16:30",
+       "dir": "Dispecerat - Sigmir",
+       "block": "8"
+      },
+      {
+       "trip": "1.21287",
+       "time": "17:00",
+       "dir": "Sigmir - Dispecerat",
+       "block": "8"
+      },
+      {
+       "trip": "1.21288",
+       "time": "17:30",
+       "dir": "Dispecerat - Sigmir",
+       "block": "8"
+      },
+      {
+       "trip": "1.21289",
+       "time": "18:00",
+       "dir": "Sigmir - Dispecerat",
+       "block": "8"
+      },
+      {
+       "trip": "1.21290",
+       "time": "18:30",
+       "dir": "Dispecerat - Sigmir",
+       "block": "8"
+      },
+      {
+       "trip": "1.21291",
+       "time": "19:00",
+       "dir": "Sigmir - Dispecerat",
+       "block": "8"
+      },
+      {
+       "trip": "1.21292",
+       "time": "19:30",
+       "dir": "Dispecerat - Sigmir",
+       "block": "8"
+      },
+      {
+       "trip": "1.21293",
+       "time": "19:55",
+       "dir": "Sigmir - Dispecerat",
+       "block": "8"
+      }
+     ],
+     "8B": [
+      {
+       "trip": "1.21294",
+       "time": "06:30",
+       "dir": "Sigmir - Dispecerat"
+      },
+      {
+       "trip": "1.21295",
+       "time": "07:00",
+       "dir": "Dispecerat - Sigmir"
+      },
+      {
+       "trip": "1.21296",
+       "time": "07:30",
+       "dir": "Sigmir - Dispecerat"
+      },
+      {
+       "trip": "1.21297",
+       "time": "08:00",
+       "dir": "Dispecerat - Sigmir"
+      },
+      {
+       "trip": "1.21298",
+       "time": "08:30",
+       "dir": "Sigmir - Dispecerat"
+      },
+      {
+       "trip": "1.21299",
+       "time": "09:00",
+       "dir": "Dispecerat - Sigmir"
+      },
+      {
+       "trip": "1.21300",
+       "time": "09:30",
+       "dir": "Sigmir - Dispecerat"
+      },
+      {
+       "trip": "1.21301",
+       "time": "10:00",
+       "dir": "Dispecerat - Sigmir"
+      },
+      {
+       "trip": "1.21302",
+       "time": "10:30",
+       "dir": "Sigmir - Dispecerat"
+      },
+      {
+       "trip": "1.21303",
+       "time": "12:00",
+       "dir": "Dispecerat - Sigmir"
+      },
+      {
+       "trip": "1.21304",
+       "time": "12:30",
+       "dir": "Sigmir - Dispecerat"
+      },
+      {
+       "trip": "1.21305",
+       "time": "13:00",
+       "dir": "Dispecerat - Sigmir"
+      },
+      {
+       "trip": "1.21306",
+       "time": "13:30",
+       "dir": "Sigmir - Dispecerat"
+      },
+      {
+       "trip": "1.21307",
+       "time": "14:00",
+       "dir": "Dispecerat - Sigmir"
+      },
+      {
+       "trip": "1.21308",
+       "time": "14:30",
+       "dir": "Sigmir - Dispecerat"
+      },
+      {
+       "trip": "1.21309",
+       "time": "15:00",
+       "dir": "Dispecerat - Sigmir"
+      },
+      {
+       "trip": "1.21319",
+       "time": "15:30",
+       "dir": "Sigmir - Dispecerat"
+      },
+      {
+       "trip": "1.21310",
+       "time": "16:00",
+       "dir": "Dispecerat - Sigmir"
+      },
+      {
+       "trip": "1.21311",
+       "time": "16:30",
+       "dir": "Sigmir - Dispecerat"
+      },
+      {
+       "trip": "1.21312",
+       "time": "17:00",
+       "dir": "Dispecerat - Sigmir"
+      },
+      {
+       "trip": "1.21313",
+       "time": "17:30",
+       "dir": "Sigmir - Dispecerat"
+      },
+      {
+       "trip": "1.21314",
+       "time": "18:00",
+       "dir": "Dispecerat - Sigmir"
+      },
+      {
+       "trip": "1.21315",
+       "time": "18:30",
+       "dir": "Sigmir - Dispecerat"
+      },
+      {
+       "trip": "1.21316",
+       "time": "19:00",
+       "dir": "Dispecerat - Sigmir"
+      },
+      {
+       "trip": "1.21317",
+       "time": "19:30",
+       "dir": "Sigmir - Dispecerat"
+      }
+     ]
+    }
+   }
+  },
   "21": {
    "dirs": {
     "Odobescu - Subcetate ANL": {
