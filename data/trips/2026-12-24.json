@@ -2379,12 +2379,21 @@
     },
     "1.4828": {
       "first": "17:30",
-      "last": "17:30",
-      "pings": 1,
+      "last": "17:45",
+      "pings": 2,
       "vehicles": [
         "187"
       ],
       "destination": "107 DR SLATINITEI"
+    },
+    "1.4917": {
+      "first": "17:45",
+      "last": "17:45",
+      "pings": 1,
+      "vehicles": [
+        "182"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "transmixt:7": {
@@ -4765,6 +4774,15 @@
         "141"
       ],
       "destination": "66 AL ODOBESCU"
+    },
+    "1.21379": {
+      "first": "17:45",
+      "last": "17:45",
+      "pings": 1,
+      "vehicles": [
+        "141"
+      ],
+      "destination": "TUR"
     }
   },
   "transmixt:10": {
@@ -4914,8 +4932,8 @@
     },
     "1.988": {
       "first": "17:15",
-      "last": "17:30",
-      "pings": 2,
+      "last": "17:45",
+      "pings": 3,
       "vehicles": [
         "28"
       ],
@@ -5393,8 +5411,8 @@
     },
     "1.3873": {
       "first": "17:30",
-      "last": "17:30",
-      "pings": 1,
+      "last": "17:45",
+      "pings": 2,
       "vehicles": [
         "149"
       ],
@@ -5524,6 +5542,15 @@
     "1.1140": {
       "first": "17:15",
       "last": "17:15",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "141 GHINDA"
+    },
+    "1.3461": {
+      "first": "17:45",
+      "last": "17:45",
       "pings": 1,
       "vehicles": [
         "154"
@@ -5900,8 +5927,8 @@
     },
     "1.3784": {
       "first": "16:45",
-      "last": "17:30",
-      "pings": 3,
+      "last": "17:45",
+      "pings": 4,
       "vehicles": [
         "151"
       ],
@@ -6548,6 +6575,15 @@
         "94"
       ],
       "destination": "tur"
+    },
+    "1.21129": {
+      "first": "17:45",
+      "last": "17:45",
+      "pings": 1,
+      "vehicles": [
+        "94"
+      ],
+      "destination": "UNIREA- VIISOARA"
     }
   },
   "ani-tour:818 Năsăud - Parva": {
