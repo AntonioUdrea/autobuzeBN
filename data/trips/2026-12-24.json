@@ -165,6 +165,15 @@
         "115"
       ],
       "destination": "MURESENII BARGAULUI- BISTRITA"
+    },
+    "52.21960": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "115"
+      ],
+      "destination": "BISTRITA- MURESENII BARGAULUI"
     }
   },
   "transmixt:363 Bistrița - Urmeniș": {
