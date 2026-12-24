@@ -2682,7 +2682,450 @@
      "short": false
     }
    },
-   "calendars": {}
+   "calendars": {
+    "1": {
+     "4A": [
+      {
+       "trip": "1.21139",
+       "time": "07:00",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21140",
+       "time": "07:40",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21144",
+       "time": "08:20",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21143",
+       "time": "09:00",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21145",
+       "time": "09:40",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21146",
+       "time": "10:20",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21147",
+       "time": "11:00",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21148",
+       "time": "11:40",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21149",
+       "time": "12:20",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21151",
+       "time": "13:00",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21154",
+       "time": "15:00",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21155",
+       "time": "15:40",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21156",
+       "time": "16:20",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21157",
+       "time": "17:00",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21158",
+       "time": "17:40",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21159",
+       "time": "18:20",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21160",
+       "time": "19:00",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21162",
+       "time": "19:30",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21163",
+       "time": "20:00",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21164",
+       "time": "20:30",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21165",
+       "time": "21:00",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21166",
+       "time": "21:30",
+       "dir": "Unirea - Viișoara"
+      }
+     ],
+     "4B": [
+      {
+       "trip": "1.21113",
+       "time": "07:00",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21114",
+       "time": "07:40",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21115",
+       "time": "08:20",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21116",
+       "time": "09:00",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21117",
+       "time": "09:40",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21118",
+       "time": "10:20",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21119",
+       "time": "11:00",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21122",
+       "time": "13:00",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21123",
+       "time": "13:40",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21124",
+       "time": "14:20",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21125",
+       "time": "15:00",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21126",
+       "time": "15:40",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21127",
+       "time": "16:20",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21128",
+       "time": "17:00",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21129",
+       "time": "17:40",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21131",
+       "time": "18:20",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21132",
+       "time": "19:00",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21133",
+       "time": "19:40",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21134",
+       "time": "20:20",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21135",
+       "time": "20:40",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21136",
+       "time": "21:00",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21137",
+       "time": "21:30",
+       "dir": "Viișoara - Unirea"
+      }
+     ],
+     "4C": [
+      {
+       "trip": "1.21167",
+       "time": "07:20",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21161",
+       "time": "08:00",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21169",
+       "time": "08:40",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21170",
+       "time": "09:20",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21171",
+       "time": "10:00",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21172",
+       "time": "10:40",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21173",
+       "time": "11:20",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21174",
+       "time": "12:00",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21175",
+       "time": "12:40",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21176",
+       "time": "13:20",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21177",
+       "time": "14:00",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21178",
+       "time": "14:40",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21181",
+       "time": "16:40",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21182",
+       "time": "17:20",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21183",
+       "time": "18:00",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21184",
+       "time": "18:40",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21185",
+       "time": "19:20",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21186",
+       "time": "19:50",
+       "dir": "Unirea - Viișoara"
+      }
+     ],
+     "4D": [
+      {
+       "trip": "1.21188",
+       "time": "07:20",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21189",
+       "time": "08:00",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21190",
+       "time": "08:40",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21191",
+       "time": "09:20",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21192",
+       "time": "10:00",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21193",
+       "time": "10:40",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21194",
+       "time": "11:20",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21195",
+       "time": "12:00",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21196",
+       "time": "12:40",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21197",
+       "time": "13:20",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21198",
+       "time": "14:00",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21199",
+       "time": "14:40",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21200",
+       "time": "15:20",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21201",
+       "time": "16:00",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21202",
+       "time": "16:40",
+       "dir": "Unirea - Viișoara"
+      }
+     ],
+     "4E": [
+      {
+       "trip": "1.21120",
+       "time": "11:40",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21121",
+       "time": "12:20",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21152",
+       "time": "13:40",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21153",
+       "time": "14:20",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21179",
+       "time": "15:20",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21180",
+       "time": "16:00",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21203",
+       "time": "17:20",
+       "dir": "Viișoara - Unirea"
+      },
+      {
+       "trip": "1.21204",
+       "time": "18:00",
+       "dir": "Unirea - Viișoara"
+      },
+      {
+       "trip": "1.21205",
+       "time": "18:40",
+       "dir": "Viișoara - Unirea"
+      }
+     ]
+    }
+   }
   }
  }
 }
