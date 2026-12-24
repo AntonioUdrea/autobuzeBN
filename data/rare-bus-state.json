@@ -1,4 +1,10 @@
 {
   "date": "2026-12-24",
-  "buses": {}
+  "buses": {
+    "transmixt:118": {
+      "route": "911 Bistrița - Șanț",
+      "rare": false,
+      "unusual": true
+    }
+  }
 }

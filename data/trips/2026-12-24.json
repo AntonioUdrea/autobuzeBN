@@ -2,8 +2,8 @@
   "transmixt:358 Bistrița - Fântânele": {
     "25.21648": {
       "first": "05:00",
-      "last": "05:00",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "164"
       ],
@@ -13,8 +13,8 @@
   "ani-tour:633 Bistrița - Săsarm": {
     "8.299": {
       "first": "05:00",
-      "last": "05:31",
-      "pings": 3,
+      "last": "05:45",
+      "pings": 4,
       "vehicles": [
         "9"
       ],
@@ -24,8 +24,8 @@
   "transmixt:502 Bistrița - Mureșenii Bârgăului": {
     "52.21949": {
       "first": "05:15",
-      "last": "05:31",
-      "pings": 2,
+      "last": "05:45",
+      "pings": 3,
       "vehicles": [
         "115"
       ],
@@ -35,8 +35,8 @@
   "transmixt:363 Bistrița - Urmeniș": {
     "50.21766": {
       "first": "05:15",
-      "last": "05:31",
-      "pings": 2,
+      "last": "05:45",
+      "pings": 3,
       "vehicles": [
         "167"
       ],
@@ -46,8 +46,8 @@
   "transmixt:1": {
     "1.4583": {
       "first": "05:31",
-      "last": "05:31",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "70"
       ],
@@ -55,10 +55,19 @@
     },
     "1.20510": {
       "first": "05:31",
-      "last": "05:31",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "159"
+      ],
+      "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4418": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "75"
       ],
       "destination": "12 STEFAN CEL MARE"
     }
@@ -66,8 +75,8 @@
   "transmixt:2": {
     "1.4762": {
       "first": "05:31",
-      "last": "05:31",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "186"
       ],
@@ -75,8 +84,8 @@
     },
     "1.4849": {
       "first": "05:31",
-      "last": "05:31",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "187"
       ],
@@ -86,8 +95,8 @@
   "transmixt:7": {
     "1.5965": {
       "first": "05:31",
-      "last": "05:31",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
@@ -97,8 +106,8 @@
   "transmixt:3": {
     "1.1228": {
       "first": "05:31",
-      "last": "05:31",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "34"
       ],
@@ -106,10 +115,19 @@
     },
     "1.1229": {
       "first": "05:31",
-      "last": "05:31",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "69"
+      ],
+      "destination": "77 C R VIVU"
+    },
+    "1.1231": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "142"
       ],
       "destination": "77 C R VIVU"
     }
@@ -117,8 +135,8 @@
   "transmixt:247 Beclean - Jimbor": {
     "52.21811": {
       "first": "05:31",
-      "last": "05:31",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "161"
       ],
@@ -128,12 +146,56 @@
   "ani-tour:808 Bistrița - Lunca Ilvei": {
     "8.335": {
       "first": "05:31",
-      "last": "05:31",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "1"
       ],
       "destination": "Bistrita Autogara/Rodnei"
+    }
+  },
+  "transmixt:493 Bistrița - Gledin": {
+    "25.20717": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "107"
+      ],
+      "destination": "GLEDIN- BISTRITA"
+    }
+  },
+  "transmixt:911 Bistrița - Șanț": {
+    "25.20654": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "118"
+      ],
+      "destination": "SANT- BISTRITA"
+    }
+  },
+  "transmixt:367 Bistrița - Pinticu": {
+    "25.21682": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "168"
+      ],
+      "destination": "Pinticu - Bistrita"
+    }
+  },
+  "transmixt:9": {
+    "1.4016": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "61"
+      ],
+      "destination": "141 GHINDA"
     }
   }
 }
