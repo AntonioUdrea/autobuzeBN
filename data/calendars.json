@@ -1,0 +1,124 @@
+{
+ "transmixt": {
+  "1": {
+   "name": "Luni–Vineri",
+   "days": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "exceptions": {}
+  },
+  "2": {
+   "name": "Sâmbătă",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "exceptions": {},
+   "unconfirmed": false
+  },
+  "3": {
+   "name": "Duminică",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "exceptions": {}
+  },
+  "25": {
+   "name": "L-V Judetean",
+   "days": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "exceptions": {}
+  },
+  "28": {
+   "name": "D Judetean",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "exceptions": {}
+  },
+  "45": {
+   "name": "S-D",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "exceptions": {}
+  },
+  "47": {
+   "name": "L-V Scoala",
+   "days": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "exceptions": {}
+  }
+ },
+ "ani-tour": {
+  "8": {
+   "name": "Luni–Vineri",
+   "days": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "exceptions": {}
+  },
+  "9": {
+   "name": "Sâmbătă–Duminică",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "exceptions": {}
+  }
+ }
+}
