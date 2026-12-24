@@ -3257,6 +3257,133 @@
     }
    }
   },
+  "13": {
+   "dirs": {
+    "Sărata - Dispecerat": {
+     "col": 1,
+     "short": false
+    },
+    "Dispecerat - Sărata": {
+     "col": 0,
+     "short": false
+    }
+   },
+   "calendars": {
+    "1": {
+     "10A": [
+      {
+       "trip": "1.21451",
+       "time": "06:00",
+       "dir": "Sărata - Dispecerat"
+      },
+      {
+       "trip": "1.21452",
+       "time": "06:30",
+       "dir": "Dispecerat - Sărata"
+      },
+      {
+       "trip": "1.981",
+       "time": "07:00",
+       "dir": "Sărata - Dispecerat"
+      },
+      {
+       "trip": "1.21453",
+       "time": "07:35",
+       "dir": "Dispecerat - Sărata"
+      },
+      {
+       "trip": "1.21454",
+       "time": "08:10",
+       "dir": "Sărata - Dispecerat"
+      },
+      {
+       "trip": "1.3455",
+       "time": "10:00",
+       "dir": "Dispecerat - Sărata"
+      },
+      {
+       "trip": "1.21455",
+       "time": "10:30",
+       "dir": "Sărata - Dispecerat"
+      },
+      {
+       "trip": "1.3456",
+       "time": "12:15",
+       "dir": "Dispecerat - Sărata"
+      },
+      {
+       "trip": "1.21463",
+       "time": "12:45",
+       "dir": "Sărata - Dispecerat"
+      },
+      {
+       "trip": "1.21457",
+       "time": "13:20",
+       "dir": "Dispecerat - Sărata"
+      },
+      {
+       "trip": "1.21471",
+       "time": "13:50",
+       "dir": "Sărata - Dispecerat"
+      },
+      {
+       "trip": "1.21458",
+       "time": "14:25",
+       "dir": "Dispecerat - Sărata"
+      },
+      {
+       "trip": "1.21465",
+       "time": "14:55",
+       "dir": "Sărata - Dispecerat"
+      },
+      {
+       "trip": "1.21459",
+       "time": "15:30",
+       "dir": "Dispecerat - Sărata"
+      },
+      {
+       "trip": "1.21466",
+       "time": "16:00",
+       "dir": "Sărata - Dispecerat"
+      },
+      {
+       "trip": "1.21461",
+       "time": "16:40",
+       "dir": "Dispecerat - Sărata"
+      },
+      {
+       "trip": "1.988",
+       "time": "17:15",
+       "dir": "Sărata - Dispecerat"
+      },
+      {
+       "trip": "1.21462",
+       "time": "17:50",
+       "dir": "Dispecerat - Sărata"
+      },
+      {
+       "trip": "1.21468",
+       "time": "18:25",
+       "dir": "Sărata - Dispecerat"
+      }
+     ],
+     "13A-B": [
+      {
+       "trip": "1.4011",
+       "time": "19:30",
+       "dir": "Dispecerat - Sărata",
+       "block": "13A"
+      },
+      {
+       "trip": "1.4012",
+       "time": "20:00",
+       "dir": "Sărata - Dispecerat",
+       "block": "13A"
+      }
+     ]
+    }
+   }
+  },
   "21": {
    "dirs": {
     "Odobescu - Subcetate ANL": {
