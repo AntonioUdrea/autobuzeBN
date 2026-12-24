@@ -2731,6 +2731,43 @@
     }
    }
   },
+  "9": {
+   "dirs": {
+    "Sigmir - Școala nr. 5": {
+     "col": 0,
+     "short": true
+    },
+    "Rombat - Dispecerat": {
+     "col": 0,
+     "short": false
+    },
+    "Leoni - Dispecerat": {
+     "col": 0,
+     "short": true
+    }
+   },
+   "calendars": {
+    "1": {
+     "6A": [
+      {
+       "trip": "1.5366",
+       "time": "07:35",
+       "dir": "Sigmir - Școala nr. 5"
+      },
+      {
+       "trip": "1.4093",
+       "time": "15:40",
+       "dir": "Rombat - Dispecerat"
+      },
+      {
+       "trip": "1.5372",
+       "time": "16:30",
+       "dir": "Leoni - Dispecerat"
+      }
+     ]
+    }
+   }
+  },
   "10": {
    "dirs": {
     "Dispecerat - Slătinița": {
