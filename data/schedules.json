@@ -1728,35 +1728,35 @@
     },
     "Viișoara - Unirea Depozit": {
      "col": 0,
-     "short": false
+     "short": true
     },
     "Unirea Depozit - Moișan": {
      "col": 1,
-     "short": false
+     "short": true
     },
     "Moișan - Unirea Depozit": {
      "col": 0,
-     "short": false
+     "short": true
     },
     "Casa Agronomului - Moișan": {
      "col": 1,
-     "short": false
+     "short": true
     },
     "Unirea Depozit - Viișoara": {
-     "col": 0,
-     "short": false
+     "col": 1,
+     "short": true
     },
     "Moișan - Casa Agronomului": {
-     "col": 1,
-     "short": false
+     "col": 0,
+     "short": true
     },
     "Unirea - Libertății": {
-     "col": 0,
-     "short": false
+     "col": 1,
+     "short": true
     },
     "Viișoara - Infoel": {
      "col": 0,
-     "short": false
+     "short": true
     }
    },
    "calendars": {
