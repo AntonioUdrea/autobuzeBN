@@ -696,6 +696,11 @@
       "licensePlate": "BN 30 ANY",
       "model": "Mercedes-Benz Integro II L",
       "assignedRoutes": ["723 Bistrița - Romuli", "721 Bistrița - Dealul Ștefăniței", "818 Năsăud - Parva"]
+    },
+    "33": {
+      "licensePlate": "BN 98 ANY",
+      "model": "Setra S319 UL",
+      "assignedRoutes": ["818 Năsăud - Parva"]
     }
   }
 }
