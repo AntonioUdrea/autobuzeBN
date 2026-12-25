@@ -11,7 +11,10 @@
     0,
     0
    ],
-   "exceptions": {}
+   "exceptions": {
+    "2026-12-25": 2,
+    "2027-01-01": 2
+   }
   },
   "2": {
    "name": "Sâmbătă",
@@ -81,6 +84,19 @@
   },
   "47": {
    "name": "L-V Scoala",
+   "days": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "exceptions": {}
+  },
+  "52": {
+   "name": "L-V Judetean Vacanta",
    "days": [
     1,
     1,
