@@ -856,11 +856,11 @@
   "5": {
    "dirs": {
     "Ștefan cel Mare - Moișan": {
-     "col": 1,
+     "col": 0,
      "short": false
     },
     "Moișan - Ștefan cel Mare": {
-     "col": 0,
+     "col": 1,
      "short": false
     }
    },
@@ -893,7 +893,7 @@
        "dir": "Ștefan cel Mare - Moișan"
       },
       {
-       "trip": "1.443",
+       "trip": "1.4430",
        "time": "07:30",
        "dir": "Moișan - Ștefan cel Mare"
       },
@@ -913,7 +913,7 @@
        "dir": "Ștefan cel Mare - Moișan"
       },
       {
-       "trip": "1.444",
+       "trip": "1.4440",
        "time": "09:30",
        "dir": "Moișan - Ștefan cel Mare"
       },
@@ -943,7 +943,7 @@
        "dir": "Ștefan cel Mare - Moișan"
       },
       {
-       "trip": "1.446",
+       "trip": "1.4460",
        "time": "13:30",
        "dir": "Moișan - Ștefan cel Mare"
       },
@@ -1145,7 +1145,7 @@
        "dir": "Ștefan cel Mare - Moișan"
       },
       {
-       "trip": "1.449",
+       "trip": "1.4490",
        "time": "19:15",
        "dir": "Moișan - Ștefan cel Mare"
       },
@@ -1175,7 +1175,7 @@
        "dir": "Ștefan cel Mare - Moișan"
       },
       {
-       "trip": "1.364",
+       "trip": "1.3640",
        "time": "22:00",
        "dir": "Moișan - Ștefan cel Mare"
       },
@@ -1187,7 +1187,7 @@
      ],
      "1C": [
       {
-       "trip": "1.2051",
+       "trip": "1.20510",
        "time": "05:30",
        "dir": "Moișan - Ștefan cel Mare"
       },
@@ -1222,7 +1222,7 @@
        "dir": "Moișan - Ștefan cel Mare"
       },
       {
-       "trip": "1.46",
+       "trip": "1.4600",
        "time": "08:36",
        "dir": "Ștefan cel Mare - Moișan"
       },
@@ -1232,7 +1232,7 @@
        "dir": "Moișan - Ștefan cel Mare"
       },
       {
-       "trip": "1.461",
+       "trip": "1.4610",
        "time": "10:36",
        "dir": "Ștefan cel Mare - Moișan"
       },
@@ -1252,7 +1252,7 @@
        "dir": "Moișan - Ștefan cel Mare"
       },
       {
-       "trip": "1.462",
+       "trip": "1.4620",
        "time": "12:36",
        "dir": "Ștefan cel Mare - Moișan"
       },
@@ -1272,7 +1272,7 @@
        "dir": "Moișan - Ștefan cel Mare"
       },
       {
-       "trip": "1.463",
+       "trip": "1.4630",
        "time": "14:30",
        "dir": "Ștefan cel Mare - Moișan"
       },
@@ -1297,7 +1297,7 @@
        "dir": "Ștefan cel Mare - Moișan"
       },
       {
-       "trip": "1.448",
+       "trip": "1.4480",
        "time": "17:06",
        "dir": "Moișan - Ștefan cel Mare"
       },
@@ -1332,7 +1332,7 @@
        "dir": "Moișan - Ștefan cel Mare"
       },
       {
-       "trip": "1.466",
+       "trip": "1.4660",
        "time": "20:30",
        "dir": "Ștefan cel Mare - Moișan"
       },
@@ -1419,7 +1419,7 @@
        "dir": "Ștefan cel Mare - Moișan"
       },
       {
-       "trip": "1.442",
+       "trip": "1.4420",
        "time": "14:10",
        "dir": "Moișan - Ștefan cel Mare"
       },
@@ -1429,7 +1429,7 @@
        "dir": "Ștefan cel Mare - Moișan"
       },
       {
-       "trip": "1.447",
+       "trip": "1.4470",
        "time": "15:10",
        "dir": "Moișan - Ștefan cel Mare"
       },
@@ -1445,7 +1445,7 @@
       },
       {
        "trip": "1.4645",
-       "time": "17:12",
+       "time": "17:24",
        "dir": "Ștefan cel Mare - Moișan"
       },
       {
@@ -1454,7 +1454,7 @@
        "dir": "Moișan - Ștefan cel Mare"
       },
       {
-       "trip": "1.465",
+       "trip": "1.4650",
        "time": "18:12",
        "dir": "Ștefan cel Mare - Moișan"
       },
@@ -1628,7 +1628,7 @@
        "dir": "Moișan - Ștefan cel Mare"
       },
       {
-       "trip": "1.459",
+       "trip": "1.4590",
        "time": "07:00",
        "dir": "Ștefan cel Mare - Moișan"
       },
@@ -1663,7 +1663,7 @@
        "dir": "Ștefan cel Mare - Moișan"
       },
       {
-       "trip": "1.445",
+       "trip": "1.4450",
        "time": "11:30",
        "dir": "Moișan - Ștefan cel Mare"
       },
@@ -1708,8 +1708,314 @@
        "dir": "Moișan - Ștefan cel Mare"
       },
       {
-       "trip": "1.464",
+       "trip": "1.4640",
        "time": "16:10",
+       "dir": "Ștefan cel Mare - Moișan"
+      }
+     ]
+    },
+    "3": {
+     "1A": [
+      {
+       "trip": "3.3187",
+       "time": "07:00",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3189",
+       "time": "07:30",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3191",
+       "time": "08:00",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3193",
+       "time": "08:30",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3195",
+       "time": "09:00",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3197",
+       "time": "09:30",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3199",
+       "time": "10:00",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3201",
+       "time": "10:30",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3203",
+       "time": "11:00",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3205",
+       "time": "11:30",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3207",
+       "time": "12:00",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3209",
+       "time": "12:30",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3211",
+       "time": "13:00",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3213",
+       "time": "13:30",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3215",
+       "time": "14:00",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3217",
+       "time": "14:30",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3219",
+       "time": "15:00",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3221",
+       "time": "15:30",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3223",
+       "time": "16:00",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3225",
+       "time": "16:30",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3227",
+       "time": "17:00",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3229",
+       "time": "17:30",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3231",
+       "time": "18:00",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3233",
+       "time": "18:30",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3235",
+       "time": "19:00",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3237",
+       "time": "19:30",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3239",
+       "time": "20:00",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3241",
+       "time": "20:30",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3243",
+       "time": "21:00",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3245",
+       "time": "21:30",
+       "dir": "Ștefan cel Mare - Moișan"
+      }
+     ],
+     "1B": [
+      {
+       "trip": "3.3188",
+       "time": "07:30",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3190",
+       "time": "08:00",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3192",
+       "time": "08:30",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3194",
+       "time": "09:00",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3196",
+       "time": "09:30",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3198",
+       "time": "10:00",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3200",
+       "time": "10:30",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3202",
+       "time": "11:00",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3204",
+       "time": "11:30",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3206",
+       "time": "12:00",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3208",
+       "time": "12:30",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3210",
+       "time": "13:00",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3212",
+       "time": "13:30",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3214",
+       "time": "14:00",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3216",
+       "time": "14:30",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3218",
+       "time": "15:00",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3220",
+       "time": "15:30",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3222",
+       "time": "16:00",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3224",
+       "time": "16:30",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3226",
+       "time": "17:00",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3228",
+       "time": "17:30",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3230",
+       "time": "18:00",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3232",
+       "time": "18:30",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3234",
+       "time": "19:00",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3236",
+       "time": "19:30",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3238",
+       "time": "20:00",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3240",
+       "time": "20:30",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3242",
+       "time": "21:00",
+       "dir": "Ștefan cel Mare - Moișan"
+      },
+      {
+       "trip": "3.3244",
+       "time": "21:30",
+       "dir": "Moișan - Ștefan cel Mare"
+      },
+      {
+       "trip": "3.3246",
+       "time": "22:00",
        "dir": "Ștefan cel Mare - Moișan"
       }
      ]
