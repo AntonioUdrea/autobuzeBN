@@ -1,25 +1,4 @@
 {
-  "date": "2026-12-24",
-  "buses": {
-    "transmixt:118": {
-      "route": "911 Bistrița - Șanț",
-      "rare": false,
-      "unusual": true
-    },
-    "transmixt:145": {
-      "route": "8",
-      "rare": true,
-      "unusual": false
-    },
-    "transmixt:53": {
-      "route": "3",
-      "rare": false,
-      "unusual": false
-    },
-    "ani-tour:28": {
-      "route": "725 Năsăud - Telciu",
-      "rare": false,
-      "unusual": true
-    }
-  }
+  "date": "2026-12-25",
+  "buses": {}
 }
