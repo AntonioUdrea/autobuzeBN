@@ -4876,6 +4876,203 @@
     }
    }
   },
+  "27": {
+   "dirs": {
+    "Heidenfeld - Dispecerat": {
+     "col": 1,
+     "short": false
+    },
+    "Dispecerat - Heidenfeld": {
+     "col": 0,
+     "short": false
+    }
+   },
+   "calendars": {
+    "1": {
+     "18A": [
+      {
+       "trip": "1.3454",
+       "time": "07:30",
+       "dir": "Heidenfeld - Dispecerat"
+      },
+      {
+       "trip": "1.3453",
+       "time": "08:00",
+       "dir": "Dispecerat - Heidenfeld"
+      },
+      {
+       "trip": "1.3386",
+       "time": "08:30",
+       "dir": "Heidenfeld - Dispecerat"
+      },
+      {
+       "trip": "1.3378",
+       "time": "10:00",
+       "dir": "Dispecerat - Heidenfeld"
+      },
+      {
+       "trip": "1.3387",
+       "time": "10:30",
+       "dir": "Heidenfeld - Dispecerat"
+      },
+      {
+       "trip": "1.3379",
+       "time": "11:00",
+       "dir": "Dispecerat - Heidenfeld"
+      },
+      {
+       "trip": "1.3388",
+       "time": "11:30",
+       "dir": "Heidenfeld - Dispecerat"
+      },
+      {
+       "trip": "1.3380",
+       "time": "12:00",
+       "dir": "Dispecerat - Heidenfeld"
+      },
+      {
+       "trip": "1.3389",
+       "time": "12:30",
+       "dir": "Heidenfeld - Dispecerat"
+      },
+      {
+       "trip": "1.3381",
+       "time": "13:00",
+       "dir": "Dispecerat - Heidenfeld"
+      },
+      {
+       "trip": "1.339",
+       "time": "13:30",
+       "dir": "Heidenfeld - Dispecerat"
+      },
+      {
+       "trip": "1.3382",
+       "time": "14:00",
+       "dir": "Dispecerat - Heidenfeld"
+      },
+      {
+       "trip": "1.3391",
+       "time": "14:30",
+       "dir": "Heidenfeld - Dispecerat"
+      },
+      {
+       "trip": "1.3383",
+       "time": "15:00",
+       "dir": "Dispecerat - Heidenfeld"
+      },
+      {
+       "trip": "1.3392",
+       "time": "15:30",
+       "dir": "Heidenfeld - Dispecerat"
+      },
+      {
+       "trip": "1.3384",
+       "time": "16:00",
+       "dir": "Dispecerat - Heidenfeld"
+      },
+      {
+       "trip": "1.3627",
+       "time": "16:30",
+       "dir": "Heidenfeld - Dispecerat"
+      },
+      {
+       "trip": "1.3624",
+       "time": "17:00",
+       "dir": "Dispecerat - Heidenfeld"
+      },
+      {
+       "trip": "1.3628",
+       "time": "17:30",
+       "dir": "Heidenfeld - Dispecerat"
+      },
+      {
+       "trip": "1.3625",
+       "time": "18:00",
+       "dir": "Dispecerat - Heidenfeld"
+      },
+      {
+       "trip": "1.3629",
+       "time": "18:30",
+       "dir": "Heidenfeld - Dispecerat"
+      },
+      {
+       "trip": "1.3626",
+       "time": "19:00",
+       "dir": "Dispecerat - Heidenfeld"
+      },
+      {
+       "trip": "1.3630",
+       "time": "19:30",
+       "dir": "Heidenfeld - Dispecerat"
+      }
+     ],
+     "18B": [
+      {
+       "trip": "1.3447",
+       "time": "08:00",
+       "dir": "Heidenfeld - Dispecerat",
+       "block": "18"
+      },
+      {
+       "trip": "1.3445",
+       "time": "08:30",
+       "dir": "Dispecerat - Heidenfeld",
+       "block": "18"
+      },
+      {
+       "trip": "1.3448",
+       "time": "09:00",
+       "dir": "Heidenfeld - Dispecerat",
+       "block": "18"
+      },
+      {
+       "trip": "1.3446",
+       "time": "13:30",
+       "dir": "Dispecerat - Heidenfeld",
+       "block": "18"
+      },
+      {
+       "trip": "1.3449",
+       "time": "14:00",
+       "dir": "Heidenfeld - Dispecerat",
+       "block": "18"
+      },
+      {
+       "trip": "1.3631",
+       "time": "14:30",
+       "dir": "Dispecerat - Heidenfeld",
+       "block": "18"
+      },
+      {
+       "trip": "1.3450",
+       "time": "15:00",
+       "dir": "Heidenfeld - Dispecerat",
+       "block": "18"
+      },
+      {
+       "trip": "1.3632",
+       "time": "15:30",
+       "dir": "Dispecerat - Heidenfeld",
+       "block": "18"
+      }
+     ],
+     "9A": [
+      {
+       "trip": "1.3434",
+       "time": "09:00",
+       "dir": "Dispecerat - Heidenfeld",
+       "block": "9"
+      },
+      {
+       "trip": "1.3435",
+       "time": "09:30",
+       "dir": "Heidenfeld - Dispecerat",
+       "block": "9"
+      }
+     ]
+    }
+   }
+  },
   "40": {
    "dirs": {
     "Viișoara - Unirea": {
