@@ -291,6 +291,15 @@
         "154"
       ],
       "destination": "181 LOGOS"
+    },
+    "7.20387": {
+      "first": "19:15",
+      "last": "19:15",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "transmixt:4": {
@@ -728,8 +737,8 @@
     },
     "45.21222": {
       "first": "19:00",
-      "last": "19:00",
-      "pings": 1,
+      "last": "19:15",
+      "pings": 2,
       "vehicles": [
         "94"
       ],
@@ -1153,12 +1162,21 @@
     },
     "7.20252": {
       "first": "19:00",
-      "last": "19:00",
-      "pings": 1,
+      "last": "19:15",
+      "pings": 2,
       "vehicles": [
         "73"
       ],
       "destination": "1 PASARELA"
+    },
+    "7.20222": {
+      "first": "19:15",
+      "last": "19:15",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:9": {
@@ -1616,8 +1634,8 @@
     },
     "7.20285": {
       "first": "18:45",
-      "last": "19:00",
-      "pings": 2,
+      "last": "19:15",
+      "pings": 3,
       "vehicles": [
         "180"
       ],
@@ -1625,8 +1643,8 @@
     },
     "7.20273": {
       "first": "19:00",
-      "last": "19:00",
-      "pings": 1,
+      "last": "19:15",
+      "pings": 2,
       "vehicles": [
         "187"
       ],
@@ -2023,8 +2041,8 @@
     },
     "7.20335": {
       "first": "19:00",
-      "last": "19:00",
-      "pings": 1,
+      "last": "19:15",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
