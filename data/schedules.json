@@ -6448,6 +6448,36 @@
      ]
     }
    }
+  },
+  "67": {
+   "dirs": {
+    "Budacu de Sus - Bistrița": {
+     "col": 1,
+     "short": false
+    },
+    "Bistrița - Budacu de Sus": {
+     "col": 0,
+     "short": false
+    }
+   },
+   "calendars": {
+    "29": {
+     "476A": [
+      {
+       "trip": "29.22044",
+       "time": "08:30",
+       "dir": "Budacu de Sus - Bistrița",
+       "block": "476"
+      },
+      {
+       "trip": "29.22042",
+       "time": "16:00",
+       "dir": "Bistrița - Budacu de Sus",
+       "block": "476"
+      }
+     ]
+    }
+   }
   }
  }
 }
