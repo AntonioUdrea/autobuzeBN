@@ -120,6 +120,15 @@
         "154"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "7.20378": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:4": {
@@ -284,6 +293,15 @@
         "88"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21212": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "94"
+      ],
+      "destination": "UNIREA- VIISOARA"
     }
   },
   "transmixt:1": {
@@ -430,6 +448,24 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "7.20207": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20237": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "73"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:9": {
@@ -572,8 +608,8 @@
     },
     "7.20299": {
       "first": "11:00",
-      "last": "11:15",
-      "pings": 2,
+      "last": "11:30",
+      "pings": 3,
       "vehicles": [
         "186"
       ],
@@ -581,12 +617,21 @@
     },
     "7.20291": {
       "first": "11:15",
-      "last": "11:15",
-      "pings": 1,
+      "last": "11:30",
+      "pings": 2,
       "vehicles": [
         "180"
       ],
       "destination": "52 CASA AGRONOMULUI"
+    },
+    "7.20276": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "187"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -706,6 +751,15 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20347": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
@@ -814,6 +868,15 @@
     "7.20404": {
       "first": "10:30",
       "last": "10:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
+    },
+    "7.20406": {
+      "first": "11:30",
+      "last": "11:30",
       "pings": 1,
       "vehicles": [
         "150"
