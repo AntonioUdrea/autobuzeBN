@@ -96,8 +96,8 @@
     },
     "7.20370": {
       "first": "10:00",
-      "last": "10:00",
-      "pings": 1,
+      "last": "10:15",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -215,8 +215,8 @@
     },
     "45.21210": {
       "first": "10:00",
-      "last": "10:00",
-      "pings": 1,
+      "last": "10:15",
+      "pings": 2,
       "vehicles": [
         "94"
       ],
@@ -224,8 +224,8 @@
     },
     "45.21253": {
       "first": "10:00",
-      "last": "10:00",
-      "pings": 1,
+      "last": "10:15",
+      "pings": 2,
       "vehicles": [
         "88"
       ],
@@ -334,8 +334,8 @@
     },
     "7.20204": {
       "first": "10:00",
-      "last": "10:00",
-      "pings": 1,
+      "last": "10:15",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -443,6 +443,24 @@
         "180"
       ],
       "destination": "107 DR SLATINITEI"
+    },
+    "7.20298": {
+      "first": "10:15",
+      "last": "10:15",
+      "pings": 1,
+      "vehicles": [
+        "186"
+      ],
+      "destination": "53 AVICOLA"
+    },
+    "7.20274": {
+      "first": "10:15",
+      "last": "10:15",
+      "pings": 1,
+      "vehicles": [
+        "187"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -529,8 +547,8 @@
     },
     "7.20317": {
       "first": "10:00",
-      "last": "10:00",
-      "pings": 1,
+      "last": "10:15",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -580,8 +598,8 @@
     },
     "7.20444": {
       "first": "10:00",
-      "last": "10:00",
-      "pings": 1,
+      "last": "10:15",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
