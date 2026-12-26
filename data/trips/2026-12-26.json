@@ -2,8 +2,8 @@
   "transmixt:7": {
     "7.20431": {
       "first": "06:01",
-      "last": "06:45",
-      "pings": 3,
+      "last": "07:00",
+      "pings": 4,
       "vehicles": [
         "151"
       ],
@@ -13,12 +13,54 @@
   "transmixt:364 Bistrița - Milaș": {
     "29.21779": {
       "first": "06:15",
-      "last": "06:45",
-      "pings": 3,
+      "last": "07:00",
+      "pings": 4,
       "vehicles": [
         "169"
       ],
       "destination": "Milas - Bistrita"
+    }
+  },
+  "transmixt:13": {
+    "7.20367": {
+      "first": "07:00",
+      "last": "07:00",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "174 CARTIER RAAL"
+    }
+  },
+  "transmixt:4": {
+    "45.21206": {
+      "first": "07:00",
+      "last": "07:00",
+      "pings": 1,
+      "vehicles": [
+        "94"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21228": {
+      "first": "07:00",
+      "last": "07:00",
+      "pings": 1,
+      "vehicles": [
+        "89"
+      ],
+      "destination": "tur"
+    }
+  },
+  "transmixt:1": {
+    "7.20228": {
+      "first": "07:00",
+      "last": "07:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
     }
   }
 }
