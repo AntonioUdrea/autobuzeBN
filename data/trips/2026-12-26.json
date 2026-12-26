@@ -78,8 +78,8 @@
     },
     "7.20369": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -161,8 +161,8 @@
     },
     "45.21231": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "89"
       ],
@@ -170,8 +170,8 @@
     },
     "45.21209": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "94"
       ],
@@ -235,8 +235,8 @@
     },
     "7.20232": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "73"
       ],
@@ -244,8 +244,8 @@
     },
     "7.20202": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -320,12 +320,21 @@
     },
     "7.20279": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "180"
       ],
       "destination": "28 VIISOARA"
+    },
+    "7.20270": {
+      "first": "09:15",
+      "last": "09:15",
+      "pings": 1,
+      "vehicles": [
+        "187"
+      ],
+      "destination": "52 CASA AGRONOMULUI"
     }
   },
   "transmixt:3": {
@@ -376,8 +385,8 @@
     },
     "7.20315": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -387,8 +396,8 @@
   "transmixt:493 Bistrița - Gledin": {
     "26.20727": {
       "first": "08:30",
-      "last": "09:00",
-      "pings": 3,
+      "last": "09:15",
+      "pings": 4,
       "vehicles": [
         "124"
       ],
@@ -429,8 +438,8 @@
   "transmixt:10": {
     "7.20452": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
