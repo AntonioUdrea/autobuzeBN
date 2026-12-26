@@ -43,9 +43,20 @@
     0,
     1
    ],
-   "exceptions": {
-    "2026-12-26": 1
-   }
+   "exceptions": {}
+  },
+  "7": {
+   "name": "Duminică sărbătoare",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "exceptions": {}
   },
   "25": {
    "name": "L-V Judetean",
