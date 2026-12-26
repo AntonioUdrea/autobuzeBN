@@ -20,8 +20,8 @@
     },
     "7.20435": {
       "first": "17:45",
-      "last": "18:45",
-      "pings": 3,
+      "last": "19:00",
+      "pings": 4,
       "vehicles": [
         "151"
       ],
@@ -725,6 +725,15 @@
         "89"
       ],
       "destination": "tur"
+    },
+    "45.21222": {
+      "first": "19:00",
+      "last": "19:00",
+      "pings": 1,
+      "vehicles": [
+        "94"
+      ],
+      "destination": "UNIREA- VIISOARA"
     }
   },
   "transmixt:1": {
@@ -1141,6 +1150,15 @@
         "73"
       ],
       "destination": "tur"
+    },
+    "7.20252": {
+      "first": "19:00",
+      "last": "19:00",
+      "pings": 1,
+      "vehicles": [
+        "73"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "transmixt:9": {
@@ -1589,8 +1607,8 @@
     },
     "7.20312": {
       "first": "18:30",
-      "last": "18:45",
-      "pings": 2,
+      "last": "19:00",
+      "pings": 3,
       "vehicles": [
         "186"
       ],
@@ -1598,12 +1616,21 @@
     },
     "7.20285": {
       "first": "18:45",
-      "last": "18:45",
-      "pings": 1,
+      "last": "19:00",
+      "pings": 2,
       "vehicles": [
         "180"
       ],
       "destination": "107 DR SLATINITEI"
+    },
+    "7.20273": {
+      "first": "19:00",
+      "last": "19:00",
+      "pings": 1,
+      "vehicles": [
+        "187"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -1984,6 +2011,24 @@
         "153"
       ],
       "destination": "69 SCHULLERWALD"
+    },
+    "7.20362": {
+      "first": "19:00",
+      "last": "19:00",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "7.20335": {
+      "first": "19:00",
+      "last": "19:00",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
@@ -2121,8 +2166,8 @@
     },
     "7.20458": {
       "first": "18:30",
-      "last": "18:45",
-      "pings": 2,
+      "last": "19:00",
+      "pings": 3,
       "vehicles": [
         "77"
       ],
@@ -2280,8 +2325,8 @@
     },
     "7.20419": {
       "first": "18:30",
-      "last": "18:45",
-      "pings": 2,
+      "last": "19:00",
+      "pings": 3,
       "vehicles": [
         "150"
       ],
