@@ -138,6 +138,15 @@
         "154"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "7.20377": {
+      "first": "12:30",
+      "last": "12:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:4": {
@@ -338,6 +347,15 @@
         "94"
       ],
       "destination": "tur"
+    },
+    "45.21235": {
+      "first": "12:30",
+      "last": "12:30",
+      "pings": 1,
+      "vehicles": [
+        "89"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:1": {
@@ -520,6 +538,24 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "7.20209": {
+      "first": "12:30",
+      "last": "12:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20239": {
+      "first": "12:30",
+      "last": "12:30",
+      "pings": 1,
+      "vehicles": [
+        "73"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:9": {
@@ -698,12 +734,21 @@
     },
     "7.20292": {
       "first": "12:15",
-      "last": "12:15",
-      "pings": 1,
+      "last": "12:30",
+      "pings": 2,
       "vehicles": [
         "180"
       ],
       "destination": "28 VIISOARA"
+    },
+    "7.20263": {
+      "first": "12:30",
+      "last": "12:30",
+      "pings": 1,
+      "vehicles": [
+        "187"
+      ],
+      "destination": "53 AVICOLA"
     }
   },
   "transmixt:3": {
@@ -859,6 +904,15 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20349": {
+      "first": "12:30",
+      "last": "12:30",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
@@ -990,6 +1044,15 @@
         "150"
       ],
       "destination": "INTORS"
+    },
+    "7.20408": {
+      "first": "12:30",
+      "last": "12:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
     }
   },
   "transmixt:1B": {
