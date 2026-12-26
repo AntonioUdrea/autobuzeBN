@@ -17,6 +17,15 @@
         "151"
       ],
       "destination": "84 AUTOGARA"
+    },
+    "7.20435": {
+      "first": "17:45",
+      "last": "17:45",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "110 SLATINITA"
     }
   },
   "transmixt:364 Bistrița - Milaș": {
@@ -249,8 +258,8 @@
     },
     "7.20392": {
       "first": "17:30",
-      "last": "17:30",
-      "pings": 1,
+      "last": "17:45",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -638,8 +647,8 @@
     },
     "45.21220": {
       "first": "17:30",
-      "last": "17:30",
-      "pings": 1,
+      "last": "17:45",
+      "pings": 2,
       "vehicles": [
         "94"
       ],
@@ -647,8 +656,8 @@
     },
     "45.21263": {
       "first": "17:30",
-      "last": "17:30",
-      "pings": 1,
+      "last": "17:45",
+      "pings": 2,
       "vehicles": [
         "88"
       ],
@@ -1018,8 +1027,8 @@
     },
     "7.20219": {
       "first": "17:30",
-      "last": "17:30",
-      "pings": 1,
+      "last": "17:45",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -1436,8 +1445,8 @@
     },
     "7.20289": {
       "first": "17:15",
-      "last": "17:30",
-      "pings": 2,
+      "last": "17:45",
+      "pings": 3,
       "vehicles": [
         "180"
       ],
@@ -1445,12 +1454,21 @@
     },
     "7.20268": {
       "first": "17:30",
-      "last": "17:30",
-      "pings": 1,
+      "last": "17:45",
+      "pings": 2,
       "vehicles": [
         "187"
       ],
       "destination": "28 VIISOARA"
+    },
+    "7.20311": {
+      "first": "17:45",
+      "last": "17:45",
+      "pings": 1,
+      "vehicles": [
+        "186"
+      ],
+      "destination": "52 CASA AGRONOMULUI"
     }
   },
   "transmixt:3": {
@@ -1780,8 +1798,8 @@
     },
     "7.20332": {
       "first": "17:30",
-      "last": "17:30",
-      "pings": 1,
+      "last": "17:45",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -1789,8 +1807,8 @@
     },
     "7.20359": {
       "first": "17:30",
-      "last": "17:30",
-      "pings": 1,
+      "last": "17:45",
+      "pings": 2,
       "vehicles": [
         "149"
       ],
