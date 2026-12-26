@@ -75,6 +75,15 @@
         "154"
       ],
       "destination": "181 LOGOS"
+    },
+    "7.20369": {
+      "first": "09:00",
+      "last": "09:00",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "transmixt:4": {
@@ -149,6 +158,24 @@
         "88"
       ],
       "destination": "tur"
+    },
+    "45.21231": {
+      "first": "09:00",
+      "last": "09:00",
+      "pings": 1,
+      "vehicles": [
+        "89"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21209": {
+      "first": "09:00",
+      "last": "09:00",
+      "pings": 1,
+      "vehicles": [
+        "94"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:1": {
@@ -203,6 +230,24 @@
       "pings": 1,
       "vehicles": [
         "73"
+      ],
+      "destination": "tur"
+    },
+    "7.20232": {
+      "first": "09:00",
+      "last": "09:00",
+      "pings": 1,
+      "vehicles": [
+        "73"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20202": {
+      "first": "09:00",
+      "last": "09:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
       ],
       "destination": "tur"
     }
@@ -266,12 +311,21 @@
     },
     "7.20308": {
       "first": "08:45",
-      "last": "08:45",
-      "pings": 1,
+      "last": "09:00",
+      "pings": 2,
       "vehicles": [
         "186"
       ],
       "destination": "52 CASA AGRONOMULUI"
+    },
+    "7.20279": {
+      "first": "09:00",
+      "last": "09:00",
+      "pings": 1,
+      "vehicles": [
+        "180"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -310,13 +364,31 @@
         "153"
       ],
       "destination": "69 SCHULLERWALD"
+    },
+    "7.20342": {
+      "first": "09:00",
+      "last": "09:00",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "7.20315": {
+      "first": "09:00",
+      "last": "09:00",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
     "26.20727": {
       "first": "08:30",
-      "last": "08:45",
-      "pings": 2,
+      "last": "09:00",
+      "pings": 3,
       "vehicles": [
         "124"
       ],
@@ -326,8 +398,8 @@
   "transmixt:476 Bistrița - Budacu de Sus (via Satu Nou)": {
     "29.22044": {
       "first": "08:30",
-      "last": "08:45",
-      "pings": 2,
+      "last": "09:00",
+      "pings": 3,
       "vehicles": [
         "110"
       ],
@@ -352,6 +424,17 @@
         "151"
       ],
       "destination": "84 AUTOGARA"
+    }
+  },
+  "transmixt:10": {
+    "7.20452": {
+      "first": "09:00",
+      "last": "09:00",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "232 SARATA"
     }
   }
 }
