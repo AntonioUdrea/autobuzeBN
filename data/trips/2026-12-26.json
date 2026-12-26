@@ -87,8 +87,8 @@
     },
     "7.20380": {
       "first": "09:30",
-      "last": "09:30",
-      "pings": 1,
+      "last": "09:45",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -188,8 +188,8 @@
     },
     "45.21252": {
       "first": "09:30",
-      "last": "09:30",
-      "pings": 1,
+      "last": "09:45",
+      "pings": 2,
       "vehicles": [
         "88"
       ],
@@ -197,8 +197,8 @@
     },
     "45.21232": {
       "first": "09:30",
-      "last": "09:30",
-      "pings": 1,
+      "last": "09:45",
+      "pings": 2,
       "vehicles": [
         "89"
       ],
@@ -280,8 +280,8 @@
     },
     "7.20203": {
       "first": "09:30",
-      "last": "09:30",
-      "pings": 1,
+      "last": "09:45",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -289,8 +289,8 @@
     },
     "7.20233": {
       "first": "09:30",
-      "last": "09:30",
-      "pings": 1,
+      "last": "09:45",
+      "pings": 2,
       "vehicles": [
         "73"
       ],
@@ -383,12 +383,21 @@
     },
     "7.20313": {
       "first": "09:30",
-      "last": "09:30",
-      "pings": 1,
+      "last": "09:45",
+      "pings": 2,
       "vehicles": [
         "186"
       ],
       "destination": "28 VIISOARA"
+    },
+    "7.20280": {
+      "first": "09:45",
+      "last": "09:45",
+      "pings": 1,
+      "vehicles": [
+        "180"
+      ],
+      "destination": "107 DR SLATINITEI"
     }
   },
   "transmixt:3": {
@@ -448,12 +457,21 @@
     },
     "7.20343": {
       "first": "09:30",
-      "last": "09:30",
-      "pings": 1,
+      "last": "09:45",
+      "pings": 2,
       "vehicles": [
         "149"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20316": {
+      "first": "09:45",
+      "last": "09:45",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "69 SCHULLERWALD"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
@@ -510,8 +528,8 @@
     },
     "7.20454": {
       "first": "09:30",
-      "last": "09:30",
-      "pings": 1,
+      "last": "09:45",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
@@ -532,8 +550,8 @@
   "transmixt:503 Bistrița - Bistrița Bârgăului - Colibița": {
     "29.20634": {
       "first": "09:30",
-      "last": "09:30",
-      "pings": 1,
+      "last": "09:45",
+      "pings": 2,
       "vehicles": [
         "110"
       ],
@@ -549,6 +567,17 @@
         "150"
       ],
       "destination": "DUS"
+    }
+  },
+  "transmixt:1B": {
+    "7.20262": {
+      "first": "09:45",
+      "last": "09:45",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "191 VALEA JELNEI"
     }
   }
 }
