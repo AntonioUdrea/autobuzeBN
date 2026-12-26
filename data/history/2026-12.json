@@ -1952,19 +1952,21 @@
     "transmixt:193": [{"route":"2","from":"06:45","to":"15:30","polls":27,"directions":["107 DR SLATINITEI","1 PASARELA","28 VIISOARA","53 AVICOLA"],"trips":["1.4766","1.4857","1.4774","1.4865","1.4782","1.4873","1.4790","1.4879","1.4798","1.4888","1.4807","1.4898","1.4815"]}]
   },
   "2026-12-26": {
-    "transmixt:73": [{"route":"1","from":"08:00","to":"08:00","polls":1,"directions":["1 PASARELA"],"trips":["7.20230"]}],
-    "transmixt:77": [{"route":"9","from":"08:00","to":"08:00","polls":1,"directions":["141 GHINDA"],"trips":["7.20445"]}],
-    "transmixt:88": [{"route":"4","from":"08:00","to":"08:15","polls":2,"directions":["UNIREA- VIISOARA"],"trips":["45.21250"]}],
+    "transmixt:73": [{"route":"1","from":"08:00","to":"08:30","polls":2,"directions":["1 PASARELA","tur"],"trips":["7.20230","7.20231"]}],
+    "transmixt:77": [{"route":"9","from":"08:00","to":"08:30","polls":2,"directions":["141 GHINDA","84 AUTOGARA"],"trips":["7.20445","7.20447"]}],
+    "transmixt:88": [{"route":"4","from":"08:00","to":"08:30","polls":3,"directions":["UNIREA- VIISOARA","tur"],"trips":["45.21250","45.21251"]}],
     "transmixt:89": [{"route":"4","from":"07:00","to":"08:15","polls":6,"directions":["tur","UNIREA- VIISOARA"],"trips":["45.21228","45.21229","45.21230"]}],
-    "transmixt:94": [{"route":"4","from":"07:00","to":"07:45","polls":4,"directions":["UNIREA- VIISOARA","tur"],"trips":["45.21206","45.21207"]}],
-    "transmixt:149": [{"route":"3","from":"08:15","to":"08:15","polls":1,"directions":["69 SCHULLERWALD"],"trips":["7.20340"]}],
-    "transmixt:151": [{"route":"7","from":"06:01","to":"07:00","polls":4,"directions":["110 SLATINITA"],"trips":["7.20431"]},{"route":"7","from":"08:15","to":"08:15","polls":1,"directions":["84 AUTOGARA"],"trips":["7.20433"]}],
+    "transmixt:94": [{"route":"4","from":"07:00","to":"08:30","polls":5,"directions":["UNIREA- VIISOARA","tur"],"trips":["45.21206","45.21207","45.21208"]}],
+    "transmixt:110": [{"route":"476 Bistrița - Budacu de Sus (via Satu Nou)","from":"08:30","to":"08:30","polls":1,"directions":["RETUR"],"trips":["29.22044"]}],
+    "transmixt:124": [{"route":"493 Bistrița - Gledin","from":"08:30","to":"08:30","polls":1,"directions":["GLEDIN- BISTRITA"],"trips":["26.20727"]}],
+    "transmixt:149": [{"route":"3","from":"08:15","to":"08:30","polls":2,"directions":["69 SCHULLERWALD","77 C R VIVU"],"trips":["7.20340","7.20341"]}],
+    "transmixt:151": [{"route":"7","from":"06:01","to":"07:00","polls":4,"directions":["110 SLATINITA"],"trips":["7.20431"]},{"route":"7","from":"08:15","to":"08:15","polls":1,"directions":["84 AUTOGARA"],"trips":["7.20433"]},{"route":"8","from":"08:30","to":"08:30","polls":1,"directions":["125 SIGMIR"],"trips":["7.20442"]}],
     "transmixt:153": [{"route":"3","from":"08:15","to":"08:15","polls":1,"directions":["77 C R VIVU"],"trips":["7.20339"]}],
-    "transmixt:154": [{"route":"13","from":"07:00","to":"08:15","polls":6,"directions":["174 CARTIER RAAL","181 LOGOS"],"trips":["7.20367","7.20382","7.20396"]}],
-    "transmixt:159": [{"route":"1","from":"07:00","to":"08:15","polls":4,"directions":["tur","1 PASARELA"],"trips":["7.20228","7.20199","7.20200"]}],
-    "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:15","to":"08:15","polls":6,"directions":["Milas - Bistrita","Bistrita - Milas"],"trips":["29.21779","29.21778"]}],
-    "transmixt:180": [{"route":"2","from":"08:15","to":"08:15","polls":1,"directions":["107 DR SLATINITEI"],"trips":["7.20288"]}],
-    "transmixt:186": [{"route":"2","from":"08:00","to":"08:15","polls":2,"directions":["28 VIISOARA"],"trips":["7.20297"]}],
-    "transmixt:187": [{"route":"2","from":"08:15","to":"08:15","polls":1,"directions":["53 AVICOLA"],"trips":["7.20269"]}]
+    "transmixt:154": [{"route":"13","from":"07:00","to":"08:30","polls":7,"directions":["174 CARTIER RAAL","181 LOGOS"],"trips":["7.20367","7.20382","7.20396","7.20381"]}],
+    "transmixt:159": [{"route":"1","from":"07:00","to":"08:30","polls":5,"directions":["tur","1 PASARELA"],"trips":["7.20228","7.20199","7.20200","7.20201"]}],
+    "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:15","to":"08:30","polls":7,"directions":["Milas - Bistrita","Bistrita - Milas"],"trips":["29.21779","29.21778"]}],
+    "transmixt:180": [{"route":"2","from":"08:15","to":"08:30","polls":2,"directions":["107 DR SLATINITEI"],"trips":["7.20288"]}],
+    "transmixt:186": [{"route":"2","from":"08:00","to":"08:30","polls":3,"directions":["28 VIISOARA"],"trips":["7.20297"]}],
+    "transmixt:187": [{"route":"2","from":"08:15","to":"08:30","polls":2,"directions":["53 AVICOLA","28 VIISOARA"],"trips":["7.20269","7.20278"]}]
   }
 }

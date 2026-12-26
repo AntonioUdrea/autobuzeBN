@@ -31,8 +31,8 @@
     },
     "29.21778": {
       "first": "08:00",
-      "last": "08:15",
-      "pings": 2,
+      "last": "08:30",
+      "pings": 3,
       "vehicles": [
         "169"
       ],
@@ -66,6 +66,15 @@
         "154"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "7.20381": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:4": {
@@ -122,6 +131,24 @@
         "89"
       ],
       "destination": "tur"
+    },
+    "45.21208": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "94"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21251": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "88"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:1": {
@@ -160,6 +187,24 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "7.20201": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20231": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "73"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:9": {
@@ -171,13 +216,22 @@
         "77"
       ],
       "destination": "141 GHINDA"
+    },
+    "7.20447": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:2": {
     "7.20297": {
       "first": "08:00",
-      "last": "08:15",
-      "pings": 2,
+      "last": "08:30",
+      "pings": 3,
       "vehicles": [
         "186"
       ],
@@ -185,8 +239,8 @@
     },
     "7.20288": {
       "first": "08:15",
-      "last": "08:15",
-      "pings": 1,
+      "last": "08:30",
+      "pings": 2,
       "vehicles": [
         "180"
       ],
@@ -200,6 +254,15 @@
         "187"
       ],
       "destination": "53 AVICOLA"
+    },
+    "7.20278": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "187"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -220,6 +283,48 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20341": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "77 C R VIVU"
+    }
+  },
+  "transmixt:493 Bistrița - Gledin": {
+    "26.20727": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "124"
+      ],
+      "destination": "GLEDIN- BISTRITA"
+    }
+  },
+  "transmixt:476 Bistrița - Budacu de Sus (via Satu Nou)": {
+    "29.22044": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "110"
+      ],
+      "destination": "RETUR"
+    }
+  },
+  "transmixt:8": {
+    "7.20442": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "125 SIGMIR"
     }
   }
 }
