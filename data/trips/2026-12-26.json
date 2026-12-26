@@ -201,6 +201,15 @@
         "154"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "7.20394": {
+      "first": "15:30",
+      "last": "15:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:4": {
@@ -509,6 +518,24 @@
         "94"
       ],
       "destination": "tur"
+    },
+    "45.21260": {
+      "first": "15:30",
+      "last": "15:30",
+      "pings": 1,
+      "vehicles": [
+        "88"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21240": {
+      "first": "15:30",
+      "last": "15:30",
+      "pings": 1,
+      "vehicles": [
+        "89"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:1": {
@@ -797,6 +824,24 @@
       "pings": 1,
       "vehicles": [
         "159"
+      ],
+      "destination": "tur"
+    },
+    "7.20215": {
+      "first": "15:30",
+      "last": "15:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20245": {
+      "first": "15:30",
+      "last": "15:30",
+      "pings": 1,
+      "vehicles": [
+        "73"
       ],
       "destination": "tur"
     }
@@ -1103,8 +1148,8 @@
     },
     "7.20265": {
       "first": "15:15",
-      "last": "15:15",
-      "pings": 1,
+      "last": "15:30",
+      "pings": 2,
       "vehicles": [
         "187"
       ],
@@ -1116,6 +1161,15 @@
       "pings": 1,
       "vehicles": [
         "180"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "7.20303": {
+      "first": "15:30",
+      "last": "15:30",
+      "pings": 1,
+      "vehicles": [
+        "186"
       ],
       "destination": "28 VIISOARA"
     }
@@ -1372,6 +1426,15 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20355": {
+      "first": "15:30",
+      "last": "15:30",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
@@ -1426,8 +1489,8 @@
     },
     "7.20443": {
       "first": "15:15",
-      "last": "15:15",
-      "pings": 1,
+      "last": "15:30",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
@@ -1552,6 +1615,15 @@
     "7.20411": {
       "first": "14:30",
       "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
+    },
+    "7.20413": {
+      "first": "15:30",
+      "last": "15:30",
       "pings": 1,
       "vehicles": [
         "150"
