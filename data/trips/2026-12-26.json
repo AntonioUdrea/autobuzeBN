@@ -40,8 +40,8 @@
     },
     "29.21781": {
       "first": "14:15",
-      "last": "14:30",
-      "pings": 2,
+      "last": "14:45",
+      "pings": 3,
       "vehicles": [
         "169"
       ],
@@ -186,8 +186,8 @@
     },
     "7.20375": {
       "first": "14:30",
-      "last": "14:30",
-      "pings": 1,
+      "last": "14:45",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -467,12 +467,21 @@
     },
     "45.21216": {
       "first": "14:30",
-      "last": "14:30",
-      "pings": 1,
+      "last": "14:45",
+      "pings": 2,
       "vehicles": [
         "94"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21259": {
+      "first": "14:45",
+      "last": "14:45",
+      "pings": 1,
+      "vehicles": [
+        "88"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:1": {
@@ -730,8 +739,8 @@
     },
     "7.20213": {
       "first": "14:30",
-      "last": "14:30",
-      "pings": 1,
+      "last": "14:45",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -739,8 +748,8 @@
     },
     "7.20243": {
       "first": "14:30",
-      "last": "14:30",
-      "pings": 1,
+      "last": "14:45",
+      "pings": 2,
       "vehicles": [
         "73"
       ],
@@ -1013,8 +1022,8 @@
     },
     "7.20282": {
       "first": "14:15",
-      "last": "14:30",
-      "pings": 2,
+      "last": "14:45",
+      "pings": 3,
       "vehicles": [
         "180"
       ],
@@ -1026,6 +1035,24 @@
       "pings": 2,
       "vehicles": [
         "186"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "7.20307": {
+      "first": "14:45",
+      "last": "14:45",
+      "pings": 1,
+      "vehicles": [
+        "186"
+      ],
+      "destination": "53 AVICOLA"
+    },
+    "7.20272": {
+      "first": "14:45",
+      "last": "14:45",
+      "pings": 1,
+      "vehicles": [
+        "187"
       ],
       "destination": "28 VIISOARA"
     }
@@ -1249,8 +1276,8 @@
     },
     "7.20326": {
       "first": "14:30",
-      "last": "14:30",
-      "pings": 1,
+      "last": "14:45",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -1469,6 +1496,15 @@
         "77"
       ],
       "destination": "191 VALEA JELNEI"
+    },
+    "7.20261": {
+      "first": "14:45",
+      "last": "14:45",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "104 STEFAN CEL MARE"
     }
   }
 }
