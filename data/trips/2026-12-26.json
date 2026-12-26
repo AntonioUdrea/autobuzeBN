@@ -1402,6 +1402,15 @@
         "73"
       ],
       "destination": "tur"
+    },
+    "7.20258": {
+      "first": "22:00",
+      "last": "22:00",
+      "pings": 1,
+      "vehicles": [
+        "73"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "transmixt:9": {
