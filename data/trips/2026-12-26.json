@@ -269,12 +269,21 @@
     },
     "45.21234": {
       "first": "11:00",
-      "last": "11:00",
-      "pings": 1,
+      "last": "11:15",
+      "pings": 2,
       "vehicles": [
         "89"
       ],
       "destination": "tur"
+    },
+    "45.21254": {
+      "first": "11:15",
+      "last": "11:15",
+      "pings": 1,
+      "vehicles": [
+        "88"
+      ],
+      "destination": "UNIREA- VIISOARA"
     }
   },
   "transmixt:1": {
@@ -415,8 +424,8 @@
     },
     "7.20206": {
       "first": "11:00",
-      "last": "11:00",
-      "pings": 1,
+      "last": "11:15",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -554,8 +563,8 @@
     },
     "7.20275": {
       "first": "11:00",
-      "last": "11:00",
-      "pings": 1,
+      "last": "11:15",
+      "pings": 2,
       "vehicles": [
         "187"
       ],
@@ -563,12 +572,21 @@
     },
     "7.20299": {
       "first": "11:00",
-      "last": "11:00",
-      "pings": 1,
+      "last": "11:15",
+      "pings": 2,
       "vehicles": [
         "186"
       ],
       "destination": "28 VIISOARA"
+    },
+    "7.20291": {
+      "first": "11:15",
+      "last": "11:15",
+      "pings": 1,
+      "vehicles": [
+        "180"
+      ],
+      "destination": "52 CASA AGRONOMULUI"
     }
   },
   "transmixt:3": {
@@ -682,8 +700,8 @@
     },
     "7.20319": {
       "first": "11:00",
-      "last": "11:00",
-      "pings": 1,
+      "last": "11:15",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
