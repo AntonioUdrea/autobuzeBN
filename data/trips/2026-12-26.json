@@ -156,6 +156,15 @@
         "154"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "7.20376": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:4": {
@@ -392,6 +401,24 @@
         "88"
       ],
       "destination": "tur"
+    },
+    "45.21237": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "89"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21215": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "94"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:1": {
@@ -610,6 +637,24 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "7.20211": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20241": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "73"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:9": {
@@ -630,6 +675,15 @@
         "77"
       ],
       "destination": "84 AUTOGARA"
+    },
+    "7.20448": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "141 GHINDA"
     }
   },
   "transmixt:2": {
@@ -824,8 +878,8 @@
     },
     "7.20264": {
       "first": "13:01",
-      "last": "13:15",
-      "pings": 2,
+      "last": "13:30",
+      "pings": 3,
       "vehicles": [
         "187"
       ],
@@ -833,8 +887,8 @@
     },
     "7.20302": {
       "first": "13:15",
-      "last": "13:15",
-      "pings": 1,
+      "last": "13:30",
+      "pings": 2,
       "vehicles": [
         "186"
       ],
@@ -1030,6 +1084,15 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20351": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
@@ -1179,6 +1242,15 @@
         "150"
       ],
       "destination": "INTORS"
+    },
+    "7.20423": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
     }
   },
   "transmixt:1B": {
