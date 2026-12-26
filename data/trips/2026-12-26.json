@@ -19,6 +19,15 @@
         "169"
       ],
       "destination": "Milas - Bistrita"
+    },
+    "29.21778": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "169"
+      ],
+      "destination": "Bistrita - Milas"
     }
   },
   "transmixt:13": {
@@ -39,6 +48,15 @@
         "154"
       ],
       "destination": "181 LOGOS"
+    },
+    "7.20396": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "transmixt:4": {
@@ -77,6 +95,24 @@
         "94"
       ],
       "destination": "tur"
+    },
+    "45.21250": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "88"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21230": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "89"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:1": {
@@ -97,6 +133,46 @@
         "159"
       ],
       "destination": "1 PASARELA"
+    },
+    "7.20230": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "73"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20200": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
+    }
+  },
+  "transmixt:9": {
+    "7.20445": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "141 GHINDA"
+    }
+  },
+  "transmixt:2": {
+    "7.20297": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "186"
+      ],
+      "destination": "28 VIISOARA"
     }
   }
 }
