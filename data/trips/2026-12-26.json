@@ -40,8 +40,8 @@
     },
     "29.21781": {
       "first": "14:15",
-      "last": "14:15",
-      "pings": 1,
+      "last": "14:30",
+      "pings": 2,
       "vehicles": [
         "169"
       ],
@@ -183,6 +183,15 @@
         "154"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "7.20375": {
+      "first": "14:30",
+      "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:4": {
@@ -455,6 +464,15 @@
         "89"
       ],
       "destination": "tur"
+    },
+    "45.21216": {
+      "first": "14:30",
+      "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "94"
+      ],
+      "destination": "UNIREA- VIISOARA"
     }
   },
   "transmixt:1": {
@@ -707,6 +725,24 @@
       "pings": 2,
       "vehicles": [
         "159"
+      ],
+      "destination": "tur"
+    },
+    "7.20213": {
+      "first": "14:30",
+      "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20243": {
+      "first": "14:30",
+      "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "73"
       ],
       "destination": "tur"
     }
@@ -977,8 +1013,8 @@
     },
     "7.20282": {
       "first": "14:15",
-      "last": "14:15",
-      "pings": 1,
+      "last": "14:30",
+      "pings": 2,
       "vehicles": [
         "180"
       ],
@@ -986,8 +1022,8 @@
     },
     "7.20306": {
       "first": "14:15",
-      "last": "14:15",
-      "pings": 1,
+      "last": "14:30",
+      "pings": 2,
       "vehicles": [
         "186"
       ],
@@ -1210,6 +1246,24 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20326": {
+      "first": "14:30",
+      "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "7.20353": {
+      "first": "14:30",
+      "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
@@ -1377,6 +1431,15 @@
         "150"
       ],
       "destination": "INTORS"
+    },
+    "7.20411": {
+      "first": "14:30",
+      "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
     }
   },
   "transmixt:1B": {
@@ -1397,6 +1460,15 @@
         "77"
       ],
       "destination": "104 STEFAN CEL MARE"
+    },
+    "7.20260": {
+      "first": "14:30",
+      "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "191 VALEA JELNEI"
     }
   }
 }
