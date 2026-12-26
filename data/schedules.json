@@ -6449,6 +6449,26 @@
     }
    }
   },
+  "60": {
+   "dirs": {
+    "Bistrița - Colibița": {
+     "col": 0,
+     "short": false
+    }
+   },
+   "calendars": {
+    "29": {
+     "503A": [
+      {
+       "trip": "29.20634",
+       "time": "09:30",
+       "dir": "Bistrița - Colibița",
+       "block": "476"
+      }
+     ]
+    }
+   }
+  },
   "67": {
    "dirs": {
     "Budacu de Sus - Bistrița": {
