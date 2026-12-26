@@ -49,8 +49,8 @@
     },
     "29.21780": {
       "first": "16:00",
-      "last": "16:00",
-      "pings": 1,
+      "last": "16:15",
+      "pings": 2,
       "vehicles": [
         "169"
       ],
@@ -222,8 +222,8 @@
     },
     "7.20384": {
       "first": "16:00",
-      "last": "16:00",
-      "pings": 1,
+      "last": "16:15",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -557,12 +557,21 @@
     },
     "45.21218": {
       "first": "16:00",
-      "last": "16:00",
-      "pings": 1,
+      "last": "16:15",
+      "pings": 2,
       "vehicles": [
         "94"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21261": {
+      "first": "16:15",
+      "last": "16:15",
+      "pings": 1,
+      "vehicles": [
+        "88"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:1": {
@@ -883,8 +892,8 @@
     },
     "7.20216": {
       "first": "16:00",
-      "last": "16:00",
-      "pings": 1,
+      "last": "16:15",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -927,6 +936,15 @@
         "77"
       ],
       "destination": "84 AUTOGARA"
+    },
+    "7.20450": {
+      "first": "16:15",
+      "last": "16:15",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "141 GHINDA"
     }
   },
   "transmixt:2": {
@@ -1229,12 +1247,21 @@
     },
     "7.20266": {
       "first": "16:00",
-      "last": "16:00",
-      "pings": 1,
+      "last": "16:15",
+      "pings": 2,
       "vehicles": [
         "187"
       ],
       "destination": "28 VIISOARA"
+    },
+    "7.20309": {
+      "first": "16:15",
+      "last": "16:15",
+      "pings": 1,
+      "vehicles": [
+        "186"
+      ],
+      "destination": "52 CASA AGRONOMULUI"
     }
   },
   "transmixt:3": {
@@ -1510,8 +1537,8 @@
     },
     "7.20356": {
       "first": "16:00",
-      "last": "16:00",
-      "pings": 1,
+      "last": "16:15",
+      "pings": 2,
       "vehicles": [
         "149"
       ],
@@ -1519,8 +1546,8 @@
     },
     "7.20329": {
       "first": "16:00",
-      "last": "16:00",
-      "pings": 1,
+      "last": "16:15",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -1550,8 +1577,8 @@
     },
     "29.22042": {
       "first": "16:00",
-      "last": "16:00",
-      "pings": 1,
+      "last": "16:15",
+      "pings": 2,
       "vehicles": [
         "110"
       ],
@@ -1623,6 +1650,15 @@
         "151"
       ],
       "destination": "232 SARATA"
+    },
+    "7.20456": {
+      "first": "16:15",
+      "last": "16:15",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:1A": {
