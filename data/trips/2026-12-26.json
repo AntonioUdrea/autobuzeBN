@@ -26,6 +26,15 @@
         "151"
       ],
       "destination": "110 SLATINITA"
+    },
+    "7.20434": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:364 Bistrița - Milaș": {
@@ -273,6 +282,15 @@
         "154"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "7.20391": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:4": {
@@ -689,6 +707,24 @@
         "94"
       ],
       "destination": "tur"
+    },
+    "45.21264": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "88"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21244": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "89"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:1": {
@@ -1085,6 +1121,24 @@
       "pings": 2,
       "vehicles": [
         "159"
+      ],
+      "destination": "tur"
+    },
+    "7.20221": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20251": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "73"
       ],
       "destination": "tur"
     }
@@ -1490,8 +1544,8 @@
     },
     "7.20289": {
       "first": "17:15",
-      "last": "17:45",
-      "pings": 3,
+      "last": "18:30",
+      "pings": 4,
       "vehicles": [
         "180"
       ],
@@ -1526,12 +1580,21 @@
     },
     "7.20277": {
       "first": "18:15",
-      "last": "18:15",
-      "pings": 1,
+      "last": "18:30",
+      "pings": 2,
       "vehicles": [
         "187"
       ],
       "destination": "52 CASA AGRONOMULUI"
+    },
+    "7.20312": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "186"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -1894,6 +1957,15 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20361": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
@@ -2028,6 +2100,15 @@
         "77"
       ],
       "destination": "232 SARATA"
+    },
+    "7.20458": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:1A": {
@@ -2178,6 +2259,15 @@
         "150"
       ],
       "destination": "INTORS"
+    },
+    "7.20419": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
     }
   },
   "transmixt:1B": {
