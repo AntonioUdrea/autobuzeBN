@@ -123,8 +123,8 @@
     },
     "7.20378": {
       "first": "11:30",
-      "last": "11:30",
-      "pings": 1,
+      "last": "11:45",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -296,12 +296,21 @@
     },
     "45.21212": {
       "first": "11:30",
-      "last": "11:30",
-      "pings": 1,
+      "last": "11:45",
+      "pings": 2,
       "vehicles": [
         "94"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21255": {
+      "first": "11:45",
+      "last": "11:45",
+      "pings": 1,
+      "vehicles": [
+        "88"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:1": {
@@ -451,8 +460,8 @@
     },
     "7.20207": {
       "first": "11:30",
-      "last": "11:30",
-      "pings": 1,
+      "last": "11:45",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -460,8 +469,8 @@
     },
     "7.20237": {
       "first": "11:30",
-      "last": "11:30",
-      "pings": 1,
+      "last": "11:45",
+      "pings": 2,
       "vehicles": [
         "73"
       ],
@@ -626,8 +635,8 @@
     },
     "7.20276": {
       "first": "11:30",
-      "last": "11:30",
-      "pings": 1,
+      "last": "11:45",
+      "pings": 2,
       "vehicles": [
         "187"
       ],
@@ -760,6 +769,15 @@
         "149"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20320": {
+      "first": "11:45",
+      "last": "11:45",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "69 SCHULLERWALD"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
