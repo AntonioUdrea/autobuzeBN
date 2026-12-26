@@ -49,8 +49,8 @@
     },
     "29.21780": {
       "first": "16:00",
-      "last": "16:30",
-      "pings": 3,
+      "last": "16:45",
+      "pings": 4,
       "vehicles": [
         "169"
       ],
@@ -231,8 +231,8 @@
     },
     "7.20393": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -584,8 +584,8 @@
     },
     "45.21241": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "89"
       ],
@@ -593,8 +593,8 @@
     },
     "45.21219": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "94"
       ],
@@ -928,12 +928,21 @@
     },
     "7.20217": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
       "destination": "1 PASARELA"
+    },
+    "7.20247": {
+      "first": "16:45",
+      "last": "16:45",
+      "pings": 1,
+      "vehicles": [
+        "73"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:9": {
@@ -981,6 +990,15 @@
         "77"
       ],
       "destination": "141 GHINDA"
+    },
+    "7.20449": {
+      "first": "16:45",
+      "last": "16:45",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:2": {
@@ -1292,12 +1310,30 @@
     },
     "7.20309": {
       "first": "16:15",
-      "last": "16:30",
-      "pings": 2,
+      "last": "16:45",
+      "pings": 3,
       "vehicles": [
         "186"
       ],
       "destination": "52 CASA AGRONOMULUI"
+    },
+    "7.20267": {
+      "first": "16:45",
+      "last": "16:45",
+      "pings": 1,
+      "vehicles": [
+        "187"
+      ],
+      "destination": "53 AVICOLA"
+    },
+    "7.20296": {
+      "first": "16:45",
+      "last": "16:45",
+      "pings": 1,
+      "vehicles": [
+        "180"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -1591,8 +1627,8 @@
     },
     "7.20330": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -1600,8 +1636,8 @@
     },
     "7.20357": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "149"
       ],
@@ -1716,8 +1752,8 @@
     },
     "7.20457": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
