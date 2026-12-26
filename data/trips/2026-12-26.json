@@ -37,6 +37,15 @@
         "169"
       ],
       "destination": "Bistrita - Milas"
+    },
+    "29.21781": {
+      "first": "14:15",
+      "last": "14:15",
+      "pings": 1,
+      "vehicles": [
+        "169"
+      ],
+      "destination": "Milas - Bistrita"
     }
   },
   "transmixt:13": {
@@ -165,6 +174,15 @@
         "154"
       ],
       "destination": "181 LOGOS"
+    },
+    "7.20374": {
+      "first": "14:15",
+      "last": "14:15",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "transmixt:4": {
@@ -422,8 +440,8 @@
     },
     "45.21258": {
       "first": "14:00",
-      "last": "14:00",
-      "pings": 1,
+      "last": "14:15",
+      "pings": 2,
       "vehicles": [
         "88"
       ],
@@ -431,8 +449,8 @@
     },
     "45.21238": {
       "first": "14:00",
-      "last": "14:00",
-      "pings": 1,
+      "last": "14:15",
+      "pings": 2,
       "vehicles": [
         "89"
       ],
@@ -685,8 +703,8 @@
     },
     "7.20212": {
       "first": "14:00",
-      "last": "14:00",
-      "pings": 1,
+      "last": "14:15",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -950,12 +968,30 @@
     },
     "7.20271": {
       "first": "14:00",
-      "last": "14:00",
-      "pings": 1,
+      "last": "14:15",
+      "pings": 2,
       "vehicles": [
         "187"
       ],
       "destination": "52 CASA AGRONOMULUI"
+    },
+    "7.20282": {
+      "first": "14:15",
+      "last": "14:15",
+      "pings": 1,
+      "vehicles": [
+        "180"
+      ],
+      "destination": "107 DR SLATINITEI"
+    },
+    "7.20306": {
+      "first": "14:15",
+      "last": "14:15",
+      "pings": 1,
+      "vehicles": [
+        "186"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -1332,6 +1368,15 @@
         "150"
       ],
       "destination": "DUS"
+    },
+    "7.20410": {
+      "first": "14:15",
+      "last": "14:15",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "INTORS"
     }
   },
   "transmixt:1B": {
