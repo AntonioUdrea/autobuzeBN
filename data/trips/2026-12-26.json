@@ -49,8 +49,8 @@
     },
     "29.21780": {
       "first": "16:00",
-      "last": "16:15",
-      "pings": 2,
+      "last": "16:30",
+      "pings": 3,
       "vehicles": [
         "169"
       ],
@@ -228,6 +228,15 @@
         "154"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "7.20393": {
+      "first": "16:30",
+      "last": "16:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:4": {
@@ -572,6 +581,24 @@
         "88"
       ],
       "destination": "tur"
+    },
+    "45.21241": {
+      "first": "16:30",
+      "last": "16:30",
+      "pings": 1,
+      "vehicles": [
+        "89"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21219": {
+      "first": "16:30",
+      "last": "16:30",
+      "pings": 1,
+      "vehicles": [
+        "94"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:1": {
@@ -898,6 +925,15 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "7.20217": {
+      "first": "16:30",
+      "last": "16:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "transmixt:9": {
@@ -1256,8 +1292,8 @@
     },
     "7.20309": {
       "first": "16:15",
-      "last": "16:15",
-      "pings": 1,
+      "last": "16:30",
+      "pings": 2,
       "vehicles": [
         "186"
       ],
@@ -1552,6 +1588,24 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20330": {
+      "first": "16:30",
+      "last": "16:30",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "7.20357": {
+      "first": "16:30",
+      "last": "16:30",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
@@ -1577,8 +1631,8 @@
     },
     "29.22042": {
       "first": "16:00",
-      "last": "16:15",
-      "pings": 2,
+      "last": "16:30",
+      "pings": 3,
       "vehicles": [
         "110"
       ],
@@ -1659,6 +1713,15 @@
         "151"
       ],
       "destination": "84 AUTOGARA"
+    },
+    "7.20457": {
+      "first": "16:30",
+      "last": "16:30",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "232 SARATA"
     }
   },
   "transmixt:1A": {
@@ -1768,6 +1831,15 @@
     "7.20413": {
       "first": "15:30",
       "last": "15:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
+    },
+    "7.20415": {
+      "first": "16:30",
+      "last": "16:30",
       "pings": 1,
       "vehicles": [
         "150"
