@@ -192,6 +192,15 @@
         "154"
       ],
       "destination": "181 LOGOS"
+    },
+    "7.20383": {
+      "first": "15:15",
+      "last": "15:15",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "transmixt:4": {
@@ -485,8 +494,8 @@
     },
     "45.21239": {
       "first": "15:00",
-      "last": "15:00",
-      "pings": 1,
+      "last": "15:15",
+      "pings": 2,
       "vehicles": [
         "89"
       ],
@@ -494,8 +503,8 @@
     },
     "45.21217": {
       "first": "15:00",
-      "last": "15:00",
-      "pings": 1,
+      "last": "15:15",
+      "pings": 2,
       "vehicles": [
         "94"
       ],
@@ -781,6 +790,15 @@
         "73"
       ],
       "destination": "1 PASARELA"
+    },
+    "7.20214": {
+      "first": "15:15",
+      "last": "15:15",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:9": {
@@ -1067,8 +1085,8 @@
     },
     "7.20307": {
       "first": "14:45",
-      "last": "15:00",
-      "pings": 2,
+      "last": "15:15",
+      "pings": 3,
       "vehicles": [
         "186"
       ],
@@ -1080,6 +1098,24 @@
       "pings": 1,
       "vehicles": [
         "187"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "7.20265": {
+      "first": "15:15",
+      "last": "15:15",
+      "pings": 1,
+      "vehicles": [
+        "187"
+      ],
+      "destination": "107 DR SLATINITEI"
+    },
+    "7.20283": {
+      "first": "15:15",
+      "last": "15:15",
+      "pings": 1,
+      "vehicles": [
+        "180"
       ],
       "destination": "28 VIISOARA"
     }
@@ -1330,8 +1366,8 @@
     },
     "7.20327": {
       "first": "15:00",
-      "last": "15:00",
-      "pings": 1,
+      "last": "15:15",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -1387,6 +1423,15 @@
         "151"
       ],
       "destination": "TUR"
+    },
+    "7.20443": {
+      "first": "15:15",
+      "last": "15:15",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "125 SIGMIR"
     }
   },
   "transmixt:10": {
