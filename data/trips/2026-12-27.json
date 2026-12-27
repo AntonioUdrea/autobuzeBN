@@ -38,8 +38,8 @@
     },
     "3.1652": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
@@ -483,12 +483,21 @@
     },
     "45.21245": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "93"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21223": {
+      "first": "19:45",
+      "last": "19:45",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -727,6 +736,15 @@
         "77"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "3.3621": {
+      "first": "19:45",
+      "last": "19:45",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:1": {
@@ -1173,8 +1191,8 @@
     },
     "3.3237": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -1182,8 +1200,8 @@
     },
     "3.3238": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "70"
       ],
@@ -1815,6 +1833,15 @@
         "72"
       ],
       "destination": "53 AVICOLA"
+    },
+    "3.3293": {
+      "first": "19:45",
+      "last": "19:45",
+      "pings": 1,
+      "vehicles": [
+        "188"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -2207,8 +2234,8 @@
     },
     "3.3345": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -2216,8 +2243,8 @@
     },
     "3.3346": {
       "first": "19:30",
-      "last": "19:30",
-      "pings": 1,
+      "last": "19:45",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -2392,6 +2419,15 @@
         "122"
       ],
       "destination": "MURESENII BARGAULUI- BISTRITA"
+    },
+    "28.20639": {
+      "first": "19:45",
+      "last": "19:45",
+      "pings": 1,
+      "vehicles": [
+        "122"
+      ],
+      "destination": "BISTRITA- MURESENII BARGAULUI"
     }
   },
   "transmixt:10": {
