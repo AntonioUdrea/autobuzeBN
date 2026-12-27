@@ -186,8 +186,8 @@
     },
     "45.21212": {
       "first": "11:30",
-      "last": "11:30",
-      "pings": 1,
+      "last": "11:45",
+      "pings": 2,
       "vehicles": [
         "92"
       ],
@@ -195,8 +195,8 @@
     },
     "45.21255": {
       "first": "11:30",
-      "last": "11:30",
-      "pings": 1,
+      "last": "11:45",
+      "pings": 2,
       "vehicles": [
         "95"
       ],
@@ -295,6 +295,15 @@
         "77"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "3.3613": {
+      "first": "11:45",
+      "last": "11:45",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:1": {
@@ -453,12 +462,21 @@
     },
     "3.3206": {
       "first": "11:30",
-      "last": "11:30",
-      "pings": 1,
+      "last": "11:45",
+      "pings": 2,
       "vehicles": [
         "70"
       ],
       "destination": "tur"
+    },
+    "3.3205": {
+      "first": "11:45",
+      "last": "11:45",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -657,12 +675,30 @@
     },
     "3.19292": {
       "first": "11:30",
-      "last": "11:30",
-      "pings": 1,
+      "last": "11:45",
+      "pings": 2,
       "vehicles": [
         "188"
       ],
       "destination": "52 CASA AGRONOMULUI"
+    },
+    "3.3263": {
+      "first": "11:45",
+      "last": "11:45",
+      "pings": 1,
+      "vehicles": [
+        "72"
+      ],
+      "destination": "107 DR SLATINITEI"
+    },
+    "3.19304": {
+      "first": "11:45",
+      "last": "11:45",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -776,8 +812,8 @@
     },
     "3.3313": {
       "first": "11:30",
-      "last": "11:30",
-      "pings": 1,
+      "last": "11:45",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -785,8 +821,8 @@
     },
     "3.3314": {
       "first": "11:30",
-      "last": "11:30",
-      "pings": 1,
+      "last": "11:45",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
