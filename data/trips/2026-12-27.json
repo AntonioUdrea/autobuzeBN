@@ -321,8 +321,8 @@
     },
     "45.21260": {
       "first": "15:30",
-      "last": "15:30",
-      "pings": 1,
+      "last": "15:45",
+      "pings": 2,
       "vehicles": [
         "95"
       ],
@@ -330,8 +330,8 @@
     },
     "45.21240": {
       "first": "15:30",
-      "last": "15:30",
-      "pings": 1,
+      "last": "15:45",
+      "pings": 2,
       "vehicles": [
         "93"
       ],
@@ -502,6 +502,15 @@
         "77"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "3.3617": {
+      "first": "15:45",
+      "last": "15:45",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:1": {
@@ -804,8 +813,8 @@
     },
     "3.3221": {
       "first": "15:30",
-      "last": "15:30",
-      "pings": 1,
+      "last": "15:45",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -813,8 +822,8 @@
     },
     "3.3222": {
       "first": "15:30",
-      "last": "15:30",
-      "pings": 1,
+      "last": "15:45",
+      "pings": 2,
       "vehicles": [
         "70"
       ],
@@ -851,8 +860,8 @@
     },
     "9.289": {
       "first": "15:30",
-      "last": "15:30",
-      "pings": 1,
+      "last": "15:45",
+      "pings": 2,
       "vehicles": [
         "27"
       ],
@@ -1242,8 +1251,8 @@
     },
     "3.3277": {
       "first": "15:15",
-      "last": "15:30",
-      "pings": 2,
+      "last": "15:45",
+      "pings": 3,
       "vehicles": [
         "197"
       ],
@@ -1251,12 +1260,21 @@
     },
     "3.3278": {
       "first": "15:30",
-      "last": "15:30",
-      "pings": 1,
+      "last": "15:45",
+      "pings": 2,
       "vehicles": [
         "72"
       ],
       "destination": "28 VIISOARA"
+    },
+    "3.19296": {
+      "first": "15:45",
+      "last": "15:45",
+      "pings": 1,
+      "vehicles": [
+        "188"
+      ],
+      "destination": "52 CASA AGRONOMULUI"
     }
   },
   "transmixt:3": {
@@ -1505,8 +1523,8 @@
     },
     "3.3329": {
       "first": "15:30",
-      "last": "15:30",
-      "pings": 1,
+      "last": "15:45",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -1514,8 +1532,8 @@
     },
     "3.3330": {
       "first": "15:30",
-      "last": "15:30",
-      "pings": 1,
+      "last": "15:45",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -1616,6 +1634,15 @@
         "151"
       ],
       "destination": "125 SIGMIR"
+    },
+    "3.1659": {
+      "first": "15:45",
+      "last": "15:45",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:502 Bistrița - Mureșenii Bârgăului": {
@@ -1670,8 +1697,8 @@
     },
     "28.21742": {
       "first": "15:30",
-      "last": "15:30",
-      "pings": 1,
+      "last": "15:45",
+      "pings": 2,
       "vehicles": [
         "164"
       ],
