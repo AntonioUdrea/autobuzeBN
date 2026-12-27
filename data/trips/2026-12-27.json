@@ -390,6 +390,24 @@
         "93"
       ],
       "destination": "tur"
+    },
+    "45.21220": {
+      "first": "17:31",
+      "last": "17:31",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21263": {
+      "first": "17:31",
+      "last": "17:31",
+      "pings": 1,
+      "vehicles": [
+        "95"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -586,8 +604,8 @@
     },
     "3.3604": {
       "first": "17:00",
-      "last": "17:15",
-      "pings": 2,
+      "last": "17:31",
+      "pings": 3,
       "vehicles": [
         "77"
       ],
@@ -963,6 +981,24 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "3.3229": {
+      "first": "17:31",
+      "last": "17:31",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "3.3230": {
+      "first": "17:31",
+      "last": "17:31",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "tur"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -1124,6 +1160,15 @@
     "3.16801": {
       "first": "16:30",
       "last": "16:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
+    },
+    "3.16803": {
+      "first": "17:31",
+      "last": "17:31",
       "pings": 1,
       "vehicles": [
         "150"
@@ -1476,12 +1521,21 @@
     },
     "3.5871": {
       "first": "17:15",
-      "last": "17:15",
-      "pings": 1,
+      "last": "17:31",
+      "pings": 2,
       "vehicles": [
         "188"
       ],
       "destination": "107 DR SLATINITEI"
+    },
+    "3.3286": {
+      "first": "17:31",
+      "last": "17:31",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -1799,6 +1853,24 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "3.3337": {
+      "first": "17:31",
+      "last": "17:31",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "3.3338": {
+      "first": "17:31",
+      "last": "17:31",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:9": {
@@ -1951,6 +2023,15 @@
         "122"
       ],
       "destination": "MURESENII BARGAULUI- BISTRITA"
+    },
+    "28.20637": {
+      "first": "17:31",
+      "last": "17:31",
+      "pings": 1,
+      "vehicles": [
+        "122"
+      ],
+      "destination": "BISTRITA- MURESENII BARGAULUI"
     }
   },
   "transmixt:10": {
@@ -2001,8 +2082,8 @@
     },
     "3.1664": {
       "first": "17:00",
-      "last": "17:15",
-      "pings": 2,
+      "last": "17:31",
+      "pings": 3,
       "vehicles": [
         "151"
       ],
