@@ -114,8 +114,8 @@
     },
     "45.21231": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "93"
       ],
@@ -123,8 +123,8 @@
     },
     "45.21209": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "92"
       ],
@@ -178,6 +178,15 @@
         "77"
       ],
       "destination": "181 LOGOS"
+    },
+    "3.3596": {
+      "first": "09:15",
+      "last": "09:15",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "transmixt:1": {
@@ -246,8 +255,8 @@
     },
     "3.3196": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "70"
       ],
@@ -255,8 +264,8 @@
     },
     "3.3195": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -342,8 +351,8 @@
     },
     "3.19287": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "72"
       ],
@@ -351,8 +360,8 @@
     },
     "3.3253": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "188"
       ],
@@ -398,8 +407,8 @@
     },
     "3.3304": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -436,8 +445,8 @@
     },
     "3.1667": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "149"
       ],
@@ -447,8 +456,8 @@
   "transmixt:493 Bistrița - Gledin": {
     "28.20729": {
       "first": "08:31",
-      "last": "09:00",
-      "pings": 3,
+      "last": "09:15",
+      "pings": 4,
       "vehicles": [
         "124"
       ],
@@ -469,8 +478,8 @@
   "transmixt:502 Bistrița - Mureșenii Bârgăului": {
     "28.20613": {
       "first": "08:45",
-      "last": "09:00",
-      "pings": 2,
+      "last": "09:15",
+      "pings": 3,
       "vehicles": [
         "122"
       ],
@@ -480,8 +489,8 @@
   "transmixt:10": {
     "3.1660": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
