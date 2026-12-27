@@ -4553,6 +4553,46 @@
        "block": "7"
       }
      ]
+    },
+    "3": {
+     "SD1": [
+      {
+       "trip": "3.1647",
+       "time": "05:45",
+       "dir": "Dispecerat - Slătinița",
+       "block": "SD1"
+      },
+      {
+       "trip": "3.4024",
+       "time": "06:15",
+       "dir": "Slătinița - Dispecerat",
+       "block": "SD1"
+      },
+      {
+       "trip": "3.1650",
+       "time": "17:45",
+       "dir": "Dispecerat - Slătinița",
+       "block": "SD1"
+      },
+      {
+       "trip": "3.1651",
+       "time": "18:15",
+       "dir": "Slătinița - Dispecerat",
+       "block": "SD1"
+      },
+      {
+       "trip": "3.1652",
+       "time": "19:30",
+       "dir": "Dispecerat - Slătinița",
+       "block": "SD1"
+      },
+      {
+       "trip": "3.1653",
+       "time": "20:00",
+       "dir": "Slătinița - Dispecerat",
+       "block": "SD1"
+      }
+     ]
     }
    }
   },
