@@ -26,6 +26,15 @@
         "151"
       ],
       "destination": "110 SLATINITA"
+    },
+    "3.1651": {
+      "first": "18:15",
+      "last": "18:15",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:364 Bistrița - Milaș": {
@@ -420,8 +429,8 @@
     },
     "45.21243": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "93"
       ],
@@ -429,8 +438,8 @@
     },
     "45.21221": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "92"
       ],
@@ -649,8 +658,8 @@
     },
     "3.3605": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "77"
       ],
@@ -1047,12 +1056,21 @@
     },
     "3.3232": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "70"
       ],
       "destination": "1 PASARELA"
+    },
+    "3.3231": {
+      "first": "18:15",
+      "last": "18:15",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -1599,6 +1617,15 @@
         "72"
       ],
       "destination": "52 CASA AGRONOMULUI"
+    },
+    "3.3288": {
+      "first": "18:15",
+      "last": "18:15",
+      "pings": 1,
+      "vehicles": [
+        "188"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -1937,8 +1964,8 @@
     },
     "3.3340": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -1946,8 +1973,8 @@
     },
     "3.3339": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -2107,8 +2134,8 @@
     },
     "28.20637": {
       "first": "17:31",
-      "last": "18:00",
-      "pings": 3,
+      "last": "18:15",
+      "pings": 4,
       "vehicles": [
         "122"
       ],
@@ -2172,8 +2199,8 @@
     },
     "3.1677": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "149"
       ],
