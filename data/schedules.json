@@ -4882,6 +4882,46 @@
        "dir": "Sigmir - Dispecerat"
       }
      ]
+    },
+    "3": {
+     "SD1": [
+      {
+       "trip": "3.1654",
+       "time": "08:20",
+       "dir": "Dispecerat - Sigmir",
+       "block": "SD1"
+      },
+      {
+       "trip": "3.1655",
+       "time": "08:40",
+       "dir": "Sigmir - Dispecerat",
+       "block": "SD1"
+      },
+      {
+       "trip": "3.1656",
+       "time": "10:00",
+       "dir": "Dispecerat - Sigmir",
+       "block": "SD1"
+      },
+      {
+       "trip": "3.1657",
+       "time": "10:30",
+       "dir": "Sigmir - Dispecerat",
+       "block": "SD1"
+      },
+      {
+       "trip": "3.1658",
+       "time": "15:15",
+       "dir": "Dispecerat - Sigmir",
+       "block": "SD1"
+      },
+      {
+       "trip": "3.1659",
+       "time": "15:30",
+       "dir": "Sigmir - Dispecerat",
+       "block": "SD1"
+      }
+     ]
     }
    }
   },
