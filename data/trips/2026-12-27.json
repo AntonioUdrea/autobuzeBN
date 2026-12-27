@@ -48,6 +48,24 @@
         "93"
       ],
       "destination": "tur"
+    },
+    "45.21229": {
+      "first": "07:30",
+      "last": "07:30",
+      "pings": 1,
+      "vehicles": [
+        "93"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21207": {
+      "first": "07:30",
+      "last": "07:30",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -81,17 +99,37 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "3.3189": {
+      "first": "07:30",
+      "last": "07:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
     "9.291": {
       "first": "07:15",
-      "last": "07:15",
-      "pings": 1,
+      "last": "07:30",
+      "pings": 2,
       "vehicles": [
         "27"
       ],
       "destination": "Bistrita Autogara/Rodnei"
+    }
+  },
+  "transmixt:16": {
+    "3.16783": {
+      "first": "07:30",
+      "last": "07:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
     }
   }
 }
