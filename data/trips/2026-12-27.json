@@ -309,6 +309,15 @@
         "95"
       ],
       "destination": "tur"
+    },
+    "45.21217": {
+      "first": "15:15",
+      "last": "15:15",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -469,8 +478,8 @@
     },
     "3.3602": {
       "first": "15:00",
-      "last": "15:00",
-      "pings": 1,
+      "last": "15:15",
+      "pings": 2,
       "vehicles": [
         "77"
       ],
@@ -759,12 +768,21 @@
     },
     "3.3220": {
       "first": "15:00",
-      "last": "15:00",
-      "pings": 1,
+      "last": "15:15",
+      "pings": 2,
       "vehicles": [
         "70"
       ],
       "destination": "1 PASARELA"
+    },
+    "3.3219": {
+      "first": "15:15",
+      "last": "15:15",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -886,6 +904,15 @@
         "150"
       ],
       "destination": "DUS"
+    },
+    "3.16798": {
+      "first": "15:15",
+      "last": "15:15",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "INTORS"
     }
   },
   "transmixt:2": {
@@ -1143,8 +1170,8 @@
     },
     "3.5877": {
       "first": "15:00",
-      "last": "15:00",
-      "pings": 1,
+      "last": "15:15",
+      "pings": 2,
       "vehicles": [
         "72"
       ],
@@ -1152,12 +1179,21 @@
     },
     "3.3276": {
       "first": "15:00",
-      "last": "15:00",
-      "pings": 1,
+      "last": "15:15",
+      "pings": 2,
       "vehicles": [
         "188"
       ],
       "destination": "28 VIISOARA"
+    },
+    "3.3277": {
+      "first": "15:15",
+      "last": "15:15",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "107 DR SLATINITEI"
     }
   },
   "transmixt:3": {
@@ -1388,8 +1424,8 @@
     },
     "3.3328": {
       "first": "15:00",
-      "last": "15:00",
-      "pings": 1,
+      "last": "15:15",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -1397,8 +1433,8 @@
     },
     "3.3327": {
       "first": "15:00",
-      "last": "15:00",
-      "pings": 1,
+      "last": "15:15",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -1490,6 +1526,15 @@
         "151"
       ],
       "destination": "TUR"
+    },
+    "3.1658": {
+      "first": "15:15",
+      "last": "15:15",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "125 SIGMIR"
     }
   },
   "transmixt:502 Bistrița - Mureșenii Bârgăului": {
@@ -1535,8 +1580,8 @@
   "transmixt:358 Bistrița - Fântânele": {
     "28.21741": {
       "first": "14:30",
-      "last": "14:45",
-      "pings": 2,
+      "last": "15:15",
+      "pings": 3,
       "vehicles": [
         "164"
       ],
