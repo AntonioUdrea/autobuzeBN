@@ -20,8 +20,8 @@
     },
     "3.1650": {
       "first": "17:45",
-      "last": "18:00",
-      "pings": 2,
+      "last": "18:45",
+      "pings": 3,
       "vehicles": [
         "151"
       ],
@@ -447,12 +447,21 @@
     },
     "45.21244": {
       "first": "18:30",
-      "last": "18:30",
-      "pings": 1,
+      "last": "18:45",
+      "pings": 2,
       "vehicles": [
         "93"
       ],
       "destination": "tur"
+    },
+    "45.21264": {
+      "first": "18:45",
+      "last": "18:45",
+      "pings": 1,
+      "vehicles": [
+        "95"
+      ],
+      "destination": "UNIREA- VIISOARA"
     }
   },
   "transmixt:6": {
@@ -676,8 +685,8 @@
     },
     "3.3620": {
       "first": "18:30",
-      "last": "18:30",
-      "pings": 1,
+      "last": "18:45",
+      "pings": 2,
       "vehicles": [
         "77"
       ],
@@ -1092,8 +1101,8 @@
     },
     "3.3233": {
       "first": "18:30",
-      "last": "18:30",
-      "pings": 1,
+      "last": "18:45",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -1101,8 +1110,8 @@
     },
     "3.3234": {
       "first": "18:30",
-      "last": "18:30",
-      "pings": 1,
+      "last": "18:45",
+      "pings": 2,
       "vehicles": [
         "70"
       ],
@@ -1145,6 +1154,15 @@
         "27"
       ],
       "destination": "Nasaud Autogara"
+    },
+    "9.293": {
+      "first": "18:45",
+      "last": "18:45",
+      "pings": 1,
+      "vehicles": [
+        "27"
+      ],
+      "destination": "Bistrita Autogara/Rodnei"
     }
   },
   "transmixt:16": {
@@ -1674,8 +1692,8 @@
     },
     "3.19305": {
       "first": "18:30",
-      "last": "18:30",
-      "pings": 1,
+      "last": "18:45",
+      "pings": 2,
       "vehicles": [
         "197"
       ],
@@ -1683,12 +1701,21 @@
     },
     "3.19301": {
       "first": "18:30",
-      "last": "18:30",
-      "pings": 1,
+      "last": "18:45",
+      "pings": 2,
       "vehicles": [
         "72"
       ],
       "destination": "28 VIISOARA"
+    },
+    "3.3290": {
+      "first": "18:45",
+      "last": "18:45",
+      "pings": 1,
+      "vehicles": [
+        "188"
+      ],
+      "destination": "107 DR SLATINITEI"
     }
   },
   "transmixt:3": {
@@ -2045,8 +2072,8 @@
     },
     "3.3341": {
       "first": "18:30",
-      "last": "18:30",
-      "pings": 1,
+      "last": "18:45",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -2224,8 +2251,8 @@
     },
     "28.20638": {
       "first": "18:30",
-      "last": "18:30",
-      "pings": 1,
+      "last": "18:45",
+      "pings": 2,
       "vehicles": [
         "122"
       ],
@@ -2298,8 +2325,8 @@
     },
     "3.14199": {
       "first": "18:30",
-      "last": "18:30",
-      "pings": 1,
+      "last": "18:45",
+      "pings": 2,
       "vehicles": [
         "149"
       ],
