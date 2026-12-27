@@ -543,6 +543,24 @@
         "92"
       ],
       "destination": "tur"
+    },
+    "45.21226": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21248": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "93"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -808,6 +826,15 @@
         "77"
       ],
       "destination": "181 LOGOS"
+    },
+    "3.3608": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "transmixt:1": {
@@ -1303,6 +1330,24 @@
       "pings": 1,
       "vehicles": [
         "70"
+      ],
+      "destination": "tur"
+    },
+    "3.3244": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "3.3243": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
       ],
       "destination": "tur"
     }
@@ -1977,6 +2022,15 @@
         "188"
       ],
       "destination": "53 AVICOLA"
+    },
+    "3.5873": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "188"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -2420,6 +2474,15 @@
         "154"
       ],
       "destination": "77 C R VIVU"
+    },
+    "3.3352": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "69 SCHULLERWALD"
     }
   },
   "transmixt:9": {
