@@ -28,6 +28,15 @@
         "169"
       ],
       "destination": "Milas - Bistrita"
+    },
+    "29.21778": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "169"
+      ],
+      "destination": "Bistrita - Milas"
     }
   },
   "transmixt:4": {
@@ -66,6 +75,24 @@
         "92"
       ],
       "destination": "tur"
+    },
+    "45.21250": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "95"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21230": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "93"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -97,6 +124,15 @@
         "77"
       ],
       "destination": "181 LOGOS"
+    },
+    "3.3595": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "transmixt:1": {
@@ -126,6 +162,24 @@
         "70"
       ],
       "destination": "tur"
+    },
+    "3.3192": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "3.3191": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -137,6 +191,15 @@
         "27"
       ],
       "destination": "Bistrita Autogara/Rodnei"
+    },
+    "9.288": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "27"
+      ],
+      "destination": "Nasaud Autogara"
     }
   },
   "transmixt:16": {
@@ -148,6 +211,37 @@
         "150"
       ],
       "destination": "DUS"
+    }
+  },
+  "transmixt:2": {
+    "3.5868": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "53 AVICOLA"
+    },
+    "3.3249": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "72"
+      ],
+      "destination": "28 VIISOARA"
+    }
+  },
+  "transmixt:3": {
+    "3.3299": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "77 C R VIVU"
     }
   }
 }
