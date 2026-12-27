@@ -213,8 +213,8 @@
     },
     "45.21235": {
       "first": "12:30",
-      "last": "12:45",
-      "pings": 2,
+      "last": "13:00",
+      "pings": 3,
       "vehicles": [
         "93"
       ],
@@ -228,6 +228,24 @@
         "95"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21214": {
+      "first": "13:00",
+      "last": "13:00",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21257": {
+      "first": "13:00",
+      "last": "13:00",
+      "pings": 1,
+      "vehicles": [
+        "95"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -349,6 +367,15 @@
         "77"
       ],
       "destination": "181 LOGOS"
+    },
+    "3.3600": {
+      "first": "13:00",
+      "last": "13:00",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "transmixt:1": {
@@ -556,6 +583,24 @@
       "pings": 2,
       "vehicles": [
         "70"
+      ],
+      "destination": "tur"
+    },
+    "3.3212": {
+      "first": "13:00",
+      "last": "13:00",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "3.3211": {
+      "first": "13:00",
+      "last": "13:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
       ],
       "destination": "tur"
     }
@@ -828,12 +873,21 @@
     },
     "3.19294": {
       "first": "12:45",
-      "last": "12:45",
-      "pings": 1,
+      "last": "13:00",
+      "pings": 2,
       "vehicles": [
         "188"
       ],
       "destination": "52 CASA AGRONOMULUI"
+    },
+    "3.3268": {
+      "first": "13:00",
+      "last": "13:00",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -992,10 +1046,19 @@
     },
     "3.3318": {
       "first": "12:30",
-      "last": "12:45",
-      "pings": 2,
+      "last": "13:00",
+      "pings": 3,
       "vehicles": [
         "154"
+      ],
+      "destination": "77 C R VIVU"
+    },
+    "3.3319": {
+      "first": "13:00",
+      "last": "13:00",
+      "pings": 1,
+      "vehicles": [
+        "153"
       ],
       "destination": "77 C R VIVU"
     }
@@ -1078,6 +1141,15 @@
         "122"
       ],
       "destination": "MURESENII BARGAULUI- BISTRITA"
+    },
+    "28.20614": {
+      "first": "13:00",
+      "last": "13:00",
+      "pings": 1,
+      "vehicles": [
+        "122"
+      ],
+      "destination": "BISTRITA- MURESENII BARGAULUI"
     }
   },
   "transmixt:10": {
