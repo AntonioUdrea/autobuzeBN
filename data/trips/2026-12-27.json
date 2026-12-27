@@ -528,12 +528,21 @@
     },
     "45.21247": {
       "first": "20:30",
-      "last": "20:30",
-      "pings": 1,
+      "last": "20:45",
+      "pings": 2,
       "vehicles": [
         "93"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21225": {
+      "first": "20:45",
+      "last": "20:45",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -793,8 +802,8 @@
     },
     "3.3622": {
       "first": "20:30",
-      "last": "20:30",
-      "pings": 1,
+      "last": "20:45",
+      "pings": 2,
       "vehicles": [
         "77"
       ],
@@ -1281,12 +1290,21 @@
     },
     "3.3241": {
       "first": "20:30",
-      "last": "20:30",
-      "pings": 1,
+      "last": "20:45",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
       "destination": "1 PASARELA"
+    },
+    "3.3242": {
+      "first": "20:45",
+      "last": "20:45",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "tur"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -2393,6 +2411,15 @@
         "153"
       ],
       "destination": "69 SCHULLERWALD"
+    },
+    "3.3350": {
+      "first": "20:45",
+      "last": "20:45",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:9": {
