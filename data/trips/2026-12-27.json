@@ -561,6 +561,15 @@
         "93"
       ],
       "destination": "tur"
+    },
+    "45.21249": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "93"
+      ],
+      "destination": "UNIREA- VIISOARA"
     }
   },
   "transmixt:6": {
@@ -835,6 +844,15 @@
         "77"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "3.3623": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:1": {
@@ -1335,8 +1353,8 @@
     },
     "3.3244": {
       "first": "21:00",
-      "last": "21:15",
-      "pings": 2,
+      "last": "21:30",
+      "pings": 3,
       "vehicles": [
         "70"
       ],
@@ -1350,6 +1368,15 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "3.3245": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
