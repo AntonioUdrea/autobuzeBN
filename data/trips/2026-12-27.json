@@ -35,6 +35,15 @@
         "151"
       ],
       "destination": "84 AUTOGARA"
+    },
+    "3.1652": {
+      "first": "19:30",
+      "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "110 SLATINITA"
     }
   },
   "transmixt:364 Bistrița - Milaș": {
@@ -471,6 +480,15 @@
         "92"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21245": {
+      "first": "19:30",
+      "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "93"
+      ],
+      "destination": "UNIREA- VIISOARA"
     }
   },
   "transmixt:6": {
@@ -703,8 +721,8 @@
     },
     "3.3606": {
       "first": "19:00",
-      "last": "19:15",
-      "pings": 2,
+      "last": "19:30",
+      "pings": 3,
       "vehicles": [
         "77"
       ],
@@ -1152,6 +1170,24 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "3.3237": {
+      "first": "19:30",
+      "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "3.3238": {
+      "first": "19:30",
+      "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "tur"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -1348,8 +1384,8 @@
     },
     "3.16806": {
       "first": "19:15",
-      "last": "19:15",
-      "pings": 1,
+      "last": "19:30",
+      "pings": 2,
       "vehicles": [
         "150"
       ],
@@ -1770,6 +1806,15 @@
         "197"
       ],
       "destination": "28 VIISOARA"
+    },
+    "3.3292": {
+      "first": "19:30",
+      "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "72"
+      ],
+      "destination": "53 AVICOLA"
     }
   },
   "transmixt:3": {
@@ -2159,6 +2204,24 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "3.3345": {
+      "first": "19:30",
+      "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "3.3346": {
+      "first": "19:30",
+      "last": "19:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:9": {
@@ -2323,8 +2386,8 @@
     },
     "28.20638": {
       "first": "18:30",
-      "last": "19:15",
-      "pings": 4,
+      "last": "19:30",
+      "pings": 5,
       "vehicles": [
         "122"
       ],
