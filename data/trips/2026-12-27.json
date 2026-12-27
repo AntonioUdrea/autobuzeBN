@@ -210,6 +210,15 @@
         "92"
       ],
       "destination": "tur"
+    },
+    "45.21235": {
+      "first": "12:30",
+      "last": "12:30",
+      "pings": 1,
+      "vehicles": [
+        "93"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -322,6 +331,15 @@
         "77"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "3.3614": {
+      "first": "12:30",
+      "last": "12:30",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:1": {
@@ -513,6 +531,24 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "3.3209": {
+      "first": "12:30",
+      "last": "12:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "3.3210": {
+      "first": "12:30",
+      "last": "12:30",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "tur"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -589,6 +625,15 @@
         "150"
       ],
       "destination": "INTORS"
+    },
+    "3.16793": {
+      "first": "12:30",
+      "last": "12:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
     }
   },
   "transmixt:2": {
@@ -756,12 +801,21 @@
     },
     "3.3265": {
       "first": "12:15",
-      "last": "12:15",
-      "pings": 1,
+      "last": "12:30",
+      "pings": 2,
       "vehicles": [
         "197"
       ],
       "destination": "53 AVICOLA"
+    },
+    "3.3266": {
+      "first": "12:30",
+      "last": "12:30",
+      "pings": 1,
+      "vehicles": [
+        "72"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -906,6 +960,24 @@
       "pings": 2,
       "vehicles": [
         "153"
+      ],
+      "destination": "77 C R VIVU"
+    },
+    "3.3317": {
+      "first": "12:30",
+      "last": "12:30",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "3.3318": {
+      "first": "12:30",
+      "last": "12:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
       ],
       "destination": "77 C R VIVU"
     }
