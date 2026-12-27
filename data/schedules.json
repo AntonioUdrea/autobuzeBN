@@ -4424,6 +4424,10 @@
     "Leoni - Dispecerat": {
      "col": 0,
      "short": true
+    },
+    "Dispecerat - Rombat": {
+     "col": 1,
+     "short": true
     }
    },
    "calendars": {
@@ -4443,6 +4447,20 @@
        "trip": "1.5372",
        "time": "16:30",
        "dir": "Leoni - Dispecerat"
+      }
+     ]
+    },
+    "3": {
+     "SD1": [
+      {
+       "trip": "3.4045",
+       "time": "06:55",
+       "dir": "Dispecerat - Rombat"
+      },
+      {
+       "trip": "3.4046",
+       "time": "07:05",
+       "dir": "Rombat - Dispecerat"
       }
      ]
     }
