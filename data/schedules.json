@@ -3265,6 +3265,522 @@
       }
      ]
     },
+    "3": {
+     "2A": [
+      {
+       "trip": "3.5868",
+       "time": "08:00",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "3.3251",
+       "time": "08:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "3.19288",
+       "time": "09:15",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "3.19302",
+       "time": "10:00",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "3.19303",
+       "time": "10:45",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "3.19304",
+       "time": "11:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "3.3265",
+       "time": "12:15",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "3.3268",
+       "time": "13:00",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "3.19289",
+       "time": "13:45",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "3.19290",
+       "time": "14:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "3.3277",
+       "time": "15:15",
+       "dir": "Viișoara - Unirea Depozit"
+      },
+      {
+       "trip": "3.3280",
+       "time": "16:00",
+       "dir": "Unirea Depozit - Viișoara"
+      },
+      {
+       "trip": "3.3283",
+       "time": "16:45",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "3.3286",
+       "time": "17:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "3.19305",
+       "time": "18:15",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "3.19291",
+       "time": "19:00",
+       "dir": "Casa Agronomului - Viișoara"
+      }
+     ],
+     "2B": [
+      {
+       "trip": "3.3249",
+       "time": "08:00",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "3.19287",
+       "time": "08:45",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "3.19306",
+       "time": "09:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "3.3258",
+       "time": "10:15",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "3.3260",
+       "time": "11:00",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "3.3263",
+       "time": "11:45",
+       "dir": "Viișoara - Unirea Depozit"
+      },
+      {
+       "trip": "3.3266",
+       "time": "12:30",
+       "dir": "Unirea Depozit - Viișoara"
+      },
+      {
+       "trip": "3.3269",
+       "time": "13:15",
+       "dir": "Viișoara - Unirea Depozit"
+      },
+      {
+       "trip": "3.5876",
+       "time": "14:00",
+       "dir": "Unirea Depozit - Viișoara"
+      },
+      {
+       "trip": "3.5877",
+       "time": "14:45",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "3.3278",
+       "time": "15:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "3.19298",
+       "time": "16:15",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "3.19299",
+       "time": "17:00",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "3.19300",
+       "time": "17:45",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "3.19301",
+       "time": "18:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "3.3292",
+       "time": "19:15",
+       "dir": "Viișoara - Casa Agronomului"
+      }
+     ],
+     "2C": [
+      {
+       "trip": "3.5869",
+       "time": "08:20",
+       "dir": "Viișoara - Unirea Depozit"
+      },
+      {
+       "trip": "3.3253",
+       "time": "09:00",
+       "dir": "Unirea Depozit - Viișoara"
+      },
+      {
+       "trip": "3.3256",
+       "time": "09:45",
+       "dir": "Viișoara - Unirea Depozit"
+      },
+      {
+       "trip": "3.3259",
+       "time": "10:30",
+       "dir": "Unirea Depozit - Viișoara"
+      },
+      {
+       "trip": "3.19292",
+       "time": "11:15",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "3.19293",
+       "time": "12:00",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "3.19294",
+       "time": "12:45",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "3.19295",
+       "time": "13:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "3.3273",
+       "time": "14:15",
+       "dir": "Viișoara - Unirea Depozit"
+      },
+      {
+       "trip": "3.3276",
+       "time": "15:00",
+       "dir": "Unirea Depozit - Viișoara"
+      },
+      {
+       "trip": "3.19296",
+       "time": "15:45",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "3.19297",
+       "time": "16:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "3.5871",
+       "time": "17:15",
+       "dir": "Viișoara - Unirea Depozit"
+      },
+      {
+       "trip": "3.3288",
+       "time": "18:00",
+       "dir": "Unirea Depozit - Viișoara"
+      },
+      {
+       "trip": "3.3290",
+       "time": "18:45",
+       "dir": "Viișoara - Unirea Depozit"
+      },
+      {
+       "trip": "3.3293",
+       "time": "19:30",
+       "dir": "Unirea Depozit - Viișoara"
+      },
+      {
+       "trip": "3.3295",
+       "time": "20:15",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "3.3296",
+       "time": "21:00",
+       "dir": "Casa Agronomului - Viișoara"
+      }
+     ]
+    },
+    "7": {
+     "2A": [
+      {
+       "trip": "7.20269",
+       "time": "08:00",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "7.20278",
+       "time": "08:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "7.20270",
+       "time": "09:15",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "7.20274",
+       "time": "10:00",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "7.20275",
+       "time": "10:45",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "7.20276",
+       "time": "11:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "7.20263",
+       "time": "12:15",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "7.20264",
+       "time": "13:00",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "7.20271",
+       "time": "13:45",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "7.20272",
+       "time": "14:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "7.20265",
+       "time": "15:15",
+       "dir": "Viișoara - Unirea Depozit"
+      },
+      {
+       "trip": "7.20266",
+       "time": "16:00",
+       "dir": "Unirea Depozit - Viișoara"
+      },
+      {
+       "trip": "7.20267",
+       "time": "16:45",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "7.20268",
+       "time": "17:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "7.20277",
+       "time": "18:15",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "7.20273",
+       "time": "19:00",
+       "dir": "Casa Agronomului - Viișoara"
+      }
+     ],
+     "2B": [
+      {
+       "trip": "7.20297",
+       "time": "08:00",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "7.20308",
+       "time": "08:45",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "7.20313",
+       "time": "09:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "7.20298",
+       "time": "10:15",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "7.20299",
+       "time": "11:00",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "7.20300",
+       "time": "11:45",
+       "dir": "Viișoara - Unirea Depozit"
+      },
+      {
+       "trip": "7.20301",
+       "time": "12:30",
+       "dir": "Unirea Depozit - Viișoara"
+      },
+      {
+       "trip": "7.20302",
+       "time": "13:15",
+       "dir": "Viișoara - Unirea Depozit"
+      },
+      {
+       "trip": "7.20306",
+       "time": "14:00",
+       "dir": "Unirea Depozit - Viișoara"
+      },
+      {
+       "trip": "7.20307",
+       "time": "14:45",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "7.20303",
+       "time": "15:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "7.20309",
+       "time": "16:15",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "7.20310",
+       "time": "17:00",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "7.20311",
+       "time": "17:45",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "7.20312",
+       "time": "18:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "7.20304",
+       "time": "19:15",
+       "dir": "Viișoara - Casa Agronomului"
+      }
+     ],
+     "2C": [
+      {
+       "trip": "7.20290",
+       "time": "08:20",
+       "dir": "Viișoara - Unirea Depozit"
+      },
+      {
+       "trip": "7.20279",
+       "time": "09:00",
+       "dir": "Unirea Depozit - Viișoara"
+      },
+      {
+       "trip": "7.20280",
+       "time": "09:45",
+       "dir": "Viișoara - Unirea Depozit"
+      },
+      {
+       "trip": "7.20281",
+       "time": "10:30",
+       "dir": "Unirea Depozit - Viișoara"
+      },
+      {
+       "trip": "7.20291",
+       "time": "11:15",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "7.20292",
+       "time": "12:00",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "7.20293",
+       "time": "12:45",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "7.20294",
+       "time": "13:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "7.20282",
+       "time": "14:15",
+       "dir": "Viișoara - Unirea Depozit"
+      },
+      {
+       "trip": "7.20283",
+       "time": "15:00",
+       "dir": "Unirea Depozit - Viișoara"
+      },
+      {
+       "trip": "7.20295",
+       "time": "15:45",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "7.20296",
+       "time": "16:30",
+       "dir": "Casa Agronomului - Viișoara"
+      },
+      {
+       "trip": "7.20289",
+       "time": "17:15",
+       "dir": "Viișoara - Unirea Depozit"
+      },
+      {
+       "trip": "7.20284",
+       "time": "18:00",
+       "dir": "Unirea Depozit - Viișoara"
+      },
+      {
+       "trip": "7.20285",
+       "time": "18:45",
+       "dir": "Viișoara - Unirea Depozit"
+      },
+      {
+       "trip": "7.20286",
+       "time": "19:30",
+       "dir": "Unirea Depozit - Viișoara"
+      },
+      {
+       "trip": "7.20287",
+       "time": "20:15",
+       "dir": "Viișoara - Casa Agronomului"
+      },
+      {
+       "trip": "7.20288",
+       "time": "21:00",
+       "dir": "Casa Agronomului - Viișoara"
+      }
+     ]
+    },
     "47": {
      "2I": [
       {
