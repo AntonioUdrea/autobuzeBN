@@ -2,12 +2,23 @@
   "transmixt:7": {
     "3.1647": {
       "first": "05:45",
-      "last": "05:45",
-      "pings": 1,
+      "last": "06:00",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
       "destination": "110 SLATINITA"
+    }
+  },
+  "transmixt:364 Bistrița - Milaș": {
+    "29.21779": {
+      "first": "06:00",
+      "last": "06:00",
+      "pings": 1,
+      "vehicles": [
+        "169"
+      ],
+      "destination": "Milas - Bistrita"
     }
   }
 }
