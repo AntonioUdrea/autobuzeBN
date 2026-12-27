@@ -462,6 +462,15 @@
         "95"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21222": {
+      "first": "19:15",
+      "last": "19:15",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "UNIREA- VIISOARA"
     }
   },
   "transmixt:6": {
@@ -694,8 +703,8 @@
     },
     "3.3606": {
       "first": "19:00",
-      "last": "19:00",
-      "pings": 1,
+      "last": "19:15",
+      "pings": 2,
       "vehicles": [
         "77"
       ],
@@ -1128,8 +1137,8 @@
     },
     "3.3236": {
       "first": "19:00",
-      "last": "19:00",
-      "pings": 1,
+      "last": "19:15",
+      "pings": 2,
       "vehicles": [
         "70"
       ],
@@ -1137,8 +1146,8 @@
     },
     "3.3235": {
       "first": "19:00",
-      "last": "19:00",
-      "pings": 1,
+      "last": "19:15",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -1336,6 +1345,15 @@
         "150"
       ],
       "destination": "DUS"
+    },
+    "3.16806": {
+      "first": "19:15",
+      "last": "19:15",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "INTORS"
     }
   },
   "transmixt:2": {
@@ -1737,12 +1755,21 @@
     },
     "3.3290": {
       "first": "18:45",
-      "last": "19:00",
-      "pings": 2,
+      "last": "19:15",
+      "pings": 3,
       "vehicles": [
         "188"
       ],
       "destination": "107 DR SLATINITEI"
+    },
+    "3.19291": {
+      "first": "19:15",
+      "last": "19:15",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -2117,8 +2144,8 @@
     },
     "3.3344": {
       "first": "19:00",
-      "last": "19:00",
-      "pings": 1,
+      "last": "19:15",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -2126,8 +2153,8 @@
     },
     "3.3343": {
       "first": "19:00",
-      "last": "19:00",
-      "pings": 1,
+      "last": "19:15",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -2296,8 +2323,8 @@
     },
     "28.20638": {
       "first": "18:30",
-      "last": "19:00",
-      "pings": 3,
+      "last": "19:15",
+      "pings": 4,
       "vehicles": [
         "122"
       ],
