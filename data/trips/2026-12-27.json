@@ -40,8 +40,8 @@
     },
     "29.21781": {
       "first": "14:00",
-      "last": "14:15",
-      "pings": 2,
+      "last": "14:30",
+      "pings": 3,
       "vehicles": [
         "169"
       ],
@@ -291,6 +291,24 @@
         "95"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21216": {
+      "first": "14:30",
+      "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21259": {
+      "first": "14:30",
+      "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "95"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -439,6 +457,15 @@
         "77"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "3.3616": {
+      "first": "14:30",
+      "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:1": {
@@ -702,6 +729,24 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "3.3217": {
+      "first": "14:30",
+      "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "3.3218": {
+      "first": "14:30",
+      "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "tur"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -809,6 +854,15 @@
     "3.16795": {
       "first": "13:30",
       "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
+    },
+    "3.16797": {
+      "first": "14:30",
+      "last": "14:30",
       "pings": 1,
       "vehicles": [
         "150"
@@ -1044,8 +1098,8 @@
     },
     "3.5876": {
       "first": "14:00",
-      "last": "14:15",
-      "pings": 2,
+      "last": "14:30",
+      "pings": 3,
       "vehicles": [
         "72"
       ],
@@ -1053,8 +1107,8 @@
     },
     "3.3273": {
       "first": "14:15",
-      "last": "14:15",
-      "pings": 1,
+      "last": "14:30",
+      "pings": 2,
       "vehicles": [
         "188"
       ],
@@ -1268,6 +1322,24 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "3.3325": {
+      "first": "14:30",
+      "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "3.3326": {
+      "first": "14:30",
+      "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:9": {
@@ -1300,8 +1372,8 @@
     },
     "3.1668": {
       "first": "13:30",
-      "last": "14:15",
-      "pings": 2,
+      "last": "14:30",
+      "pings": 3,
       "vehicles": [
         "149"
       ],
@@ -1395,6 +1467,17 @@
         "151"
       ],
       "destination": "84 AUTOGARA"
+    }
+  },
+  "transmixt:358 Bistrița - Fântânele": {
+    "28.21741": {
+      "first": "14:30",
+      "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "164"
+      ],
+      "destination": "Fintinele - Bistrita"
     }
   }
 }
