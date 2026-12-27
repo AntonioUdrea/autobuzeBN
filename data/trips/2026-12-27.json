@@ -141,8 +141,8 @@
     },
     "45.21232": {
       "first": "09:30",
-      "last": "09:45",
-      "pings": 2,
+      "last": "10:45",
+      "pings": 3,
       "vehicles": [
         "93"
       ],
@@ -168,8 +168,8 @@
     },
     "45.21211": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "92"
       ],
@@ -250,6 +250,15 @@
         "77"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "3.3612": {
+      "first": "10:45",
+      "last": "10:45",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:1": {
@@ -372,8 +381,8 @@
     },
     "3.3201": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -381,8 +390,8 @@
     },
     "3.3202": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "70"
       ],
@@ -549,12 +558,21 @@
     },
     "3.3259": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "188"
       ],
       "destination": "28 VIISOARA"
+    },
+    "3.19303": {
+      "first": "10:45",
+      "last": "10:45",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "52 CASA AGRONOMULUI"
     }
   },
   "transmixt:3": {
@@ -632,8 +650,8 @@
     },
     "3.3307": {
       "first": "10:00",
-      "last": "10:00",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -641,8 +659,8 @@
     },
     "3.3310": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -690,8 +708,8 @@
     },
     "28.20730": {
       "first": "10:00",
-      "last": "10:30",
-      "pings": 3,
+      "last": "10:45",
+      "pings": 4,
       "vehicles": [
         "124"
       ],
@@ -710,8 +728,8 @@
     },
     "3.1656": {
       "first": "10:00",
-      "last": "10:30",
-      "pings": 3,
+      "last": "10:45",
+      "pings": 4,
       "vehicles": [
         "151"
       ],
