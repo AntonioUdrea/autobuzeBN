@@ -1395,6 +1395,15 @@
         "70"
       ],
       "destination": "tur"
+    },
+    "3.3247": {
+      "first": "22:00",
+      "last": "22:00",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
