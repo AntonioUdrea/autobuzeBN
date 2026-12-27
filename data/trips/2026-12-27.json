@@ -564,12 +564,21 @@
     },
     "45.21249": {
       "first": "21:30",
-      "last": "21:30",
-      "pings": 1,
+      "last": "21:45",
+      "pings": 2,
       "vehicles": [
         "93"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21227": {
+      "first": "21:45",
+      "last": "21:45",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -1377,6 +1386,15 @@
         "159"
       ],
       "destination": "1 PASARELA"
+    },
+    "3.3246": {
+      "first": "21:45",
+      "last": "21:45",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "tur"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
