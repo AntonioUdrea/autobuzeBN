@@ -213,12 +213,21 @@
     },
     "45.21235": {
       "first": "12:30",
-      "last": "12:30",
-      "pings": 1,
+      "last": "12:45",
+      "pings": 2,
       "vehicles": [
         "93"
       ],
       "destination": "tur"
+    },
+    "45.21256": {
+      "first": "12:45",
+      "last": "12:45",
+      "pings": 1,
+      "vehicles": [
+        "95"
+      ],
+      "destination": "UNIREA- VIISOARA"
     }
   },
   "transmixt:6": {
@@ -334,8 +343,8 @@
     },
     "3.3614": {
       "first": "12:30",
-      "last": "12:30",
-      "pings": 1,
+      "last": "12:45",
+      "pings": 2,
       "vehicles": [
         "77"
       ],
@@ -534,8 +543,8 @@
     },
     "3.3209": {
       "first": "12:30",
-      "last": "12:30",
-      "pings": 1,
+      "last": "12:45",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -543,8 +552,8 @@
     },
     "3.3210": {
       "first": "12:30",
-      "last": "12:30",
-      "pings": 1,
+      "last": "12:45",
+      "pings": 2,
       "vehicles": [
         "70"
       ],
@@ -801,8 +810,8 @@
     },
     "3.3265": {
       "first": "12:15",
-      "last": "12:30",
-      "pings": 2,
+      "last": "12:45",
+      "pings": 3,
       "vehicles": [
         "197"
       ],
@@ -810,12 +819,21 @@
     },
     "3.3266": {
       "first": "12:30",
-      "last": "12:30",
-      "pings": 1,
+      "last": "12:45",
+      "pings": 2,
       "vehicles": [
         "72"
       ],
       "destination": "28 VIISOARA"
+    },
+    "3.19294": {
+      "first": "12:45",
+      "last": "12:45",
+      "pings": 1,
+      "vehicles": [
+        "188"
+      ],
+      "destination": "52 CASA AGRONOMULUI"
     }
   },
   "transmixt:3": {
@@ -965,8 +983,8 @@
     },
     "3.3317": {
       "first": "12:30",
-      "last": "12:30",
-      "pings": 1,
+      "last": "12:45",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -974,8 +992,8 @@
     },
     "3.3318": {
       "first": "12:30",
-      "last": "12:30",
-      "pings": 1,
+      "last": "12:45",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
