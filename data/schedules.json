@@ -5932,6 +5932,14 @@
     "Subcetate ANL - Odobescu": {
      "col": 1,
      "short": false
+    },
+    "Subcetate ANL - Cartier RAAL": {
+     "col": 1,
+     "short": true
+    },
+    "Cartier RAAL - Subcetate ANL": {
+     "col": 0,
+     "short": true
     }
    },
    "calendars": {
@@ -6515,6 +6523,314 @@
        "time": "12:30",
        "dir": "Subcetate ANL - Odobescu",
        "block": "9"
+      }
+     ]
+    },
+    "3": {
+     "13A": [
+      {
+       "trip": "3.3594",
+       "time": "07:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "3.3609",
+       "time": "07:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "3.3595",
+       "time": "08:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "3.3610",
+       "time": "08:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "3.3596",
+       "time": "09:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "3.3611",
+       "time": "09:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "3.3597",
+       "time": "10:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "3.3612",
+       "time": "10:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "3.3598",
+       "time": "11:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "3.3613",
+       "time": "11:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "3.3599",
+       "time": "12:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "3.3614",
+       "time": "12:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "3.3600",
+       "time": "13:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "3.3615",
+       "time": "13:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "3.3601",
+       "time": "14:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "3.3616",
+       "time": "14:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "3.3602",
+       "time": "15:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "3.3617",
+       "time": "15:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "3.3603",
+       "time": "16:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "3.3618",
+       "time": "16:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "3.3604",
+       "time": "17:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "3.3619",
+       "time": "17:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "3.3605",
+       "time": "18:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "3.3620",
+       "time": "18:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "3.3606",
+       "time": "19:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "3.3621",
+       "time": "19:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "3.3607",
+       "time": "20:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "3.3622",
+       "time": "20:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "3.3608",
+       "time": "21:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "3.3623",
+       "time": "21:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      }
+     ]
+    },
+    "7": {
+     "13A": [
+      {
+       "trip": "7.20367",
+       "time": "07:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "7.20382",
+       "time": "07:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "7.20396",
+       "time": "08:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "7.20381",
+       "time": "08:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "7.20369",
+       "time": "09:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "7.20380",
+       "time": "09:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "7.20370",
+       "time": "10:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "7.20379",
+       "time": "10:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "7.20371",
+       "time": "11:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "7.20378",
+       "time": "11:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "7.20373",
+       "time": "12:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "7.20377",
+       "time": "12:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "7.20372",
+       "time": "13:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "7.20376",
+       "time": "13:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "7.20374",
+       "time": "14:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "7.20375",
+       "time": "14:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "7.20383",
+       "time": "15:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "7.20394",
+       "time": "15:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "7.20384",
+       "time": "16:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "7.20393",
+       "time": "16:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "7.20385",
+       "time": "17:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "7.20392",
+       "time": "17:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "7.20386",
+       "time": "18:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "7.20391",
+       "time": "18:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "7.20387",
+       "time": "19:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "7.20390",
+       "time": "19:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "7.20388",
+       "time": "20:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "7.20389",
+       "time": "20:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
+      },
+      {
+       "trip": "7.20368",
+       "time": "21:00",
+       "dir": "Subcetate ANL - Cartier RAAL"
+      },
+      {
+       "trip": "7.20395",
+       "time": "21:30",
+       "dir": "Cartier RAAL - Subcetate ANL"
       }
      ]
     }
