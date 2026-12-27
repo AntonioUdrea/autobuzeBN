@@ -51,8 +51,8 @@
     },
     "45.21229": {
       "first": "07:30",
-      "last": "07:30",
-      "pings": 1,
+      "last": "07:45",
+      "pings": 2,
       "vehicles": [
         "93"
       ],
@@ -60,8 +60,8 @@
     },
     "45.21207": {
       "first": "07:30",
-      "last": "07:30",
-      "pings": 1,
+      "last": "07:45",
+      "pings": 2,
       "vehicles": [
         "92"
       ],
@@ -88,6 +88,15 @@
         "77"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "3.3609": {
+      "first": "07:45",
+      "last": "07:45",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:1": {
@@ -102,12 +111,21 @@
     },
     "3.3189": {
       "first": "07:30",
-      "last": "07:30",
-      "pings": 1,
+      "last": "07:45",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
       "destination": "1 PASARELA"
+    },
+    "3.3190": {
+      "first": "07:45",
+      "last": "07:45",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "tur"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
