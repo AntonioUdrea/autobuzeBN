@@ -183,6 +183,24 @@
         "95"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21212": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21255": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "95"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -426,10 +444,19 @@
     },
     "3.3203": {
       "first": "11:15",
-      "last": "11:15",
-      "pings": 1,
+      "last": "11:30",
+      "pings": 2,
       "vehicles": [
         "159"
+      ],
+      "destination": "tur"
+    },
+    "3.3206": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "70"
       ],
       "destination": "tur"
     }
@@ -485,6 +512,15 @@
     "3.16789": {
       "first": "10:30",
       "last": "10:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
+    },
+    "3.16791": {
+      "first": "11:30",
+      "last": "11:30",
       "pings": 1,
       "vehicles": [
         "150"
@@ -618,6 +654,15 @@
         "72"
       ],
       "destination": "28 VIISOARA"
+    },
+    "3.19292": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "188"
+      ],
+      "destination": "52 CASA AGRONOMULUI"
     }
   },
   "transmixt:3": {
@@ -726,6 +771,24 @@
       "pings": 2,
       "vehicles": [
         "153"
+      ],
+      "destination": "77 C R VIVU"
+    },
+    "3.3313": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "3.3314": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
       ],
       "destination": "77 C R VIVU"
     }
