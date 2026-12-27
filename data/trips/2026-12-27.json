@@ -372,6 +372,24 @@
         "92"
       ],
       "destination": "tur"
+    },
+    "45.21262": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "95"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21242": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "93"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -565,6 +583,15 @@
         "77"
       ],
       "destination": "181 LOGOS"
+    },
+    "3.3604": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "transmixt:1": {
@@ -916,6 +943,24 @@
       "pings": 1,
       "vehicles": [
         "70"
+      ],
+      "destination": "tur"
+    },
+    "3.3228": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "3.3227": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
       ],
       "destination": "tur"
     }
@@ -1404,8 +1449,8 @@
     },
     "3.19297": {
       "first": "16:30",
-      "last": "16:45",
-      "pings": 2,
+      "last": "17:00",
+      "pings": 3,
       "vehicles": [
         "188"
       ],
@@ -1413,12 +1458,21 @@
     },
     "3.3283": {
       "first": "16:45",
-      "last": "16:45",
-      "pings": 1,
+      "last": "17:00",
+      "pings": 2,
       "vehicles": [
         "197"
       ],
       "destination": "53 AVICOLA"
+    },
+    "3.19299": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "72"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -1718,6 +1772,24 @@
         "154"
       ],
       "destination": "77 C R VIVU"
+    },
+    "3.3336": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "3.3335": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:9": {
@@ -1768,8 +1840,8 @@
     },
     "3.1670": {
       "first": "16:15",
-      "last": "16:30",
-      "pings": 2,
+      "last": "17:00",
+      "pings": 3,
       "vehicles": [
         "149"
       ],
@@ -1864,8 +1936,8 @@
     },
     "28.20636": {
       "first": "16:30",
-      "last": "16:45",
-      "pings": 2,
+      "last": "17:00",
+      "pings": 3,
       "vehicles": [
         "122"
       ],
@@ -1917,6 +1989,15 @@
         "151"
       ],
       "destination": "232 SARATA"
+    },
+    "3.1664": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:358 Bistrița - Fântânele": {
