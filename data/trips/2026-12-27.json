@@ -49,8 +49,8 @@
     },
     "29.21780": {
       "first": "16:00",
-      "last": "16:30",
-      "pings": 3,
+      "last": "16:45",
+      "pings": 4,
       "vehicles": [
         "169"
       ],
@@ -366,8 +366,8 @@
     },
     "45.21219": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "92"
       ],
@@ -556,6 +556,15 @@
         "77"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "3.3618": {
+      "first": "16:45",
+      "last": "16:45",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:1": {
@@ -894,12 +903,21 @@
     },
     "3.3225": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
       "destination": "1 PASARELA"
+    },
+    "3.3226": {
+      "first": "16:45",
+      "last": "16:45",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "tur"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -1386,12 +1404,21 @@
     },
     "3.19297": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "188"
       ],
       "destination": "28 VIISOARA"
+    },
+    "3.3283": {
+      "first": "16:45",
+      "last": "16:45",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "53 AVICOLA"
     }
   },
   "transmixt:3": {
@@ -1676,8 +1703,8 @@
     },
     "3.3333": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -1685,8 +1712,8 @@
     },
     "3.3334": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -1747,6 +1774,15 @@
         "149"
       ],
       "destination": "141 GHINDA"
+    },
+    "3.1671": {
+      "first": "16:45",
+      "last": "16:45",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
@@ -1828,8 +1864,8 @@
     },
     "28.20636": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "122"
       ],
@@ -1875,8 +1911,8 @@
     },
     "3.1663": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
