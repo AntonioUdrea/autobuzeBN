@@ -525,6 +525,15 @@
         "93"
       ],
       "destination": "tur"
+    },
+    "45.21247": {
+      "first": "20:30",
+      "last": "20:30",
+      "pings": 1,
+      "vehicles": [
+        "93"
+      ],
+      "destination": "UNIREA- VIISOARA"
     }
   },
   "transmixt:6": {
@@ -781,6 +790,15 @@
         "77"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "3.3622": {
+      "first": "20:30",
+      "last": "20:30",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:1": {
@@ -1245,8 +1263,8 @@
     },
     "3.3240": {
       "first": "20:00",
-      "last": "20:15",
-      "pings": 2,
+      "last": "20:30",
+      "pings": 3,
       "vehicles": [
         "70"
       ],
@@ -1260,6 +1278,15 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "3.3241": {
+      "first": "20:30",
+      "last": "20:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -1471,6 +1498,15 @@
         "150"
       ],
       "destination": "INTORS"
+    },
+    "3.16835": {
+      "first": "20:30",
+      "last": "20:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
     }
   },
   "transmixt:2": {
@@ -1917,8 +1953,8 @@
     },
     "3.3295": {
       "first": "20:15",
-      "last": "20:15",
-      "pings": 1,
+      "last": "20:30",
+      "pings": 2,
       "vehicles": [
         "188"
       ],
@@ -2333,8 +2369,8 @@
     },
     "3.3348": {
       "first": "20:00",
-      "last": "20:15",
-      "pings": 2,
+      "last": "20:30",
+      "pings": 3,
       "vehicles": [
         "154"
       ],
@@ -2348,6 +2384,15 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "3.3349": {
+      "first": "20:30",
+      "last": "20:30",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "69 SCHULLERWALD"
     }
   },
   "transmixt:9": {
@@ -2512,8 +2557,8 @@
     },
     "28.20638": {
       "first": "18:30",
-      "last": "19:30",
-      "pings": 5,
+      "last": "20:30",
+      "pings": 6,
       "vehicles": [
         "122"
       ],
