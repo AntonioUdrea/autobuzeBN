@@ -5205,6 +5205,60 @@
        "block": "13A"
       }
      ]
+    },
+    "3": {
+     "SD1": [
+      {
+       "trip": "3.1660",
+       "time": "09:00",
+       "dir": "Dispecerat - Sărata",
+       "block": "SD1"
+      },
+      {
+       "trip": "3.3715",
+       "time": "09:30",
+       "dir": "Sărata - Dispecerat",
+       "block": "SD1"
+      },
+      {
+       "trip": "3.19127",
+       "time": "15:45",
+       "dir": "Dispecerat - Sărata",
+       "block": "SD1"
+      },
+      {
+       "trip": "3.1662",
+       "time": "16:05",
+       "dir": "Sărata - Dispecerat",
+       "block": "SD1"
+      },
+      {
+       "trip": "3.1663",
+       "time": "16:30",
+       "dir": "Dispecerat - Sărata",
+       "block": "SD1"
+      },
+      {
+       "trip": "3.1664",
+       "time": "17:00",
+       "dir": "Sărata - Dispecerat",
+       "block": "SD1"
+      }
+     ],
+     "SD2": [
+      {
+       "trip": "3.1677",
+       "time": "18:00",
+       "dir": "Dispecerat - Sărata",
+       "block": "SD2"
+      },
+      {
+       "trip": "3.14199",
+       "time": "18:30",
+       "dir": "Sărata - Dispecerat",
+       "block": "SD2"
+      }
+     ]
     }
    }
   },
