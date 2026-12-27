@@ -5032,6 +5032,52 @@
        "block": "1A"
       }
      ]
+    },
+    "3": {
+     "SD2": [
+      {
+       "trip": "3.1665",
+       "time": "07:50",
+       "dir": "Dispecerat - Ghinda",
+       "block": "SD2"
+      },
+      {
+       "trip": "3.1666",
+       "time": "08:25",
+       "dir": "Ghinda - Dispecerat",
+       "block": "SD2"
+      },
+      {
+       "trip": "3.1667",
+       "time": "09:00",
+       "dir": "Dispecerat - Ghinda",
+       "block": "SD2"
+      },
+      {
+       "trip": "3.1668",
+       "time": "13:20",
+       "dir": "Dispecerat - Ghinda",
+       "block": "SD2"
+      },
+      {
+       "trip": "3.1669",
+       "time": "13:55",
+       "dir": "Ghinda - Dispecerat",
+       "block": "SD2"
+      },
+      {
+       "trip": "3.1670",
+       "time": "16:05",
+       "dir": "Dispecerat - Ghinda",
+       "block": "SD2"
+      },
+      {
+       "trip": "3.1671",
+       "time": "16:40",
+       "dir": "Ghinda - Dispecerat",
+       "block": "SD2"
+      }
+     ]
     }
    }
   },
