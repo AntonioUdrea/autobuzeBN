@@ -1972,7 +1972,7 @@
     "transmixt:187": [{"route":"2","from":"08:15","to":"19:15","polls":32,"directions":["53 AVICOLA","28 VIISOARA","52 CASA AGRONOMULUI","107 DR SLATINITEI"],"trips":["7.20269","7.20278","7.20270","7.20274","7.20275","7.20276","7.20263","7.20264","7.20271","7.20272","7.20265","7.20266","7.20267","7.20268","7.20277","7.20273"]}]
   },
   "2026-12-27": {
-    "transmixt:151": [{"route":"7","from":"05:45","to":"06:00","polls":2,"directions":["110 SLATINITA"],"trips":["3.1647"]}],
-    "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:00","to":"06:00","polls":1,"directions":["Milas - Bistrita"],"trips":["29.21779"]}]
+    "transmixt:151": [{"route":"7","from":"05:45","to":"06:15","polls":3,"directions":["110 SLATINITA"],"trips":["3.1647"]}],
+    "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:00","to":"06:15","polls":2,"directions":["Milas - Bistrita"],"trips":["29.21779"]}]
   }
 }
