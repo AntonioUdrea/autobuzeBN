@@ -204,8 +204,8 @@
     },
     "45.21213": {
       "first": "12:00",
-      "last": "12:00",
-      "pings": 1,
+      "last": "12:15",
+      "pings": 2,
       "vehicles": [
         "92"
       ],
@@ -316,8 +316,8 @@
     },
     "3.3599": {
       "first": "12:00",
-      "last": "12:00",
-      "pings": 1,
+      "last": "12:15",
+      "pings": 2,
       "vehicles": [
         "77"
       ],
@@ -498,8 +498,8 @@
     },
     "3.3208": {
       "first": "12:00",
-      "last": "12:00",
-      "pings": 1,
+      "last": "12:15",
+      "pings": 2,
       "vehicles": [
         "70"
       ],
@@ -507,8 +507,8 @@
     },
     "3.3207": {
       "first": "12:00",
-      "last": "12:00",
-      "pings": 1,
+      "last": "12:15",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -580,6 +580,15 @@
         "150"
       ],
       "destination": "DUS"
+    },
+    "3.16792": {
+      "first": "12:15",
+      "last": "12:15",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "INTORS"
     }
   },
   "transmixt:2": {
@@ -738,12 +747,21 @@
     },
     "3.19293": {
       "first": "12:00",
-      "last": "12:00",
-      "pings": 1,
+      "last": "12:15",
+      "pings": 2,
       "vehicles": [
         "188"
       ],
       "destination": "28 VIISOARA"
+    },
+    "3.3265": {
+      "first": "12:15",
+      "last": "12:15",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "53 AVICOLA"
     }
   },
   "transmixt:3": {
@@ -875,8 +893,8 @@
     },
     "3.3316": {
       "first": "12:00",
-      "last": "12:00",
-      "pings": 1,
+      "last": "12:15",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -884,8 +902,8 @@
     },
     "3.3315": {
       "first": "12:00",
-      "last": "12:00",
-      "pings": 1,
+      "last": "12:15",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
