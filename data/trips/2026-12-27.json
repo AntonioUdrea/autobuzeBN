@@ -129,6 +129,24 @@
         "92"
       ],
       "destination": "tur"
+    },
+    "45.21252": {
+      "first": "09:30",
+      "last": "09:30",
+      "pings": 1,
+      "vehicles": [
+        "95"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21232": {
+      "first": "09:30",
+      "last": "09:30",
+      "pings": 1,
+      "vehicles": [
+        "93"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -187,6 +205,15 @@
         "77"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "3.3611": {
+      "first": "09:30",
+      "last": "09:30",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:1": {
@@ -270,6 +297,24 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "3.3197": {
+      "first": "09:30",
+      "last": "09:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "3.3198": {
+      "first": "09:30",
+      "last": "09:30",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "tur"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -305,6 +350,15 @@
     "3.16785": {
       "first": "08:31",
       "last": "08:31",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
+    },
+    "3.16787": {
+      "first": "09:30",
+      "last": "09:30",
       "pings": 1,
       "vehicles": [
         "150"
@@ -360,10 +414,28 @@
     },
     "3.3253": {
       "first": "09:00",
-      "last": "09:15",
-      "pings": 2,
+      "last": "09:30",
+      "pings": 3,
       "vehicles": [
         "188"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "3.19288": {
+      "first": "09:30",
+      "last": "09:30",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "52 CASA AGRONOMULUI"
+    },
+    "3.19306": {
+      "first": "09:30",
+      "last": "09:30",
+      "pings": 1,
+      "vehicles": [
+        "72"
       ],
       "destination": "28 VIISOARA"
     }
@@ -420,6 +492,15 @@
       "pings": 1,
       "vehicles": [
         "153"
+      ],
+      "destination": "77 C R VIVU"
+    },
+    "3.3306": {
+      "first": "09:30",
+      "last": "09:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
       ],
       "destination": "77 C R VIVU"
     }
@@ -495,6 +576,15 @@
         "151"
       ],
       "destination": "232 SARATA"
+    },
+    "3.3715": {
+      "first": "09:30",
+      "last": "09:30",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "84 AUTOGARA"
     }
   }
 }
