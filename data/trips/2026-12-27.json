@@ -201,6 +201,15 @@
         "95"
       ],
       "destination": "tur"
+    },
+    "45.21213": {
+      "first": "12:00",
+      "last": "12:00",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -304,6 +313,15 @@
         "77"
       ],
       "destination": "181 LOGOS"
+    },
+    "3.3599": {
+      "first": "12:00",
+      "last": "12:00",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "transmixt:1": {
@@ -477,6 +495,24 @@
         "159"
       ],
       "destination": "1 PASARELA"
+    },
+    "3.3208": {
+      "first": "12:00",
+      "last": "12:00",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "3.3207": {
+      "first": "12:00",
+      "last": "12:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -684,8 +720,8 @@
     },
     "3.3263": {
       "first": "11:45",
-      "last": "11:45",
-      "pings": 1,
+      "last": "12:00",
+      "pings": 2,
       "vehicles": [
         "72"
       ],
@@ -693,10 +729,19 @@
     },
     "3.19304": {
       "first": "11:45",
-      "last": "11:45",
-      "pings": 1,
+      "last": "12:00",
+      "pings": 2,
       "vehicles": [
         "197"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "3.19293": {
+      "first": "12:00",
+      "last": "12:00",
+      "pings": 1,
+      "vehicles": [
+        "188"
       ],
       "destination": "28 VIISOARA"
     }
@@ -825,6 +870,24 @@
       "pings": 2,
       "vehicles": [
         "154"
+      ],
+      "destination": "77 C R VIVU"
+    },
+    "3.3316": {
+      "first": "12:00",
+      "last": "12:00",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "3.3315": {
+      "first": "12:00",
+      "last": "12:00",
+      "pings": 1,
+      "vehicles": [
+        "153"
       ],
       "destination": "77 C R VIVU"
     }
