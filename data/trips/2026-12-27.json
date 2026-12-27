@@ -246,6 +246,24 @@
         "95"
       ],
       "destination": "tur"
+    },
+    "45.21237": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "93"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21215": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -603,6 +621,24 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "3.3213": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "3.3214": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "tur"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -623,6 +659,15 @@
         "27"
       ],
       "destination": "Nasaud Autogara"
+    },
+    "9.292": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "27"
+      ],
+      "destination": "Bistrita Autogara/Rodnei"
     }
   },
   "transmixt:16": {
@@ -697,6 +742,15 @@
         "150"
       ],
       "destination": "INTORS"
+    },
+    "3.16795": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
     }
   },
   "transmixt:2": {
@@ -900,12 +954,21 @@
     },
     "3.3269": {
       "first": "13:15",
-      "last": "13:15",
-      "pings": 1,
+      "last": "13:30",
+      "pings": 2,
       "vehicles": [
         "72"
       ],
       "destination": "107 DR SLATINITEI"
+    },
+    "3.19295": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "188"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:3": {
@@ -1088,6 +1151,15 @@
         "154"
       ],
       "destination": "69 SCHULLERWALD"
+    },
+    "3.3321": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "69 SCHULLERWALD"
     }
   },
   "transmixt:9": {
@@ -1113,6 +1185,15 @@
       "first": "09:00",
       "last": "10:15",
       "pings": 5,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "141 GHINDA"
+    },
+    "3.1668": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
       "vehicles": [
         "149"
       ],
@@ -1171,8 +1252,8 @@
     },
     "28.20614": {
       "first": "13:00",
-      "last": "13:15",
-      "pings": 2,
+      "last": "13:30",
+      "pings": 3,
       "vehicles": [
         "122"
       ],
