@@ -446,6 +446,33 @@
         "75"
       ],
       "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4603": {
+      "first": "09:15",
+      "last": "09:15",
+      "pings": 1,
+      "vehicles": [
+        "55"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4439": {
+      "first": "09:15",
+      "last": "09:15",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4438": {
+      "first": "09:15",
+      "last": "09:15",
+      "pings": 1,
+      "vehicles": [
+        "68"
+      ],
+      "destination": "12 STEFAN CEL MARE"
     }
   },
   "transmixt:2": {
@@ -766,8 +793,8 @@
     },
     "1.4867": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "186"
       ],
@@ -775,8 +802,8 @@
     },
     "1.4780": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "187"
       ],
@@ -784,8 +811,8 @@
     },
     "1.4781": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "193"
       ],
@@ -793,10 +820,28 @@
     },
     "1.4868": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "180"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "1.4869": {
+      "first": "09:15",
+      "last": "09:15",
+      "pings": 1,
+      "vehicles": [
+        "181"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4870": {
+      "first": "09:15",
+      "last": "09:15",
+      "pings": 1,
+      "vehicles": [
+        "182"
       ],
       "destination": "28 VIISOARA"
     }
@@ -1184,8 +1229,8 @@
     },
     "1.1311": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "34"
       ],
@@ -1197,6 +1242,33 @@
       "pings": 1,
       "vehicles": [
         "142"
+      ],
+      "destination": "77 C R VIVU"
+    },
+    "1.1313": {
+      "first": "09:15",
+      "last": "09:15",
+      "pings": 1,
+      "vehicles": [
+        "71"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "1.3693": {
+      "first": "09:15",
+      "last": "09:15",
+      "pings": 1,
+      "vehicles": [
+        "53"
+      ],
+      "destination": "77 C R VIVU"
+    },
+    "1.1245": {
+      "first": "09:15",
+      "last": "09:15",
+      "pings": 1,
+      "vehicles": [
+        "43"
       ],
       "destination": "77 C R VIVU"
     }
@@ -1244,8 +1316,8 @@
     },
     "25.20719": {
       "first": "08:30",
-      "last": "09:00",
-      "pings": 3,
+      "last": "09:15",
+      "pings": 4,
       "vehicles": [
         "107"
       ],
@@ -1264,8 +1336,8 @@
     },
     "25.20656": {
       "first": "08:00",
-      "last": "09:00",
-      "pings": 5,
+      "last": "09:15",
+      "pings": 6,
       "vehicles": [
         "121"
       ],
@@ -1472,8 +1544,8 @@
     },
     "1.21275": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "145"
       ],
@@ -1481,8 +1553,8 @@
     },
     "1.21299": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "67"
       ],
@@ -1681,8 +1753,8 @@
     },
     "1.21387": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "66"
       ],
@@ -1690,10 +1762,28 @@
     },
     "1.21361": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "141"
+      ],
+      "destination": "TUR"
+    },
+    "1.21332": {
+      "first": "09:15",
+      "last": "09:15",
+      "pings": 1,
+      "vehicles": [
+        "64"
+      ],
+      "destination": "66 AL ODOBESCU"
+    },
+    "1.21418": {
+      "first": "09:15",
+      "last": "09:15",
+      "pings": 1,
+      "vehicles": [
+        "49"
       ],
       "destination": "TUR"
     }
@@ -2018,8 +2108,8 @@
     },
     "8.279": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "4"
       ],
@@ -2232,12 +2322,30 @@
     },
     "1.21143": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "94"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "1.21170": {
+      "first": "09:15",
+      "last": "09:15",
+      "pings": 1,
+      "vehicles": [
+        "89"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "1.21191": {
+      "first": "09:15",
+      "last": "09:15",
+      "pings": 1,
+      "vehicles": [
+        "86"
+      ],
+      "destination": "tur"
     }
   },
   "ani-tour:818 Năsăud - Parva": {
@@ -2345,8 +2453,8 @@
     },
     "1.1172": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -2443,8 +2551,8 @@
     },
     "1.3386": {
       "first": "08:30",
-      "last": "09:00",
-      "pings": 3,
+      "last": "09:15",
+      "pings": 4,
       "vehicles": [
         "37"
       ],
@@ -2470,8 +2578,8 @@
     },
     "1.3434": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "61"
       ],
@@ -2501,8 +2609,8 @@
     },
     "8.331": {
       "first": "09:00",
-      "last": "09:00",
-      "pings": 1,
+      "last": "09:15",
+      "pings": 2,
       "vehicles": [
         "12"
       ],
@@ -2518,6 +2626,15 @@
         "170"
       ],
       "destination": "BISTRITA- MITA"
+    },
+    "52.21980": {
+      "first": "09:15",
+      "last": "09:15",
+      "pings": 1,
+      "vehicles": [
+        "170"
+      ],
+      "destination": "MITA- BISTRITA"
     }
   },
   "ani-tour:630 Năsăud - Suplai": {
