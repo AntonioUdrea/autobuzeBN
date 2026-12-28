@@ -121,8 +121,8 @@
     },
     "52.21956": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "199"
       ],
@@ -1376,8 +1376,8 @@
     },
     "1.4649": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -1389,6 +1389,24 @@
       "pings": 1,
       "vehicles": [
         "75"
+      ],
+      "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4650": {
+      "first": "18:15",
+      "last": "18:15",
+      "pings": 1,
+      "vehicles": [
+        "55"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4485": {
+      "first": "18:15",
+      "last": "18:15",
+      "pings": 1,
+      "vehicles": [
+        "157"
       ],
       "destination": "12 STEFAN CEL MARE"
     }
@@ -2440,8 +2458,8 @@
     },
     "1.4829": {
       "first": "17:45",
-      "last": "18:00",
-      "pings": 2,
+      "last": "18:15",
+      "pings": 3,
       "vehicles": [
         "187"
       ],
@@ -2449,8 +2467,8 @@
     },
     "1.4830": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "73"
       ],
@@ -2458,8 +2476,8 @@
     },
     "1.4831": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "185"
       ],
@@ -2467,8 +2485,8 @@
     },
     "1.4918": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "181"
       ],
@@ -3728,6 +3746,33 @@
         "143"
       ],
       "destination": "69 SCHULLERWALD"
+    },
+    "1.1353": {
+      "first": "18:15",
+      "last": "18:15",
+      "pings": 1,
+      "vehicles": [
+        "71"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "1.1351": {
+      "first": "18:15",
+      "last": "18:15",
+      "pings": 1,
+      "vehicles": [
+        "34"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "1.1282": {
+      "first": "18:15",
+      "last": "18:15",
+      "pings": 1,
+      "vehicles": [
+        "142"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:247 Beclean - Jimbor": {
@@ -3818,8 +3863,8 @@
     },
     "25.20722": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "107"
       ],
@@ -4469,8 +4514,8 @@
     },
     "1.21289": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "145"
       ],
@@ -4478,8 +4523,8 @@
     },
     "1.21314": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "67"
       ],
@@ -5326,8 +5371,8 @@
     },
     "1.21404": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "66"
       ],
@@ -5335,12 +5380,21 @@
     },
     "1.21379": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "141"
       ],
       "destination": "TUR"
+    },
+    "1.21348": {
+      "first": "18:15",
+      "last": "18:15",
+      "pings": 1,
+      "vehicles": [
+        "64"
+      ],
+      "destination": "66 AL ODOBESCU"
     }
   },
   "transmixt:10": {
@@ -5934,8 +5988,8 @@
     },
     "1.3874": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "149"
       ],
@@ -6097,6 +6151,15 @@
         "154"
       ],
       "destination": "104 STEFAN CEL MARE"
+    },
+    "1.1141": {
+      "first": "18:15",
+      "last": "18:15",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "141 GHINDA"
     }
   },
   "transmixt:244 Beclean - Cireșoaia": {
@@ -6329,8 +6392,8 @@
     },
     "8.275": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "27"
       ],
@@ -6521,6 +6584,15 @@
         "151"
       ],
       "destination": "84 AUTOGARA"
+    },
+    "1.3798": {
+      "first": "18:15",
+      "last": "18:15",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "186 LUCIAN BLAGA"
     }
   },
   "transmixt:140 Bistrița - Ciceu Poieni": {
@@ -6667,8 +6739,8 @@
     },
     "25.21679": {
       "first": "17:30",
-      "last": "18:00",
-      "pings": 3,
+      "last": "18:15",
+      "pings": 4,
       "vehicles": [
         "160"
       ],
@@ -7191,8 +7263,8 @@
     },
     "1.21204": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "91"
       ],
@@ -7200,12 +7272,21 @@
     },
     "1.21183": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "89"
       ],
       "destination": "tur"
+    },
+    "1.21159": {
+      "first": "18:15",
+      "last": "18:15",
+      "pings": 1,
+      "vehicles": [
+        "94"
+      ],
+      "destination": "UNIREA- VIISOARA"
     }
   },
   "ani-tour:818 Năsăud - Parva": {
@@ -7729,8 +7810,8 @@
     },
     "1.19203": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "152"
       ],
@@ -8032,8 +8113,8 @@
     },
     "1.3625": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "37"
       ],
