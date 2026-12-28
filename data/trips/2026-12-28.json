@@ -1670,6 +1670,24 @@
         "157"
       ],
       "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4665": {
+      "first": "22:00",
+      "last": "22:00",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.3640": {
+      "first": "22:00",
+      "last": "22:00",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "12 STEFAN CEL MARE"
     }
   },
   "transmixt:2": {
@@ -2957,6 +2975,24 @@
       "pings": 2,
       "vehicles": [
         "186"
+      ],
+      "destination": "53 AVICOLA"
+    },
+    "1.4934": {
+      "first": "22:00",
+      "last": "22:00",
+      "pings": 1,
+      "vehicles": [
+        "186"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "1.4847": {
+      "first": "22:00",
+      "last": "22:00",
+      "pings": 1,
+      "vehicles": [
+        "187"
       ],
       "destination": "53 AVICOLA"
     }
@@ -4493,6 +4529,15 @@
         "43"
       ],
       "destination": "77 C R VIVU"
+    },
+    "1.3685": {
+      "first": "22:00",
+      "last": "22:00",
+      "pings": 1,
+      "vehicles": [
+        "43"
+      ],
+      "destination": "69 SCHULLERWALD"
     }
   },
   "transmixt:247 Beclean - Jimbor": {
