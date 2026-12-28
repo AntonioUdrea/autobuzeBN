@@ -1991,5 +1991,8 @@
     "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:00","to":"08:45","polls":9,"directions":["Milas - Bistrita","Bistrita - Milas"],"trips":["29.21779","29.21778"]},{"route":"364 Bistrița - Milaș","from":"14:00","to":"17:15","polls":10,"directions":["Milas - Bistrita","Bistrita - Milas"],"trips":["29.21781","29.21780"]}],
     "transmixt:188": [{"route":"2","from":"08:31","to":"21:15","polls":38,"directions":["107 DR SLATINITEI","28 VIISOARA","52 CASA AGRONOMULUI","53 AVICOLA"],"trips":["3.5869","3.3253","3.3256","3.3259","3.19292","3.19293","3.19294","3.19295","3.3273","3.3276","3.19296","3.19297","3.5871","3.3288","3.3290","3.3293","3.3295","3.5873"]}],
     "transmixt:197": [{"route":"2","from":"08:00","to":"19:15","polls":37,"directions":["53 AVICOLA","28 VIISOARA","52 CASA AGRONOMULUI","107 DR SLATINITEI"],"trips":["3.5868","3.3251","3.19288","3.19302","3.19303","3.19304","3.3265","3.3268","3.19289","3.19290","3.3277","3.3280","3.3283","3.3286","3.19305","3.19291"]}]
+  },
+  "2026-12-28": {
+    "ani-tour:9": [{"route":"633 Bistrița - Săsarm","from":"05:01","to":"05:01","polls":1,"directions":["Bistrita Autogara/Rodnei"],"trips":["8.299"]}]
   }
 }
