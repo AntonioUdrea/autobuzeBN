@@ -1688,6 +1688,15 @@
         "70"
       ],
       "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4666": {
+      "first": "22:31",
+      "last": "22:31",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "transmixt:2": {
@@ -2995,6 +3004,24 @@
         "187"
       ],
       "destination": "53 AVICOLA"
+    },
+    "1.4848": {
+      "first": "22:31",
+      "last": "22:31",
+      "pings": 1,
+      "vehicles": [
+        "186"
+      ],
+      "destination": "53 AVICOLA"
+    },
+    "1.4935": {
+      "first": "22:31",
+      "last": "22:31",
+      "pings": 1,
+      "vehicles": [
+        "187"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:7": {
