@@ -2074,5 +2074,8 @@
     "transmixt:187": [{"route":"2","from":"06:15","to":"22:45","polls":55,"directions":["53 AVICOLA","28 VIISOARA","107 DR SLATINITEI","1 PASARELA"],"trips":["1.5360","1.4855","1.4772","1.4780","1.4871","1.4788","1.4937","1.4796","1.4886","1.4805","1.4896","1.4813","1.4904","1.4821","1.4912","1.4829","1.4920","1.4837","1.4927","1.4844","1.4933","1.4847","1.4935"]}],
     "transmixt:193": [{"route":"2","from":"05:30","to":"14:30","polls":36,"directions":["28 VIISOARA","53 AVICOLA","1 PASARELA","107 DR SLATINITEI"],"trips":["1.4849","1.4765","1.4856","1.4773","1.4864","1.4781","1.4872","1.4789","1.4936","1.4797","1.4887","1.4804","1.4895"]}],
     "transmixt:199": [{"route":"502 Bistrița - Mureșenii Bârgăului","from":"06:15","to":"08:30","polls":10,"directions":["MURESENII BARGAULUI- BISTRITA","BISTRITA- MURESENII BARGAULUI"],"trips":["52.21953","52.21961"]},{"route":"502 Bistrița - Mureșenii Bârgăului","from":"10:45","to":"11:15","polls":3,"directions":["MURESENII BARGAULUI- BISTRITA"],"trips":["52.21954"]},{"route":"502 Bistrița - Mureșenii Bârgăului","from":"13:30","to":"16:45","polls":13,"directions":["BISTRITA- MURESENII BARGAULUI","MURESENII BARGAULUI- BISTRITA"],"trips":["52.21962","52.21955","52.21963"]},{"route":"502 Bistrița - Mureșenii Bârgăului","from":"18:00","to":"18:45","polls":4,"directions":["MURESENII BARGAULUI- BISTRITA"],"trips":["52.21956"]},{"route":"502 Bistrița - Mureșenii Bârgăului","from":"20:30","to":"21:15","polls":4,"directions":["BISTRITA- MURESENII BARGAULUI"],"trips":["52.21964"]}]
+  },
+  "2026-12-29": {
+    "transmixt:164": [{"route":"358 Bistrița - Fântânele","from":"05:00","to":"05:00","polls":1,"directions":["Fintinele - Bistrita"],"trips":["52.21817"]}]
   }
 }
