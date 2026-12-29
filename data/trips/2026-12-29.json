@@ -9,5 +9,27 @@
       ],
       "destination": "Fintinele - Bistrita"
     }
+  },
+  "transmixt:502 Bistrița - Mureșenii Bârgăului": {
+    "52.21949": {
+      "first": "05:15",
+      "last": "05:15",
+      "pings": 1,
+      "vehicles": [
+        "199"
+      ],
+      "destination": "MURESENII BARGAULUI- BISTRITA"
+    }
+  },
+  "transmixt:363 Bistrița - Urmeniș": {
+    "50.21766": {
+      "first": "05:15",
+      "last": "05:15",
+      "pings": 1,
+      "vehicles": [
+        "167"
+      ],
+      "destination": "Urmenis - Bistrita"
+    }
   }
 }
