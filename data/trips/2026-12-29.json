@@ -1601,12 +1601,21 @@
     },
     "1.2564": {
       "first": "21:15",
-      "last": "21:15",
-      "pings": 1,
+      "last": "21:30",
+      "pings": 2,
       "vehicles": [
         "40"
       ],
       "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4663": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "transmixt:367 Bistrița - Pinticu": {
@@ -2970,6 +2979,15 @@
         "142"
       ],
       "destination": "77 C R VIVU"
+    },
+    "1.3683": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "142"
+      ],
+      "destination": "69 SCHULLERWALD"
     }
   },
   "transmixt:247 Beclean - Jimbor": {
@@ -4345,8 +4363,8 @@
     },
     "1.4933": {
       "first": "21:15",
-      "last": "21:15",
-      "pings": 1,
+      "last": "21:30",
+      "pings": 2,
       "vehicles": [
         "197"
       ],
@@ -5525,10 +5543,19 @@
     },
     "1.21410": {
       "first": "21:01",
-      "last": "21:15",
-      "pings": 2,
+      "last": "21:30",
+      "pings": 3,
       "vehicles": [
         "41"
+      ],
+      "destination": "181 LOGOS"
+    },
+    "1.21355": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "64"
       ],
       "destination": "181 LOGOS"
     }
@@ -7196,6 +7223,15 @@
         "149"
       ],
       "destination": "18 POLICLINICA"
+    },
+    "1.3881": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "18 POLICLINICA"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -7381,8 +7417,8 @@
     },
     "8.277": {
       "first": "21:01",
-      "last": "21:15",
-      "pings": 2,
+      "last": "21:30",
+      "pings": 3,
       "vehicles": [
         "4"
       ],
@@ -8245,6 +8281,24 @@
       "pings": 1,
       "vehicles": [
         "92"
+      ],
+      "destination": "tur"
+    },
+    "1.21166": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "1.21137": {
+      "first": "21:30",
+      "last": "21:30",
+      "pings": 1,
+      "vehicles": [
+        "95"
       ],
       "destination": "tur"
     }
