@@ -1652,6 +1652,15 @@
         "40"
       ],
       "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4666": {
+      "first": "22:30",
+      "last": "22:30",
+      "pings": 1,
+      "vehicles": [
+        "40"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "transmixt:367 Bistrița - Pinticu": {
@@ -4450,6 +4459,24 @@
         "197"
       ],
       "destination": "53 AVICOLA"
+    },
+    "1.4848": {
+      "first": "22:30",
+      "last": "22:30",
+      "pings": 1,
+      "vehicles": [
+        "72"
+      ],
+      "destination": "53 AVICOLA"
+    },
+    "1.4935": {
+      "first": "22:30",
+      "last": "22:30",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "ani-tour:808 Bistrița - Lunca Ilvei": {
