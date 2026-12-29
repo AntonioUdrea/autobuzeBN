@@ -1493,8 +1493,8 @@
     },
     "1.4657": {
       "first": "19:45",
-      "last": "19:45",
-      "pings": 1,
+      "last": "20:00",
+      "pings": 2,
       "vehicles": [
         "40"
       ],
@@ -1502,10 +1502,28 @@
     },
     "1.4492": {
       "first": "19:45",
-      "last": "19:45",
-      "pings": 1,
+      "last": "20:00",
+      "pings": 2,
       "vehicles": [
         "55"
+      ],
+      "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4658": {
+      "first": "20:00",
+      "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4493": {
+      "first": "20:00",
+      "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "157"
       ],
       "destination": "12 STEFAN CEL MARE"
     }
@@ -2802,8 +2820,8 @@
     },
     "1.1287": {
       "first": "19:45",
-      "last": "19:45",
-      "pings": 1,
+      "last": "20:00",
+      "pings": 2,
       "vehicles": [
         "156"
       ],
@@ -2811,10 +2829,19 @@
     },
     "1.3688": {
       "first": "19:45",
-      "last": "19:45",
-      "pings": 1,
+      "last": "20:00",
+      "pings": 2,
       "vehicles": [
         "71"
+      ],
+      "destination": "77 C R VIVU"
+    },
+    "1.1293": {
+      "first": "20:00",
+      "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "142"
       ],
       "destination": "77 C R VIVU"
     }
@@ -4066,12 +4093,48 @@
     },
     "1.4839": {
       "first": "19:45",
-      "last": "19:45",
-      "pings": 1,
+      "last": "20:00",
+      "pings": 2,
       "vehicles": [
         "74"
       ],
       "destination": "53 AVICOLA"
+    },
+    "1.4926": {
+      "first": "20:00",
+      "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "194"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4840": {
+      "first": "20:00",
+      "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "188"
+      ],
+      "destination": "107 DR SLATINITEI"
+    },
+    "1.4841": {
+      "first": "20:00",
+      "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "72"
+      ],
+      "destination": "53 AVICOLA"
+    },
+    "1.4927": {
+      "first": "20:00",
+      "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "ani-tour:808 Bistrița - Lunca Ilvei": {
@@ -4314,6 +4377,15 @@
         "154"
       ],
       "destination": "141 GHINDA"
+    },
+    "1.20469": {
+      "first": "20:00",
+      "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:13": {
@@ -5183,8 +5255,8 @@
     },
     "1.21351": {
       "first": "19:31",
-      "last": "19:45",
-      "pings": 2,
+      "last": "20:00",
+      "pings": 3,
       "vehicles": [
         "64"
       ],
@@ -5266,8 +5338,8 @@
     },
     "25.21723": {
       "first": "19:31",
-      "last": "19:45",
-      "pings": 2,
+      "last": "20:00",
+      "pings": 3,
       "vehicles": [
         "171"
       ],
@@ -5697,6 +5769,15 @@
         "145"
       ],
       "destination": "TUR"
+    },
+    "1.21293": {
+      "first": "20:00",
+      "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "145"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:474 Bistrița - Buduș": {
@@ -5944,6 +6025,15 @@
         "150"
       ],
       "destination": "232 SARATA"
+    },
+    "1.4012": {
+      "first": "20:00",
+      "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "ani-tour:807 Bistrița - Leșu Ilvei": {
@@ -6065,6 +6155,15 @@
         "62"
       ],
       "destination": "110 SLATINITA"
+    },
+    "1.906": {
+      "first": "20:00",
+      "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "62"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:1A": {
@@ -6791,6 +6890,15 @@
         "149"
       ],
       "destination": "18 POLICLINICA"
+    },
+    "1.3878": {
+      "first": "20:00",
+      "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "18 POLICLINICA"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -6967,8 +7075,8 @@
     },
     "8.276": {
       "first": "19:31",
-      "last": "19:45",
-      "pings": 2,
+      "last": "20:00",
+      "pings": 3,
       "vehicles": [
         "3"
       ],
@@ -7770,6 +7878,24 @@
         "95"
       ],
       "destination": "tur"
+    },
+    "1.21186": {
+      "first": "20:00",
+      "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "93"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "1.21163": {
+      "first": "20:00",
+      "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:364 Bistrița - Milaș": {
@@ -8394,6 +8520,24 @@
       "pings": 1,
       "vehicles": [
         "153"
+      ],
+      "destination": "DUS"
+    },
+    "1.20195": {
+      "first": "20:00",
+      "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "INTORS"
+    },
+    "1.20476": {
+      "first": "20:00",
+      "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "152"
       ],
       "destination": "DUS"
     }
