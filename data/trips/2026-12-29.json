@@ -2,8 +2,8 @@
   "transmixt:358 Bistrița - Fântânele": {
     "52.21817": {
       "first": "05:00",
-      "last": "05:00",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "164"
       ],
@@ -13,8 +13,8 @@
   "transmixt:502 Bistrița - Mureșenii Bârgăului": {
     "52.21949": {
       "first": "05:15",
-      "last": "05:30",
-      "pings": 2,
+      "last": "05:45",
+      "pings": 3,
       "vehicles": [
         "199"
       ],
@@ -24,8 +24,8 @@
   "transmixt:363 Bistrița - Urmeniș": {
     "50.21766": {
       "first": "05:15",
-      "last": "05:30",
-      "pings": 2,
+      "last": "05:45",
+      "pings": 3,
       "vehicles": [
         "167"
       ],
@@ -46,8 +46,8 @@
   "transmixt:367 Bistrița - Pinticu": {
     "52.21860": {
       "first": "05:30",
-      "last": "05:30",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "168"
       ],
@@ -57,10 +57,19 @@
   "transmixt:3": {
     "1.1229": {
       "first": "05:30",
-      "last": "05:30",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "34"
+      ],
+      "destination": "77 C R VIVU"
+    },
+    "1.1231": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "71"
       ],
       "destination": "77 C R VIVU"
     }
@@ -68,8 +77,8 @@
   "transmixt:247 Beclean - Jimbor": {
     "52.21811": {
       "first": "05:30",
-      "last": "05:30",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "161"
       ],
@@ -79,23 +88,65 @@
   "transmixt:2": {
     "1.4849": {
       "first": "05:30",
-      "last": "05:30",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "194"
       ],
       "destination": "28 VIISOARA"
+    },
+    "1.4762": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "188"
+      ],
+      "destination": "53 AVICOLA"
     }
   },
   "ani-tour:808 Bistrița - Lunca Ilvei": {
     "8.335": {
       "first": "05:30",
-      "last": "05:30",
-      "pings": 1,
+      "last": "05:45",
+      "pings": 2,
       "vehicles": [
         "1"
       ],
       "destination": "Bistrita Autogara/Rodnei"
+    }
+  },
+  "transmixt:493 Bistrița - Gledin": {
+    "25.20717": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "107"
+      ],
+      "destination": "GLEDIN- BISTRITA"
+    }
+  },
+  "transmixt:911 Bistrița - Șanț": {
+    "25.20654": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "119"
+      ],
+      "destination": "SANT- BISTRITA"
+    }
+  },
+  "transmixt:9": {
+    "1.4016": {
+      "first": "05:45",
+      "last": "05:45",
+      "pings": 1,
+      "vehicles": [
+        "61"
+      ],
+      "destination": "141 GHINDA"
     }
   }
 }
