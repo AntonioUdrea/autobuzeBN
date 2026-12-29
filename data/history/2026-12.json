@@ -2076,8 +2076,14 @@
     "transmixt:199": [{"route":"502 Bistrița - Mureșenii Bârgăului","from":"06:15","to":"08:30","polls":10,"directions":["MURESENII BARGAULUI- BISTRITA","BISTRITA- MURESENII BARGAULUI"],"trips":["52.21953","52.21961"]},{"route":"502 Bistrița - Mureșenii Bârgăului","from":"10:45","to":"11:15","polls":3,"directions":["MURESENII BARGAULUI- BISTRITA"],"trips":["52.21954"]},{"route":"502 Bistrița - Mureșenii Bârgăului","from":"13:30","to":"16:45","polls":13,"directions":["BISTRITA- MURESENII BARGAULUI","MURESENII BARGAULUI- BISTRITA"],"trips":["52.21962","52.21955","52.21963"]},{"route":"502 Bistrița - Mureșenii Bârgăului","from":"18:00","to":"18:45","polls":4,"directions":["MURESENII BARGAULUI- BISTRITA"],"trips":["52.21956"]},{"route":"502 Bistrița - Mureșenii Bârgăului","from":"20:30","to":"21:15","polls":4,"directions":["BISTRITA- MURESENII BARGAULUI"],"trips":["52.21964"]}]
   },
   "2026-12-29": {
+    "ani-tour:1": [{"route":"808 Bistrița - Lunca Ilvei","from":"05:30","to":"05:30","polls":1,"directions":["Bistrita Autogara/Rodnei"],"trips":["8.335"]}],
+    "transmixt:34": [{"route":"3","from":"05:30","to":"05:30","polls":1,"directions":["77 C R VIVU"],"trips":["1.1229"]}],
+    "transmixt:159": [{"route":"1","from":"05:30","to":"05:30","polls":1,"directions":["1 PASARELA"],"trips":["1.4583"]}],
+    "transmixt:161": [{"route":"247 Beclean - Jimbor","from":"05:30","to":"05:30","polls":1,"directions":["Jimbor - Beclean"],"trips":["52.21811"]}],
     "transmixt:164": [{"route":"358 Bistrița - Fântânele","from":"05:00","to":"05:00","polls":1,"directions":["Fintinele - Bistrita"],"trips":["52.21817"]}],
-    "transmixt:167": [{"route":"363 Bistrița - Urmeniș","from":"05:15","to":"05:15","polls":1,"directions":["Urmenis - Bistrita"],"trips":["50.21766"]}],
-    "transmixt:199": [{"route":"502 Bistrița - Mureșenii Bârgăului","from":"05:15","to":"05:15","polls":1,"directions":["MURESENII BARGAULUI- BISTRITA"],"trips":["52.21949"]}]
+    "transmixt:167": [{"route":"363 Bistrița - Urmeniș","from":"05:15","to":"05:30","polls":2,"directions":["Urmenis - Bistrita"],"trips":["50.21766"]}],
+    "transmixt:168": [{"route":"367 Bistrița - Pinticu","from":"05:30","to":"05:30","polls":1,"directions":["Pinticu - Bistrita"],"trips":["52.21860"]}],
+    "transmixt:194": [{"route":"2","from":"05:30","to":"05:30","polls":1,"directions":["28 VIISOARA"],"trips":["1.4849"]}],
+    "transmixt:199": [{"route":"502 Bistrița - Mureșenii Bârgăului","from":"05:15","to":"05:30","polls":2,"directions":["MURESENII BARGAULUI- BISTRITA"],"trips":["52.21949"]}]
   }
 }
