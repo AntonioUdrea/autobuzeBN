@@ -49,8 +49,8 @@
     },
     "52.21954": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "199"
       ],
@@ -548,10 +548,37 @@
     },
     "1.4445": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "159"
+      ],
+      "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4611": {
+      "first": "10:45",
+      "last": "10:45",
+      "pings": 1,
+      "vehicles": [
+        "68"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4610": {
+      "first": "10:45",
+      "last": "10:45",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4446": {
+      "first": "10:45",
+      "last": "10:45",
+      "pings": 1,
+      "vehicles": [
+        "55"
       ],
       "destination": "12 STEFAN CEL MARE"
     }
@@ -1018,8 +1045,8 @@
     },
     "1.4875": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "186"
       ],
@@ -1027,8 +1054,8 @@
     },
     "1.4788": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "187"
       ],
@@ -1036,8 +1063,8 @@
     },
     "1.4789": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "193"
       ],
@@ -1045,10 +1072,28 @@
     },
     "1.4876": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "180"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "1.4877": {
+      "first": "10:45",
+      "last": "10:45",
+      "pings": 1,
+      "vehicles": [
+        "181"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4878": {
+      "first": "10:45",
+      "last": "10:45",
+      "pings": 1,
+      "vehicles": [
+        "182"
       ],
       "destination": "28 VIISOARA"
     }
@@ -1524,10 +1569,37 @@
     },
     "1.3695": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "53"
+      ],
+      "destination": "77 C R VIVU"
+    },
+    "1.1314": {
+      "first": "10:45",
+      "last": "10:45",
+      "pings": 1,
+      "vehicles": [
+        "143"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "1.1317": {
+      "first": "10:45",
+      "last": "10:45",
+      "pings": 1,
+      "vehicles": [
+        "40"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "1.1256": {
+      "first": "10:45",
+      "last": "10:45",
+      "pings": 1,
+      "vehicles": [
+        "71"
       ],
       "destination": "77 C R VIVU"
     }
@@ -1952,10 +2024,37 @@
     },
     "1.21335": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "64"
+      ],
+      "destination": "TUR"
+    },
+    "1.21420": {
+      "first": "10:45",
+      "last": "10:45",
+      "pings": 1,
+      "vehicles": [
+        "62"
+      ],
+      "destination": "66 AL ODOBESCU"
+    },
+    "1.21390": {
+      "first": "10:45",
+      "last": "10:45",
+      "pings": 1,
+      "vehicles": [
+        "66"
+      ],
+      "destination": "66 AL ODOBESCU"
+    },
+    "1.21365": {
+      "first": "10:45",
+      "last": "10:45",
+      "pings": 1,
+      "vehicles": [
+        "141"
       ],
       "destination": "TUR"
     }
@@ -2107,8 +2206,8 @@
     },
     "1.21302": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "67"
       ],
@@ -2116,8 +2215,8 @@
     },
     "1.21278": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "145"
       ],
@@ -2210,8 +2309,8 @@
     },
     "1.21455": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "28"
       ],
@@ -2401,8 +2500,8 @@
     },
     "1.3862": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "149"
       ],
@@ -2553,8 +2652,8 @@
     },
     "8.269": {
       "first": "10:15",
-      "last": "10:30",
-      "pings": 2,
+      "last": "10:45",
+      "pings": 3,
       "vehicles": [
         "4"
       ],
@@ -2562,8 +2661,8 @@
     },
     "8.267": {
       "first": "10:15",
-      "last": "10:30",
-      "pings": 2,
+      "last": "10:45",
+      "pings": 3,
       "vehicles": [
         "27"
       ],
@@ -2835,8 +2934,8 @@
     },
     "1.21118": {
       "first": "10:15",
-      "last": "10:30",
-      "pings": 2,
+      "last": "10:45",
+      "pings": 3,
       "vehicles": [
         "95"
       ],
@@ -2844,12 +2943,30 @@
     },
     "1.21146": {
       "first": "10:30",
-      "last": "10:30",
-      "pings": 1,
+      "last": "10:45",
+      "pings": 2,
       "vehicles": [
         "90"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "1.21172": {
+      "first": "10:45",
+      "last": "10:45",
+      "pings": 1,
+      "vehicles": [
+        "89"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "1.21193": {
+      "first": "10:45",
+      "last": "10:45",
+      "pings": 1,
+      "vehicles": [
+        "86"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:476 Bistrița - Budacu de Sus (via Satu Nou)": {
@@ -2903,6 +3020,15 @@
         "7"
       ],
       "destination": "Bistrita Autogara/Rodnei"
+    },
+    "8.294": {
+      "first": "10:45",
+      "last": "10:45",
+      "pings": 1,
+      "vehicles": [
+        "7"
+      ],
+      "destination": "Suplai"
     }
   },
   "ani-tour:721 Bistrița - Dealul Ștefăniței": {
