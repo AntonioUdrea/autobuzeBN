@@ -136,6 +136,15 @@
         "116"
       ],
       "destination": "BISTRITA- MURESENII BARGAULUI"
+    },
+    "52.21964": {
+      "first": "20:31",
+      "last": "20:31",
+      "pings": 1,
+      "vehicles": [
+        "199"
+      ],
+      "destination": "BISTRITA- MURESENII BARGAULUI"
     }
   },
   "transmixt:363 Bistrița - Urmeniș": {
@@ -1520,8 +1529,8 @@
     },
     "1.4659": {
       "first": "20:15",
-      "last": "20:15",
-      "pings": 1,
+      "last": "20:31",
+      "pings": 2,
       "vehicles": [
         "55"
       ],
@@ -1529,10 +1538,28 @@
     },
     "1.4494": {
       "first": "20:15",
-      "last": "20:15",
-      "pings": 1,
+      "last": "20:31",
+      "pings": 2,
       "vehicles": [
         "70"
+      ],
+      "destination": "12 STEFAN CEL MARE"
+    },
+    "1.4660": {
+      "first": "20:31",
+      "last": "20:31",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4495": {
+      "first": "20:31",
+      "last": "20:31",
+      "pings": 1,
+      "vehicles": [
+        "159"
       ],
       "destination": "12 STEFAN CEL MARE"
     }
@@ -2827,8 +2854,8 @@
     },
     "1.4842": {
       "first": "20:15",
-      "last": "20:15",
-      "pings": 1,
+      "last": "20:31",
+      "pings": 2,
       "vehicles": [
         "181"
       ],
@@ -2836,12 +2863,30 @@
     },
     "1.4929": {
       "first": "20:15",
-      "last": "20:15",
-      "pings": 1,
+      "last": "20:31",
+      "pings": 2,
       "vehicles": [
         "185"
       ],
       "destination": "28 VIISOARA"
+    },
+    "1.4930": {
+      "first": "20:31",
+      "last": "20:31",
+      "pings": 1,
+      "vehicles": [
+        "180"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4843": {
+      "first": "20:31",
+      "last": "20:31",
+      "pings": 1,
+      "vehicles": [
+        "193"
+      ],
+      "destination": "107 DR SLATINITEI"
     }
   },
   "transmixt:3": {
@@ -4215,10 +4260,28 @@
     },
     "1.1355": {
       "first": "20:15",
-      "last": "20:15",
-      "pings": 1,
+      "last": "20:31",
+      "pings": 2,
       "vehicles": [
         "142"
+      ],
+      "destination": "77 C R VIVU"
+    },
+    "1.1359": {
+      "first": "20:31",
+      "last": "20:31",
+      "pings": 1,
+      "vehicles": [
+        "40"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "1.3678": {
+      "first": "20:31",
+      "last": "20:31",
+      "pings": 1,
+      "vehicles": [
+        "74"
       ],
       "destination": "77 C R VIVU"
     }
@@ -5408,8 +5471,8 @@
     },
     "1.21408": {
       "first": "20:00",
-      "last": "20:15",
-      "pings": 2,
+      "last": "20:31",
+      "pings": 3,
       "vehicles": [
         "66"
       ],
@@ -5423,6 +5486,15 @@
         "64"
       ],
       "destination": "66 AL ODOBESCU"
+    },
+    "1.21353": {
+      "first": "20:31",
+      "last": "20:31",
+      "pings": 1,
+      "vehicles": [
+        "64"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:8": {
@@ -6587,6 +6659,15 @@
     "1.3878": {
       "first": "20:00",
       "last": "20:00",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "18 POLICLINICA"
+    },
+    "1.3879": {
+      "first": "20:31",
+      "last": "20:31",
       "pings": 1,
       "vehicles": [
         "149"
@@ -7881,6 +7962,24 @@
         "95"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "1.21164": {
+      "first": "20:31",
+      "last": "20:31",
+      "pings": 1,
+      "vehicles": [
+        "90"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "1.21187": {
+      "first": "20:31",
+      "last": "20:31",
+      "pings": 1,
+      "vehicles": [
+        "89"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:476 Bistrița - Budacu de Sus (via Satu Nou)": {
@@ -8559,8 +8658,8 @@
     },
     "1.20476": {
       "first": "20:00",
-      "last": "20:15",
-      "pings": 2,
+      "last": "20:31",
+      "pings": 3,
       "vehicles": [
         "152"
       ],
