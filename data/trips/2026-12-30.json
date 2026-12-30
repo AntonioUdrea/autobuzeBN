@@ -1607,6 +1607,24 @@
         "157"
       ],
       "destination": "1 PASARELA"
+    },
+    "1.4664": {
+      "first": "21:45",
+      "last": "21:45",
+      "pings": 1,
+      "vehicles": [
+        "70"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4499": {
+      "first": "21:45",
+      "last": "21:45",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "12 STEFAN CEL MARE"
     }
   },
   "transmixt:2": {
@@ -2971,12 +2989,21 @@
     },
     "1.4933": {
       "first": "21:15",
-      "last": "21:31",
-      "pings": 2,
+      "last": "21:45",
+      "pings": 3,
       "vehicles": [
         "187"
       ],
       "destination": "28 VIISOARA"
+    },
+    "1.4846": {
+      "first": "21:45",
+      "last": "21:45",
+      "pings": 1,
+      "vehicles": [
+        "186"
+      ],
+      "destination": "53 AVICOLA"
     }
   },
   "transmixt:3": {
@@ -4417,6 +4444,24 @@
       "pings": 1,
       "vehicles": [
         "74"
+      ],
+      "destination": "77 C R VIVU"
+    },
+    "1.3681": {
+      "first": "21:45",
+      "last": "21:45",
+      "pings": 1,
+      "vehicles": [
+        "74"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "1.3684": {
+      "first": "21:45",
+      "last": "21:45",
+      "pings": 1,
+      "vehicles": [
+        "40"
       ],
       "destination": "77 C R VIVU"
     }
@@ -6856,8 +6901,8 @@
     },
     "1.3881": {
       "first": "21:31",
-      "last": "21:31",
-      "pings": 1,
+      "last": "21:45",
+      "pings": 2,
       "vehicles": [
         "149"
       ],
@@ -8208,8 +8253,8 @@
     },
     "1.21166": {
       "first": "21:31",
-      "last": "21:31",
-      "pings": 1,
+      "last": "21:45",
+      "pings": 2,
       "vehicles": [
         "90"
       ],
