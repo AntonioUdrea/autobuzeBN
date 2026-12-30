@@ -139,8 +139,8 @@
     },
     "52.21964": {
       "first": "20:31",
-      "last": "20:45",
-      "pings": 2,
+      "last": "21:00",
+      "pings": 3,
       "vehicles": [
         "199"
       ],
@@ -1565,10 +1565,19 @@
     },
     "1.4661": {
       "first": "20:45",
-      "last": "20:45",
-      "pings": 1,
+      "last": "21:00",
+      "pings": 2,
       "vehicles": [
         "70"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4662": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
       ],
       "destination": "1 PASARELA"
     }
@@ -2890,8 +2899,8 @@
     },
     "1.4843": {
       "first": "20:31",
-      "last": "20:45",
-      "pings": 2,
+      "last": "21:00",
+      "pings": 3,
       "vehicles": [
         "193"
       ],
@@ -2899,8 +2908,8 @@
     },
     "1.4844": {
       "first": "20:45",
-      "last": "20:45",
-      "pings": 1,
+      "last": "21:00",
+      "pings": 2,
       "vehicles": [
         "187"
       ],
@@ -2908,12 +2917,30 @@
     },
     "1.4931": {
       "first": "20:45",
-      "last": "20:45",
-      "pings": 1,
+      "last": "21:00",
+      "pings": 2,
       "vehicles": [
         "186"
       ],
       "destination": "28 VIISOARA"
+    },
+    "1.4932": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "181"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "1.4845": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "185"
+      ],
+      "destination": "53 AVICOLA"
     }
   },
   "transmixt:3": {
@@ -4314,12 +4341,30 @@
     },
     "1.1291": {
       "first": "20:45",
-      "last": "20:45",
-      "pings": 1,
+      "last": "21:00",
+      "pings": 2,
       "vehicles": [
         "142"
       ],
       "destination": "69 SCHULLERWALD"
+    },
+    "1.3679": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "74"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "1.3682": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "40"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:247 Beclean - Jimbor": {
@@ -5525,8 +5570,8 @@
     },
     "1.21353": {
       "first": "20:31",
-      "last": "20:45",
-      "pings": 2,
+      "last": "21:00",
+      "pings": 3,
       "vehicles": [
         "64"
       ],
@@ -5540,6 +5585,15 @@
         "66"
       ],
       "destination": "66 AL ODOBESCU"
+    },
+    "1.21410": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "66"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "transmixt:8": {
@@ -6718,6 +6772,15 @@
         "149"
       ],
       "destination": "18 POLICLINICA"
+    },
+    "1.3880": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "18 POLICLINICA"
     }
   },
   "transmixt:7": {
@@ -7138,6 +7201,15 @@
       "pings": 3,
       "vehicles": [
         "3"
+      ],
+      "destination": "Nasaud Autogara"
+    },
+    "8.277": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "4"
       ],
       "destination": "Nasaud Autogara"
     }
@@ -8032,6 +8104,24 @@
       "pings": 1,
       "vehicles": [
         "95"
+      ],
+      "destination": "tur"
+    },
+    "1.21136": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "95"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "1.21165": {
+      "first": "21:00",
+      "last": "21:00",
+      "pings": 1,
+      "vehicles": [
+        "90"
       ],
       "destination": "tur"
     }
