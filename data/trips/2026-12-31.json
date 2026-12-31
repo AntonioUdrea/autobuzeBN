@@ -1187,8 +1187,8 @@
     },
     "1.1344": {
       "first": "16:45",
-      "last": "16:45",
-      "pings": 1,
+      "last": "17:00",
+      "pings": 2,
       "vehicles": [
         "143"
       ],
@@ -2289,10 +2289,19 @@
     },
     "1.4643": {
       "first": "16:45",
-      "last": "16:45",
-      "pings": 1,
+      "last": "17:00",
+      "pings": 2,
       "vehicles": [
         "70"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4644": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
       ],
       "destination": "1 PASARELA"
     }
@@ -3399,6 +3408,15 @@
         "74"
       ],
       "destination": "53 AVICOLA"
+    },
+    "1.4912": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "ani-tour:808 Bistrița - Lunca Ilvei": {
@@ -4208,6 +4226,24 @@
         "66"
       ],
       "destination": "66 AL ODOBESCU"
+    },
+    "1.21402": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "66"
+      ],
+      "destination": "TUR"
+    },
+    "1.21377": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "141"
+      ],
+      "destination": "TUR"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
@@ -4626,6 +4662,15 @@
       "pings": 1,
       "vehicles": [
         "145"
+      ],
+      "destination": "125 SIGMIR"
+    },
+    "1.21312": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "67"
       ],
       "destination": "125 SIGMIR"
     }
@@ -5486,6 +5531,15 @@
         "149"
       ],
       "destination": "18 POLICLINICA"
+    },
+    "1.3872": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "18 POLICLINICA"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -5632,6 +5686,15 @@
         "27"
       ],
       "destination": "Bistrita Autogara/Rodnei"
+    },
+    "8.274": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "4"
+      ],
+      "destination": "Nasaud Autogara"
     }
   },
   "ani-tour:807 Bistrița - Leșu Ilvei": {
@@ -6327,8 +6390,8 @@
     },
     "8.295": {
       "first": "16:30",
-      "last": "16:45",
-      "pings": 2,
+      "last": "17:00",
+      "pings": 3,
       "vehicles": [
         "7"
       ],
@@ -6423,8 +6486,8 @@
     },
     "1.21320": {
       "first": "16:15",
-      "last": "16:45",
-      "pings": 2,
+      "last": "17:00",
+      "pings": 3,
       "vehicles": [
         "154"
       ],
@@ -6672,6 +6735,15 @@
       "pings": 1,
       "vehicles": [
         "153"
+      ],
+      "destination": "DUS"
+    },
+    "1.5268": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "77"
       ],
       "destination": "DUS"
     }
