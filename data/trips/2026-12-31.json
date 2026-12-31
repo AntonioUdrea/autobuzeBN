@@ -1187,8 +1187,8 @@
     },
     "1.1344": {
       "first": "16:45",
-      "last": "17:00",
-      "pings": 2,
+      "last": "17:15",
+      "pings": 3,
       "vehicles": [
         "143"
       ],
@@ -2304,6 +2304,15 @@
         "159"
       ],
       "destination": "1 PASARELA"
+    },
+    "1.4480": {
+      "first": "17:15",
+      "last": "17:15",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "12 STEFAN CEL MARE"
     }
   },
   "transmixt:247 Beclean - Jimbor": {
@@ -3411,10 +3420,28 @@
     },
     "1.4912": {
       "first": "17:00",
-      "last": "17:00",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "197"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "1.4913": {
+      "first": "17:15",
+      "last": "17:15",
+      "pings": 1,
+      "vehicles": [
+        "73"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "1.4914": {
+      "first": "17:15",
+      "last": "17:15",
+      "pings": 1,
+      "vehicles": [
+        "74"
       ],
       "destination": "28 VIISOARA"
     }
@@ -4244,6 +4271,15 @@
         "141"
       ],
       "destination": "TUR"
+    },
+    "1.21378": {
+      "first": "17:15",
+      "last": "17:15",
+      "pings": 1,
+      "vehicles": [
+        "141"
+      ],
+      "destination": "66 AL ODOBESCU"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
@@ -4667,8 +4703,8 @@
     },
     "1.21312": {
       "first": "17:00",
-      "last": "17:00",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "67"
       ],
@@ -4967,6 +5003,15 @@
         "28"
       ],
       "destination": "232 SARATA"
+    },
+    "1.988": {
+      "first": "17:15",
+      "last": "17:15",
+      "pings": 1,
+      "vehicles": [
+        "28"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:1A": {
@@ -5068,6 +5113,15 @@
         "154"
       ],
       "destination": "104 STEFAN CEL MARE"
+    },
+    "1.1140": {
+      "first": "17:15",
+      "last": "17:15",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "141 GHINDA"
     }
   },
   "transmixt:244 Beclean - Cireșoaia": {
@@ -5534,8 +5588,8 @@
     },
     "1.3872": {
       "first": "17:00",
-      "last": "17:00",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "149"
       ],
@@ -5689,8 +5743,8 @@
     },
     "8.274": {
       "first": "17:00",
-      "last": "17:00",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "4"
       ],
@@ -6390,8 +6444,8 @@
     },
     "8.295": {
       "first": "16:30",
-      "last": "17:00",
-      "pings": 3,
+      "last": "17:15",
+      "pings": 4,
       "vehicles": [
         "7"
       ],
