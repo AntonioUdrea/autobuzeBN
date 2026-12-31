@@ -3444,6 +3444,15 @@
         "74"
       ],
       "destination": "28 VIISOARA"
+    },
+    "1.4917": {
+      "first": "18:00",
+      "last": "18:00",
+      "pings": 1,
+      "vehicles": [
+        "182"
+      ],
+      "destination": "1 PASARELA"
     }
   },
   "ani-tour:808 Bistrița - Lunca Ilvei": {
@@ -5765,6 +5774,15 @@
       "pings": 2,
       "vehicles": [
         "4"
+      ],
+      "destination": "Nasaud Autogara"
+    },
+    "8.275": {
+      "first": "18:00",
+      "last": "18:00",
+      "pings": 1,
+      "vehicles": [
+        "27"
       ],
       "destination": "Nasaud Autogara"
     }
