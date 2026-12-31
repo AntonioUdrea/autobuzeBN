@@ -156,6 +156,15 @@
         "199"
       ],
       "destination": "MURESENII BARGAULUI- BISTRITA"
+    },
+    "52.21960": {
+      "first": "18:30",
+      "last": "18:30",
+      "pings": 1,
+      "vehicles": [
+        "199"
+      ],
+      "destination": "BISTRITA- MURESENII BARGAULUI"
     }
   },
   "transmixt:3": {
@@ -3447,8 +3456,8 @@
     },
     "1.4917": {
       "first": "18:00",
-      "last": "18:15",
-      "pings": 2,
+      "last": "18:30",
+      "pings": 3,
       "vehicles": [
         "182"
       ],
