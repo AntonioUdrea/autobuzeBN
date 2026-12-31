@@ -8,6 +8,15 @@
       "Fintinele - Bistrita",
       1,
       "52.21817"
+    ],
+    [
+      "05:31",
+      47.01844,
+      24.32273,
+      "358 Bistrița - Fântânele",
+      "Fintinele - Bistrita",
+      -172,
+      "52.21817"
     ]
   ],
   "ani-tour:9": [
@@ -28,6 +37,15 @@
       "Bistrita Autogara/Rodnei",
       -1096,
       "8.299"
+    ],
+    [
+      "05:31",
+      47.28353,
+      24.41358,
+      "633 Bistrița - Săsarm",
+      "Bistrita Autogara/Rodnei",
+      -901,
+      "8.299"
     ]
   ],
   "transmixt:199": [
@@ -39,6 +57,103 @@
       "MURESENII BARGAULUI- BISTRITA",
       98,
       "52.21949"
+    ],
+    [
+      "05:31",
+      47.212,
+      24.67923,
+      "502 Bistrița - Mureșenii Bârgăului",
+      "MURESENII BARGAULUI- BISTRITA",
+      -352,
+      "52.21949"
+    ]
+  ],
+  "transmixt:156": [
+    [
+      "05:31",
+      47.13415,
+      24.5081,
+      "3",
+      "69 SCHULLERWALD",
+      6,
+      "1.1228"
+    ]
+  ],
+  "transmixt:8": [
+    [
+      "05:31",
+      47.10326,
+      24.61095,
+      "476 Bistrița - Budacu de Sus (via Satu Nou)",
+      "RETUR",
+      -391,
+      "52.21933"
+    ]
+  ],
+  "transmixt:34": [
+    [
+      "05:31",
+      47.12938,
+      24.46882,
+      "3",
+      "77 C R VIVU",
+      38,
+      "1.1229"
+    ]
+  ],
+  "transmixt:157": [
+    [
+      "05:31",
+      47.11737,
+      24.46771,
+      "1",
+      "12 STEFAN CEL MARE",
+      70,
+      "1.20510"
+    ]
+  ],
+  "transmixt:161": [
+    [
+      "05:31",
+      46.9399,
+      24.19527,
+      "247 Beclean - Jimbor",
+      "Jimbor - Beclean",
+      114,
+      "52.21811"
+    ]
+  ],
+  "transmixt:167": [
+    [
+      "05:31",
+      46.79088,
+      24.34938,
+      "363 Bistrița - Urmeniș",
+      "Urmenis - Bistrita",
+      -653,
+      "50.21766"
+    ]
+  ],
+  "transmixt:194": [
+    [
+      "05:31",
+      47.17348,
+      24.53712,
+      "2",
+      "28 VIISOARA",
+      67,
+      "1.4849"
+    ]
+  ],
+  "ani-tour:1": [
+    [
+      "05:31",
+      47.35967,
+      24.98442,
+      "808 Bistrița - Lunca Ilvei",
+      "Bistrita Autogara/Rodnei",
+      53,
+      "8.335"
     ]
   ]
 }
