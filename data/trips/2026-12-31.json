@@ -1187,8 +1187,8 @@
     },
     "1.1344": {
       "first": "16:45",
-      "last": "17:15",
-      "pings": 3,
+      "last": "17:30",
+      "pings": 4,
       "vehicles": [
         "143"
       ],
@@ -3429,8 +3429,8 @@
     },
     "1.4913": {
       "first": "17:15",
-      "last": "17:15",
-      "pings": 1,
+      "last": "17:30",
+      "pings": 2,
       "vehicles": [
         "73"
       ],
@@ -3438,8 +3438,8 @@
     },
     "1.4914": {
       "first": "17:15",
-      "last": "17:15",
-      "pings": 1,
+      "last": "17:30",
+      "pings": 2,
       "vehicles": [
         "74"
       ],
@@ -4709,6 +4709,15 @@
         "67"
       ],
       "destination": "125 SIGMIR"
+    },
+    "1.21313": {
+      "first": "17:30",
+      "last": "17:30",
+      "pings": 1,
+      "vehicles": [
+        "67"
+      ],
+      "destination": "RETUR"
     }
   },
   "transmixt:474 Bistrița - Buduș": {
@@ -5006,8 +5015,8 @@
     },
     "1.988": {
       "first": "17:15",
-      "last": "17:15",
-      "pings": 1,
+      "last": "17:30",
+      "pings": 2,
       "vehicles": [
         "28"
       ],
@@ -5122,6 +5131,15 @@
         "154"
       ],
       "destination": "141 GHINDA"
+    },
+    "1.1154": {
+      "first": "17:30",
+      "last": "17:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "104 STEFAN CEL MARE"
     }
   },
   "transmixt:244 Beclean - Cireșoaia": {
@@ -6444,8 +6462,8 @@
     },
     "8.295": {
       "first": "16:30",
-      "last": "17:15",
-      "pings": 4,
+      "last": "17:30",
+      "pings": 5,
       "vehicles": [
         "7"
       ],
