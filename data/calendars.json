@@ -43,7 +43,9 @@
     0,
     1
    ],
-   "exceptions": {}
+   "exceptions": {
+    "2027-01-02": 1
+   }
   },
   "7": {
    "name": "D sărbătoare local",
@@ -83,7 +85,8 @@
     1
    ],
    "exceptions": {
-    "2026-12-26": 1
+    "2026-12-26": 1,
+    "2027-01-02": 1
    }
   },
   "29": {
@@ -97,7 +100,9 @@
     1,
     1
    ],
-   "exceptions": {}
+   "exceptions": {
+    "2027-01-02": 1
+   }
   },
   "45": {
    "name": "S-D local",
@@ -110,7 +115,9 @@
     1,
     1
    ],
-   "exceptions": {}
+   "exceptions": {
+    "2027-01-02": 1
+   }
   },
   "47": {
    "name": "L-V local Scoala",
