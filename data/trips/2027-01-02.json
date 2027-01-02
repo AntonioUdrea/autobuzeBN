@@ -55,6 +55,15 @@
         "165"
       ],
       "destination": "RETUR"
+    },
+    "29.22042": {
+      "first": "16:00",
+      "last": "16:00",
+      "pings": 1,
+      "vehicles": [
+        "165"
+      ],
+      "destination": "TUR"
     }
   },
   "transmixt:364 Bistrița - Milaș": {
@@ -84,6 +93,15 @@
         "169"
       ],
       "destination": "Milas - Bistrita"
+    },
+    "29.21780": {
+      "first": "16:00",
+      "last": "16:00",
+      "pings": 1,
+      "vehicles": [
+        "169"
+      ],
+      "destination": "Bistrita - Milas"
     }
   },
   "transmixt:4": {
@@ -347,6 +365,15 @@
         "92"
       ],
       "destination": "tur"
+    },
+    "45.21261": {
+      "first": "16:00",
+      "last": "16:00",
+      "pings": 1,
+      "vehicles": [
+        "93"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -554,8 +581,8 @@
     },
     "9.289": {
       "first": "15:30",
-      "last": "15:45",
-      "pings": 2,
+      "last": "16:00",
+      "pings": 3,
       "vehicles": [
         "4"
       ],
@@ -866,6 +893,24 @@
       "pings": 2,
       "vehicles": [
         "159"
+      ],
+      "destination": "tur"
+    },
+    "7.20246": {
+      "first": "16:00",
+      "last": "16:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20216": {
+      "first": "16:00",
+      "last": "16:00",
+      "pings": 1,
+      "vehicles": [
+        "157"
       ],
       "destination": "tur"
     }
@@ -1232,6 +1277,24 @@
         "154"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20356": {
+      "first": "16:00",
+      "last": "16:00",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "7.20329": {
+      "first": "16:00",
+      "last": "16:00",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:2": {
@@ -1423,6 +1486,24 @@
         "194"
       ],
       "destination": "107 DR SLATINITEI"
+    },
+    "7.20295": {
+      "first": "16:00",
+      "last": "16:00",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "52 CASA AGRONOMULUI"
+    },
+    "7.20266": {
+      "first": "16:00",
+      "last": "16:00",
+      "pings": 1,
+      "vehicles": [
+        "194"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:9": {
@@ -1539,6 +1620,15 @@
         "151"
       ],
       "destination": "84 AUTOGARA"
+    },
+    "7.20455": {
+      "first": "16:00",
+      "last": "16:00",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "232 SARATA"
     }
   },
   "transmixt:1B": {
