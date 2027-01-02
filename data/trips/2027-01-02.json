@@ -8,13 +8,22 @@
         "151"
       ],
       "destination": "110 SLATINITA"
+    },
+    "7.20438": {
+      "first": "06:15",
+      "last": "06:15",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:476 Bistrița - Budacu de Sus (via Satu Nou)": {
     "29.22043": {
       "first": "06:00",
-      "last": "06:00",
-      "pings": 1,
+      "last": "06:15",
+      "pings": 2,
       "vehicles": [
         "110"
       ],
