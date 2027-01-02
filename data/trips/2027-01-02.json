@@ -46,6 +46,15 @@
         "110"
       ],
       "destination": "TUR"
+    },
+    "29.22044": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "165"
+      ],
+      "destination": "RETUR"
     }
   },
   "transmixt:364 Bistrița - Milaș": {
@@ -60,8 +69,8 @@
     },
     "29.21778": {
       "first": "08:00",
-      "last": "08:15",
-      "pings": 2,
+      "last": "08:30",
+      "pings": 3,
       "vehicles": [
         "169"
       ],
@@ -111,6 +120,15 @@
       "pings": 2,
       "vehicles": [
         "92"
+      ],
+      "destination": "tur"
+    },
+    "45.21251": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "93"
       ],
       "destination": "tur"
     }
@@ -211,12 +229,39 @@
         "157"
       ],
       "destination": "tur"
+    },
+    "7.20201": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20231": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:16": {
     "7.20397": {
       "first": "07:30",
       "last": "07:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
+    },
+    "7.20400": {
+      "first": "08:30",
+      "last": "08:30",
       "pings": 1,
       "vehicles": [
         "150"
@@ -242,6 +287,24 @@
         "154"
       ],
       "destination": "69 SCHULLERWALD"
+    },
+    "7.20314": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "7.20341": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:2": {
@@ -253,17 +316,57 @@
         "194"
       ],
       "destination": "53 AVICOLA"
+    },
+    "7.20288": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "107 DR SLATINITEI"
+    },
+    "7.20278": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "194"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:9": {
     "7.20445": {
       "first": "08:15",
-      "last": "08:15",
-      "pings": 1,
+      "last": "08:30",
+      "pings": 2,
       "vehicles": [
         "149"
       ],
       "destination": "141 GHINDA"
+    }
+  },
+  "transmixt:493 Bistrița - Gledin": {
+    "27.21093": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "124"
+      ],
+      "destination": "GLEDIN- BISTRITA"
+    }
+  },
+  "transmixt:8": {
+    "7.20442": {
+      "first": "08:30",
+      "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "125 SIGMIR"
     }
   }
 }
