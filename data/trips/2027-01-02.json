@@ -22,12 +22,23 @@
   "transmixt:476 Bistrița - Budacu de Sus (via Satu Nou)": {
     "29.22043": {
       "first": "06:00",
-      "last": "06:15",
-      "pings": 2,
+      "last": "06:30",
+      "pings": 3,
       "vehicles": [
         "110"
       ],
       "destination": "RETUR"
+    }
+  },
+  "transmixt:364 Bistrița - Milaș": {
+    "29.21779": {
+      "first": "06:30",
+      "last": "06:30",
+      "pings": 1,
+      "vehicles": [
+        "169"
+      ],
+      "destination": "Milas - Bistrita"
     }
   }
 }
