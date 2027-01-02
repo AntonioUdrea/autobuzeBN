@@ -332,8 +332,8 @@
     },
     "45.21217": {
       "first": "15:00",
-      "last": "15:15",
-      "pings": 2,
+      "last": "15:30",
+      "pings": 3,
       "vehicles": [
         "88"
       ],
@@ -504,6 +504,15 @@
         "77"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "7.20394": {
+      "first": "15:30",
+      "last": "15:30",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -533,6 +542,15 @@
         "4"
       ],
       "destination": "Bistrita Autogara/Rodnei"
+    },
+    "9.289": {
+      "first": "15:30",
+      "last": "15:30",
+      "pings": 1,
+      "vehicles": [
+        "4"
+      ],
+      "destination": "Nasaud Autogara"
     }
   },
   "transmixt:1": {
@@ -823,6 +841,24 @@
         "157"
       ],
       "destination": "tur"
+    },
+    "7.20215": {
+      "first": "15:30",
+      "last": "15:30",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20245": {
+      "first": "15:30",
+      "last": "15:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:16": {
@@ -892,6 +928,15 @@
     "7.20411": {
       "first": "14:30",
       "last": "14:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
+    },
+    "7.20413": {
+      "first": "15:30",
+      "last": "15:30",
       "pings": 1,
       "vehicles": [
         "150"
@@ -1160,6 +1205,24 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20328": {
+      "first": "15:30",
+      "last": "15:30",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "7.20355": {
+      "first": "15:30",
+      "last": "15:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:2": {
@@ -1345,8 +1408,8 @@
     },
     "7.20265": {
       "first": "15:15",
-      "last": "15:15",
-      "pings": 1,
+      "last": "15:30",
+      "pings": 2,
       "vehicles": [
         "194"
       ],
@@ -1441,8 +1504,8 @@
     },
     "7.20443": {
       "first": "15:15",
-      "last": "15:15",
-      "pings": 1,
+      "last": "15:30",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
