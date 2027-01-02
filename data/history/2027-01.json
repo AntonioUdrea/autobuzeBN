@@ -2,6 +2,6 @@
   "2027-01-02": {
     "transmixt:110": [{"route":"476 Bistrița - Budacu de Sus (via Satu Nou)","from":"06:00","to":"06:30","polls":3,"directions":["RETUR"],"trips":["29.22043"]}],
     "transmixt:151": [{"route":"7","from":"05:45","to":"06:15","polls":3,"directions":["110 SLATINITA","84 AUTOGARA"],"trips":["7.20431","7.20438"]}],
-    "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:30","to":"06:30","polls":1,"directions":["Milas - Bistrita"],"trips":["29.21779"]}]
+    "transmixt:169": [{"route":"364 Bistrița - Milaș","from":"06:30","to":"06:45","polls":2,"directions":["Milas - Bistrita"],"trips":["29.21779"]}]
   }
 }
