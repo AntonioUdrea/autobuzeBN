@@ -96,8 +96,8 @@
     },
     "29.21780": {
       "first": "16:00",
-      "last": "16:30",
-      "pings": 3,
+      "last": "16:45",
+      "pings": 4,
       "vehicles": [
         "169"
       ],
@@ -386,8 +386,8 @@
     },
     "45.21241": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "92"
       ],
@@ -395,8 +395,8 @@
     },
     "45.21219": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "88"
       ],
@@ -588,8 +588,8 @@
     },
     "7.20393": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "77"
       ],
@@ -961,12 +961,21 @@
     },
     "7.20217": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "157"
       ],
       "destination": "1 PASARELA"
+    },
+    "7.20247": {
+      "first": "16:45",
+      "last": "16:45",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:16": {
@@ -1361,8 +1370,8 @@
     },
     "7.20330": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -1370,8 +1379,8 @@
     },
     "7.20357": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -1588,12 +1597,21 @@
     },
     "7.20296": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "197"
       ],
       "destination": "28 VIISOARA"
+    },
+    "7.20267": {
+      "first": "16:45",
+      "last": "16:45",
+      "pings": 1,
+      "vehicles": [
+        "194"
+      ],
+      "destination": "53 AVICOLA"
     }
   },
   "transmixt:9": {
@@ -1641,6 +1659,15 @@
         "149"
       ],
       "destination": "141 GHINDA"
+    },
+    "7.20449": {
+      "first": "16:45",
+      "last": "16:45",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
@@ -1740,8 +1767,8 @@
     },
     "7.20457": {
       "first": "16:30",
-      "last": "16:30",
-      "pings": 1,
+      "last": "16:45",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
