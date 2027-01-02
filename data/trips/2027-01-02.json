@@ -33,12 +33,43 @@
   "transmixt:364 Bistrița - Milaș": {
     "29.21779": {
       "first": "06:30",
-      "last": "06:45",
-      "pings": 2,
+      "last": "07:01",
+      "pings": 3,
       "vehicles": [
         "169"
       ],
       "destination": "Milas - Bistrita"
+    }
+  },
+  "transmixt:4": {
+    "45.21206": {
+      "first": "07:01",
+      "last": "07:01",
+      "pings": 1,
+      "vehicles": [
+        "88"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21228": {
+      "first": "07:01",
+      "last": "07:01",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "tur"
+    }
+  },
+  "transmixt:6": {
+    "7.20428": {
+      "first": "07:01",
+      "last": "07:01",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "211 ROMBAT"
     }
   }
 }
