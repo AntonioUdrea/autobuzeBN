@@ -368,8 +368,8 @@
     },
     "45.21261": {
       "first": "16:00",
-      "last": "16:30",
-      "pings": 3,
+      "last": "17:00",
+      "pings": 4,
       "vehicles": [
         "93"
       ],
@@ -976,6 +976,24 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "7.20248": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20218": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:16": {
@@ -1385,6 +1403,24 @@
         "154"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20358": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "7.20331": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:2": {
@@ -1606,8 +1642,8 @@
     },
     "7.20267": {
       "first": "16:45",
-      "last": "16:45",
-      "pings": 1,
+      "last": "17:00",
+      "pings": 2,
       "vehicles": [
         "194"
       ],
@@ -1662,8 +1698,8 @@
     },
     "7.20449": {
       "first": "16:45",
-      "last": "16:45",
-      "pings": 1,
+      "last": "17:00",
+      "pings": 2,
       "vehicles": [
         "149"
       ],
@@ -1773,6 +1809,15 @@
         "151"
       ],
       "destination": "232 SARATA"
+    },
+    "7.20453": {
+      "first": "17:00",
+      "last": "17:00",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:1B": {
