@@ -275,6 +275,24 @@
         "93"
       ],
       "destination": "tur"
+    },
+    "45.21237": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21215": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "88"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -405,6 +423,15 @@
         "77"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "7.20376": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -425,6 +452,15 @@
         "4"
       ],
       "destination": "Nasaud Autogara"
+    },
+    "9.292": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "4"
+      ],
+      "destination": "Bistrita Autogara/Rodnei"
     }
   },
   "transmixt:1": {
@@ -643,6 +679,24 @@
         "157"
       ],
       "destination": "tur"
+    },
+    "7.20211": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20241": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:16": {
@@ -699,6 +753,15 @@
         "150"
       ],
       "destination": "INTORS"
+    },
+    "7.20423": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
     }
   },
   "transmixt:3": {
@@ -890,6 +953,24 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20324": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "7.20351": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:2": {
@@ -1021,10 +1102,19 @@
     },
     "7.20264": {
       "first": "13:00",
-      "last": "13:15",
-      "pings": 2,
+      "last": "13:30",
+      "pings": 3,
       "vehicles": [
         "194"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "7.20294": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
+      "vehicles": [
+        "197"
       ],
       "destination": "28 VIISOARA"
     }
@@ -1043,6 +1133,15 @@
       "first": "09:00",
       "last": "10:15",
       "pings": 4,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "141 GHINDA"
+    },
+    "7.20448": {
+      "first": "13:30",
+      "last": "13:30",
+      "pings": 1,
       "vehicles": [
         "149"
       ],
