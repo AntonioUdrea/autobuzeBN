@@ -49,8 +49,8 @@
     },
     "29.22044": {
       "first": "08:30",
-      "last": "08:30",
-      "pings": 1,
+      "last": "08:45",
+      "pings": 2,
       "vehicles": [
         "165"
       ],
@@ -125,8 +125,8 @@
     },
     "45.21251": {
       "first": "08:30",
-      "last": "08:30",
-      "pings": 1,
+      "last": "08:45",
+      "pings": 2,
       "vehicles": [
         "93"
       ],
@@ -171,6 +171,15 @@
         "77"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "7.20381": {
+      "first": "08:45",
+      "last": "08:45",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -232,8 +241,8 @@
     },
     "7.20201": {
       "first": "08:30",
-      "last": "08:30",
-      "pings": 1,
+      "last": "08:45",
+      "pings": 2,
       "vehicles": [
         "157"
       ],
@@ -241,8 +250,8 @@
     },
     "7.20231": {
       "first": "08:30",
-      "last": "08:30",
-      "pings": 1,
+      "last": "08:45",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -319,8 +328,8 @@
     },
     "7.20288": {
       "first": "08:30",
-      "last": "08:30",
-      "pings": 1,
+      "last": "08:45",
+      "pings": 2,
       "vehicles": [
         "197"
       ],
@@ -328,8 +337,8 @@
     },
     "7.20278": {
       "first": "08:30",
-      "last": "08:30",
-      "pings": 1,
+      "last": "08:45",
+      "pings": 2,
       "vehicles": [
         "194"
       ],
@@ -339,8 +348,8 @@
   "transmixt:9": {
     "7.20445": {
       "first": "08:15",
-      "last": "08:30",
-      "pings": 2,
+      "last": "08:45",
+      "pings": 3,
       "vehicles": [
         "149"
       ],
@@ -350,8 +359,8 @@
   "transmixt:493 Bistrița - Gledin": {
     "27.21093": {
       "first": "08:30",
-      "last": "08:30",
-      "pings": 1,
+      "last": "08:45",
+      "pings": 2,
       "vehicles": [
         "124"
       ],
@@ -367,6 +376,15 @@
         "151"
       ],
       "destination": "125 SIGMIR"
+    },
+    "7.20440": {
+      "first": "08:45",
+      "last": "08:45",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "84 AUTOGARA"
     }
   }
 }
