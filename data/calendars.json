@@ -58,7 +58,9 @@
     1,
     0
    ],
-   "exceptions": {}
+   "exceptions": {
+    "2027-01-02": 1
+   }
   },
   "25": {
    "name": "L-V Judetean",
