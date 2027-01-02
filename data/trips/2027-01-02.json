@@ -140,6 +140,24 @@
         "92"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21252": {
+      "first": "09:31",
+      "last": "09:31",
+      "pings": 1,
+      "vehicles": [
+        "93"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21232": {
+      "first": "09:31",
+      "last": "09:31",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -198,6 +216,15 @@
         "77"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "7.20380": {
+      "first": "09:31",
+      "last": "09:31",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -292,6 +319,24 @@
         "159"
       ],
       "destination": "1 PASARELA"
+    },
+    "7.20203": {
+      "first": "09:31",
+      "last": "09:31",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20233": {
+      "first": "09:31",
+      "last": "09:31",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:16": {
@@ -307,6 +352,15 @@
     "7.20400": {
       "first": "08:30",
       "last": "08:30",
+      "pings": 1,
+      "vehicles": [
+        "150"
+      ],
+      "destination": "DUS"
+    },
+    "7.20402": {
+      "first": "09:31",
+      "last": "09:31",
       "pings": 1,
       "vehicles": [
         "150"
@@ -368,6 +422,15 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20343": {
+      "first": "09:31",
+      "last": "09:31",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:2": {
@@ -406,6 +469,15 @@
         "197"
       ],
       "destination": "28 VIISOARA"
+    },
+    "7.20270": {
+      "first": "09:31",
+      "last": "09:31",
+      "pings": 1,
+      "vehicles": [
+        "194"
+      ],
+      "destination": "52 CASA AGRONOMULUI"
     }
   },
   "transmixt:9": {
@@ -468,6 +540,15 @@
         "151"
       ],
       "destination": "232 SARATA"
+    },
+    "7.20454": {
+      "first": "09:31",
+      "last": "09:31",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "84 AUTOGARA"
     }
   }
 }
