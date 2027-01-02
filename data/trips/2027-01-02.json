@@ -212,6 +212,15 @@
         "92"
       ],
       "destination": "tur"
+    },
+    "45.21255": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "93"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -306,6 +315,15 @@
         "77"
       ],
       "destination": "174 CARTIER RAAL"
+    },
+    "7.20378": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "181 LOGOS"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -472,6 +490,24 @@
         "157"
       ],
       "destination": "tur"
+    },
+    "7.20207": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20237": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:16": {
@@ -629,6 +665,24 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20320": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "7.20347": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:2": {
@@ -712,6 +766,24 @@
         "194"
       ],
       "destination": "52 CASA AGRONOMULUI"
+    },
+    "7.20291": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "52 CASA AGRONOMULUI"
+    },
+    "7.20276": {
+      "first": "11:30",
+      "last": "11:30",
+      "pings": 1,
+      "vehicles": [
+        "194"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:9": {
