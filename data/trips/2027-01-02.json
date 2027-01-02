@@ -20,8 +20,8 @@
     },
     "7.20433": {
       "first": "08:00",
-      "last": "08:00",
-      "pings": 1,
+      "last": "08:15",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
@@ -60,8 +60,8 @@
     },
     "29.21778": {
       "first": "08:00",
-      "last": "08:00",
-      "pings": 1,
+      "last": "08:15",
+      "pings": 2,
       "vehicles": [
         "169"
       ],
@@ -98,8 +98,8 @@
     },
     "45.21250": {
       "first": "08:00",
-      "last": "08:00",
-      "pings": 1,
+      "last": "08:15",
+      "pings": 2,
       "vehicles": [
         "93"
       ],
@@ -107,8 +107,8 @@
     },
     "45.21230": {
       "first": "08:00",
-      "last": "08:00",
-      "pings": 1,
+      "last": "08:15",
+      "pings": 2,
       "vehicles": [
         "92"
       ],
@@ -147,8 +147,8 @@
     },
     "7.20396": {
       "first": "08:00",
-      "last": "08:00",
-      "pings": 1,
+      "last": "08:15",
+      "pings": 2,
       "vehicles": [
         "77"
       ],
@@ -167,8 +167,8 @@
     },
     "9.288": {
       "first": "08:00",
-      "last": "08:00",
-      "pings": 1,
+      "last": "08:15",
+      "pings": 2,
       "vehicles": [
         "4"
       ],
@@ -196,8 +196,8 @@
     },
     "7.20230": {
       "first": "08:00",
-      "last": "08:00",
-      "pings": 1,
+      "last": "08:15",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -205,8 +205,8 @@
     },
     "7.20200": {
       "first": "08:00",
-      "last": "08:00",
-      "pings": 1,
+      "last": "08:15",
+      "pings": 2,
       "vehicles": [
         "157"
       ],
@@ -233,6 +233,37 @@
         "153"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20340": {
+      "first": "08:15",
+      "last": "08:15",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "69 SCHULLERWALD"
+    }
+  },
+  "transmixt:2": {
+    "7.20269": {
+      "first": "08:15",
+      "last": "08:15",
+      "pings": 1,
+      "vehicles": [
+        "194"
+      ],
+      "destination": "53 AVICOLA"
+    }
+  },
+  "transmixt:9": {
+    "7.20445": {
+      "first": "08:15",
+      "last": "08:15",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "141 GHINDA"
     }
   }
 }
