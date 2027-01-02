@@ -161,12 +161,21 @@
     },
     "45.21253": {
       "first": "10:00",
-      "last": "10:00",
-      "pings": 1,
+      "last": "10:15",
+      "pings": 2,
       "vehicles": [
         "93"
       ],
       "destination": "tur"
+    },
+    "45.21210": {
+      "first": "10:15",
+      "last": "10:15",
+      "pings": 1,
+      "vehicles": [
+        "88"
+      ],
+      "destination": "UNIREA- VIISOARA"
     }
   },
   "transmixt:6": {
@@ -237,8 +246,8 @@
     },
     "7.20370": {
       "first": "10:00",
-      "last": "10:00",
-      "pings": 1,
+      "last": "10:15",
+      "pings": 2,
       "vehicles": [
         "77"
       ],
@@ -358,8 +367,8 @@
     },
     "7.20234": {
       "first": "10:00",
-      "last": "10:00",
-      "pings": 1,
+      "last": "10:15",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -367,8 +376,8 @@
     },
     "7.20204": {
       "first": "10:00",
-      "last": "10:00",
-      "pings": 1,
+      "last": "10:15",
+      "pings": 2,
       "vehicles": [
         "157"
       ],
@@ -476,6 +485,15 @@
         "154"
       ],
       "destination": "69 SCHULLERWALD"
+    },
+    "7.20317": {
+      "first": "10:15",
+      "last": "10:15",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:2": {
@@ -526,8 +544,8 @@
     },
     "7.20280": {
       "first": "10:00",
-      "last": "10:00",
-      "pings": 1,
+      "last": "10:15",
+      "pings": 2,
       "vehicles": [
         "197"
       ],
@@ -535,8 +553,8 @@
     },
     "7.20274": {
       "first": "10:00",
-      "last": "10:00",
-      "pings": 1,
+      "last": "10:15",
+      "pings": 2,
       "vehicles": [
         "194"
       ],
@@ -555,8 +573,8 @@
     },
     "7.20451": {
       "first": "09:00",
-      "last": "10:00",
-      "pings": 3,
+      "last": "10:15",
+      "pings": 4,
       "vehicles": [
         "149"
       ],
@@ -575,8 +593,8 @@
     },
     "27.21092": {
       "first": "10:00",
-      "last": "10:00",
-      "pings": 1,
+      "last": "10:15",
+      "pings": 2,
       "vehicles": [
         "124"
       ],
@@ -604,8 +622,8 @@
     },
     "7.20444": {
       "first": "10:00",
-      "last": "10:00",
-      "pings": 1,
+      "last": "10:15",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
