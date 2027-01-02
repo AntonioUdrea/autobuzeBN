@@ -368,8 +368,8 @@
     },
     "45.21261": {
       "first": "16:00",
-      "last": "17:00",
-      "pings": 4,
+      "last": "17:15",
+      "pings": 5,
       "vehicles": [
         "93"
       ],
@@ -399,6 +399,15 @@
       "pings": 2,
       "vehicles": [
         "88"
+      ],
+      "destination": "tur"
+    },
+    "45.21242": {
+      "first": "17:15",
+      "last": "17:15",
+      "pings": 1,
+      "vehicles": [
+        "92"
       ],
       "destination": "tur"
     }
@@ -594,6 +603,15 @@
         "77"
       ],
       "destination": "181 LOGOS"
+    },
+    "7.20385": {
+      "first": "17:15",
+      "last": "17:15",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -979,8 +997,8 @@
     },
     "7.20248": {
       "first": "17:00",
-      "last": "17:00",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -988,8 +1006,8 @@
     },
     "7.20218": {
       "first": "17:00",
-      "last": "17:00",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "157"
       ],
@@ -1406,8 +1424,8 @@
     },
     "7.20358": {
       "first": "17:00",
-      "last": "17:00",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -1415,8 +1433,8 @@
     },
     "7.20331": {
       "first": "17:00",
-      "last": "17:00",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -1642,12 +1660,21 @@
     },
     "7.20267": {
       "first": "16:45",
-      "last": "17:00",
-      "pings": 2,
+      "last": "17:15",
+      "pings": 3,
       "vehicles": [
         "194"
       ],
       "destination": "53 AVICOLA"
+    },
+    "7.20289": {
+      "first": "17:15",
+      "last": "17:15",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "107 DR SLATINITEI"
     }
   },
   "transmixt:9": {
@@ -1689,8 +1716,8 @@
     },
     "7.20450": {
       "first": "16:15",
-      "last": "16:30",
-      "pings": 2,
+      "last": "17:15",
+      "pings": 3,
       "vehicles": [
         "149"
       ],
@@ -1812,8 +1839,8 @@
     },
     "7.20453": {
       "first": "17:00",
-      "last": "17:00",
-      "pings": 1,
+      "last": "17:15",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
@@ -1829,6 +1856,17 @@
         "149"
       ],
       "destination": "191 VALEA JELNEI"
+    }
+  },
+  "transmixt:503 Bistrița - Bistrița Bârgăului - Colibița": {
+    "27.21102": {
+      "first": "17:15",
+      "last": "17:15",
+      "pings": 1,
+      "vehicles": [
+        "199"
+      ],
+      "destination": "COLIBITA- BISTRITA"
     }
   }
 }
