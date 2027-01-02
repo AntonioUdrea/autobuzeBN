@@ -1,4 +1,10 @@
 {
   "date": "2027-01-02",
-  "buses": {}
+  "buses": {
+    "transmixt:123": {
+      "route": "502 Bistrița - Mureșenii Bârgăului",
+      "rare": true,
+      "unusual": false
+    }
+  }
 }
