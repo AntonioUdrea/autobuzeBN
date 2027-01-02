@@ -257,6 +257,15 @@
         "92"
       ],
       "destination": "tur"
+    },
+    "45.21214": {
+      "first": "13:00",
+      "last": "13:00",
+      "pings": 1,
+      "vehicles": [
+        "88"
+      ],
+      "destination": "UNIREA- VIISOARA"
     }
   },
   "transmixt:6": {
@@ -378,6 +387,15 @@
         "77"
       ],
       "destination": "181 LOGOS"
+    },
+    "7.20372": {
+      "first": "13:00",
+      "last": "13:00",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -596,6 +614,24 @@
       "pings": 2,
       "vehicles": [
         "159"
+      ],
+      "destination": "tur"
+    },
+    "7.20240": {
+      "first": "13:00",
+      "last": "13:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20210": {
+      "first": "13:00",
+      "last": "13:00",
+      "pings": 1,
+      "vehicles": [
+        "157"
       ],
       "destination": "tur"
     }
@@ -818,6 +854,24 @@
         "154"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20350": {
+      "first": "13:00",
+      "last": "13:00",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "7.20323": {
+      "first": "13:00",
+      "last": "13:00",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:2": {
@@ -937,6 +991,24 @@
         "194"
       ],
       "destination": "53 AVICOLA"
+    },
+    "7.20293": {
+      "first": "13:00",
+      "last": "13:00",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "52 CASA AGRONOMULUI"
+    },
+    "7.20264": {
+      "first": "13:00",
+      "last": "13:00",
+      "pings": 1,
+      "vehicles": [
+        "194"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:9": {
