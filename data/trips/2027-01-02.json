@@ -158,6 +158,15 @@
         "92"
       ],
       "destination": "tur"
+    },
+    "45.21253": {
+      "first": "10:00",
+      "last": "10:00",
+      "pings": 1,
+      "vehicles": [
+        "93"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -225,6 +234,15 @@
         "77"
       ],
       "destination": "181 LOGOS"
+    },
+    "7.20370": {
+      "first": "10:00",
+      "last": "10:00",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -337,6 +355,24 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "7.20234": {
+      "first": "10:00",
+      "last": "10:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20204": {
+      "first": "10:00",
+      "last": "10:00",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:16": {
@@ -431,6 +467,15 @@
         "154"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20344": {
+      "first": "10:00",
+      "last": "10:00",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "69 SCHULLERWALD"
     }
   },
   "transmixt:2": {
@@ -478,6 +523,24 @@
         "194"
       ],
       "destination": "52 CASA AGRONOMULUI"
+    },
+    "7.20280": {
+      "first": "10:00",
+      "last": "10:00",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "107 DR SLATINITEI"
+    },
+    "7.20274": {
+      "first": "10:00",
+      "last": "10:00",
+      "pings": 1,
+      "vehicles": [
+        "194"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:9": {
@@ -492,8 +555,8 @@
     },
     "7.20451": {
       "first": "09:00",
-      "last": "09:15",
-      "pings": 2,
+      "last": "10:00",
+      "pings": 3,
       "vehicles": [
         "149"
       ],
@@ -509,6 +572,15 @@
         "124"
       ],
       "destination": "GLEDIN- BISTRITA"
+    },
+    "27.21092": {
+      "first": "10:00",
+      "last": "10:00",
+      "pings": 1,
+      "vehicles": [
+        "124"
+      ],
+      "destination": "BISTRITA- GLEDIN"
     }
   },
   "transmixt:8": {
@@ -529,6 +601,15 @@
         "151"
       ],
       "destination": "84 AUTOGARA"
+    },
+    "7.20444": {
+      "first": "10:00",
+      "last": "10:00",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "TUR"
     }
   },
   "transmixt:10": {
