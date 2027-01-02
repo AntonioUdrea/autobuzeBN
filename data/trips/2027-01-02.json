@@ -29,8 +29,8 @@
     },
     "7.20435": {
       "first": "17:45",
-      "last": "17:45",
-      "pings": 1,
+      "last": "18:00",
+      "pings": 2,
       "vehicles": [
         "151"
       ],
@@ -417,6 +417,24 @@
       "pings": 1,
       "vehicles": [
         "92"
+      ],
+      "destination": "tur"
+    },
+    "45.21243": {
+      "first": "18:00",
+      "last": "18:00",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21221": {
+      "first": "18:00",
+      "last": "18:00",
+      "pings": 1,
+      "vehicles": [
+        "88"
       ],
       "destination": "tur"
     }
@@ -1048,6 +1066,24 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "7.20250": {
+      "first": "18:00",
+      "last": "18:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20220": {
+      "first": "18:00",
+      "last": "18:00",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:16": {
@@ -1502,6 +1538,24 @@
         "154"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20360": {
+      "first": "18:00",
+      "last": "18:00",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "7.20333": {
+      "first": "18:00",
+      "last": "18:00",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:2": {
@@ -1741,10 +1795,19 @@
     },
     "7.20268": {
       "first": "17:30",
-      "last": "17:45",
-      "pings": 2,
+      "last": "18:00",
+      "pings": 3,
       "vehicles": [
         "194"
+      ],
+      "destination": "28 VIISOARA"
+    },
+    "7.20284": {
+      "first": "18:00",
+      "last": "18:00",
+      "pings": 1,
+      "vehicles": [
+        "197"
       ],
       "destination": "28 VIISOARA"
     }
@@ -1933,8 +1996,8 @@
   "transmixt:503 Bistrița - Bistrița Bârgăului - Colibița": {
     "27.21102": {
       "first": "17:15",
-      "last": "17:45",
-      "pings": 3,
+      "last": "18:00",
+      "pings": 4,
       "vehicles": [
         "199"
       ],
@@ -1944,8 +2007,8 @@
   "transmixt:502 Bistrița - Mureșenii Bârgăului": {
     "27.21096": {
       "first": "17:30",
-      "last": "17:45",
-      "pings": 2,
+      "last": "18:00",
+      "pings": 3,
       "vehicles": [
         "123"
       ],
