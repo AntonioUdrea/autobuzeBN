@@ -26,6 +26,15 @@
         "151"
       ],
       "destination": "84 AUTOGARA"
+    },
+    "7.20435": {
+      "first": "17:45",
+      "last": "17:45",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "110 SLATINITA"
     }
   },
   "transmixt:476 Bistrița - Budacu de Sus (via Satu Nou)": {
@@ -615,8 +624,8 @@
     },
     "7.20392": {
       "first": "17:30",
-      "last": "17:30",
-      "pings": 1,
+      "last": "17:45",
+      "pings": 2,
       "vehicles": [
         "77"
       ],
@@ -1024,12 +1033,21 @@
     },
     "7.20219": {
       "first": "17:30",
-      "last": "17:30",
-      "pings": 1,
+      "last": "17:45",
+      "pings": 2,
       "vehicles": [
         "157"
       ],
       "destination": "1 PASARELA"
+    },
+    "7.20249": {
+      "first": "17:45",
+      "last": "17:45",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:16": {
@@ -1125,8 +1143,8 @@
     },
     "7.20417": {
       "first": "17:30",
-      "last": "17:30",
-      "pings": 1,
+      "last": "17:45",
+      "pings": 2,
       "vehicles": [
         "150"
       ],
@@ -1469,8 +1487,8 @@
     },
     "7.20332": {
       "first": "17:30",
-      "last": "17:30",
-      "pings": 1,
+      "last": "17:45",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -1478,8 +1496,8 @@
     },
     "7.20359": {
       "first": "17:30",
-      "last": "17:30",
-      "pings": 1,
+      "last": "17:45",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -1714,8 +1732,8 @@
     },
     "7.20289": {
       "first": "17:15",
-      "last": "17:30",
-      "pings": 2,
+      "last": "17:45",
+      "pings": 3,
       "vehicles": [
         "197"
       ],
@@ -1723,8 +1741,8 @@
     },
     "7.20268": {
       "first": "17:30",
-      "last": "17:30",
-      "pings": 1,
+      "last": "17:45",
+      "pings": 2,
       "vehicles": [
         "194"
       ],
@@ -1915,8 +1933,8 @@
   "transmixt:503 Bistrița - Bistrița Bârgăului - Colibița": {
     "27.21102": {
       "first": "17:15",
-      "last": "17:30",
-      "pings": 2,
+      "last": "17:45",
+      "pings": 3,
       "vehicles": [
         "199"
       ],
@@ -1926,8 +1944,8 @@
   "transmixt:502 Bistrița - Mureșenii Bârgăului": {
     "27.21096": {
       "first": "17:30",
-      "last": "17:30",
-      "pings": 1,
+      "last": "17:45",
+      "pings": 2,
       "vehicles": [
         "123"
       ],
