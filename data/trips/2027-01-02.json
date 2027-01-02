@@ -233,12 +233,21 @@
     },
     "45.21236": {
       "first": "12:00",
-      "last": "12:00",
-      "pings": 1,
+      "last": "12:15",
+      "pings": 2,
       "vehicles": [
         "92"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21213": {
+      "first": "12:15",
+      "last": "12:15",
+      "pings": 1,
+      "vehicles": [
+        "88"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -345,8 +354,8 @@
     },
     "7.20373": {
       "first": "12:00",
-      "last": "12:00",
-      "pings": 1,
+      "last": "12:15",
+      "pings": 2,
       "vehicles": [
         "77"
       ],
@@ -538,8 +547,8 @@
     },
     "7.20238": {
       "first": "12:00",
-      "last": "12:00",
-      "pings": 1,
+      "last": "12:15",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -547,8 +556,8 @@
     },
     "7.20208": {
       "first": "12:00",
-      "last": "12:00",
-      "pings": 1,
+      "last": "12:15",
+      "pings": 2,
       "vehicles": [
         "157"
       ],
@@ -731,8 +740,8 @@
     },
     "7.20348": {
       "first": "12:00",
-      "last": "12:00",
-      "pings": 1,
+      "last": "12:15",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -740,8 +749,8 @@
     },
     "7.20321": {
       "first": "12:00",
-      "last": "12:00",
-      "pings": 1,
+      "last": "12:15",
+      "pings": 2,
       "vehicles": [
         "153"
       ],
@@ -850,12 +859,21 @@
     },
     "7.20292": {
       "first": "12:00",
-      "last": "12:00",
-      "pings": 1,
+      "last": "12:15",
+      "pings": 2,
       "vehicles": [
         "197"
       ],
       "destination": "28 VIISOARA"
+    },
+    "7.20263": {
+      "first": "12:15",
+      "last": "12:15",
+      "pings": 1,
+      "vehicles": [
+        "194"
+      ],
+      "destination": "53 AVICOLA"
     }
   },
   "transmixt:9": {
