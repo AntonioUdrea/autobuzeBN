@@ -293,6 +293,15 @@
         "88"
       ],
       "destination": "tur"
+    },
+    "45.21238": {
+      "first": "14:00",
+      "last": "14:00",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -432,6 +441,15 @@
         "77"
       ],
       "destination": "181 LOGOS"
+    },
+    "7.20374": {
+      "first": "14:00",
+      "last": "14:00",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -455,8 +473,8 @@
     },
     "9.292": {
       "first": "13:30",
-      "last": "13:45",
-      "pings": 2,
+      "last": "14:00",
+      "pings": 3,
       "vehicles": [
         "4"
       ],
@@ -695,6 +713,24 @@
       "pings": 2,
       "vehicles": [
         "159"
+      ],
+      "destination": "tur"
+    },
+    "7.20242": {
+      "first": "14:00",
+      "last": "14:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20212": {
+      "first": "14:00",
+      "last": "14:00",
+      "pings": 1,
+      "vehicles": [
+        "157"
       ],
       "destination": "tur"
     }
@@ -971,6 +1007,24 @@
         "154"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20352": {
+      "first": "14:00",
+      "last": "14:00",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "7.20325": {
+      "first": "14:00",
+      "last": "14:00",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:2": {
@@ -1120,8 +1174,8 @@
     },
     "7.20271": {
       "first": "13:45",
-      "last": "13:45",
-      "pings": 1,
+      "last": "14:00",
+      "pings": 2,
       "vehicles": [
         "194"
       ],
@@ -1155,6 +1209,15 @@
         "149"
       ],
       "destination": "141 GHINDA"
+    },
+    "7.20446": {
+      "first": "14:00",
+      "last": "14:00",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
