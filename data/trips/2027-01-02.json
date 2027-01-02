@@ -35,6 +35,15 @@
         "151"
       ],
       "destination": "110 SLATINITA"
+    },
+    "7.20434": {
+      "first": "18:15",
+      "last": "18:15",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:476 Bistrița - Budacu de Sus (via Satu Nou)": {
@@ -422,8 +431,8 @@
     },
     "45.21243": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "92"
       ],
@@ -431,8 +440,8 @@
     },
     "45.21221": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "88"
       ],
@@ -648,6 +657,15 @@
         "77"
       ],
       "destination": "181 LOGOS"
+    },
+    "7.20386": {
+      "first": "18:15",
+      "last": "18:15",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -1069,8 +1087,8 @@
     },
     "7.20250": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "159"
       ],
@@ -1078,8 +1096,8 @@
     },
     "7.20220": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "157"
       ],
@@ -1541,8 +1559,8 @@
     },
     "7.20360": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "154"
       ],
@@ -1804,12 +1822,21 @@
     },
     "7.20284": {
       "first": "18:00",
-      "last": "18:00",
-      "pings": 1,
+      "last": "18:15",
+      "pings": 2,
       "vehicles": [
         "197"
       ],
       "destination": "28 VIISOARA"
+    },
+    "7.20277": {
+      "first": "18:15",
+      "last": "18:15",
+      "pings": 1,
+      "vehicles": [
+        "194"
+      ],
+      "destination": "52 CASA AGRONOMULUI"
     }
   },
   "transmixt:9": {
@@ -1980,6 +2007,15 @@
         "151"
       ],
       "destination": "84 AUTOGARA"
+    },
+    "7.20459": {
+      "first": "18:15",
+      "last": "18:15",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "232 SARATA"
     }
   },
   "transmixt:1B": {
@@ -1996,8 +2032,8 @@
   "transmixt:503 Bistrița - Bistrița Bârgăului - Colibița": {
     "27.21102": {
       "first": "17:15",
-      "last": "18:00",
-      "pings": 4,
+      "last": "18:15",
+      "pings": 5,
       "vehicles": [
         "199"
       ],
@@ -2007,8 +2043,8 @@
   "transmixt:502 Bistrița - Mureșenii Bârgăului": {
     "27.21096": {
       "first": "17:30",
-      "last": "18:00",
-      "pings": 3,
+      "last": "18:15",
+      "pings": 4,
       "vehicles": [
         "123"
       ],
