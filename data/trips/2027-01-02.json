@@ -17,6 +17,15 @@
         "151"
       ],
       "destination": "84 AUTOGARA"
+    },
+    "7.20433": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "84 AUTOGARA"
     }
   },
   "transmixt:476 Bistrița - Budacu de Sus (via Satu Nou)": {
@@ -48,6 +57,15 @@
         "169"
       ],
       "destination": "Milas - Bistrita"
+    },
+    "29.21778": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "169"
+      ],
+      "destination": "Bistrita - Milas"
     }
   },
   "transmixt:4": {
@@ -77,6 +95,24 @@
         "92"
       ],
       "destination": "UNIREA- VIISOARA"
+    },
+    "45.21250": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "93"
+      ],
+      "destination": "UNIREA- VIISOARA"
+    },
+    "45.21230": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:6": {
@@ -108,6 +144,15 @@
         "77"
       ],
       "destination": "181 LOGOS"
+    },
+    "7.20396": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "174 CARTIER RAAL"
     }
   },
   "ani-tour:615 Bistrița - Năsăud": {
@@ -119,6 +164,15 @@
         "4"
       ],
       "destination": "Bistrita Autogara/Rodnei"
+    },
+    "9.288": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "4"
+      ],
+      "destination": "Nasaud Autogara"
     }
   },
   "transmixt:1": {
@@ -139,6 +193,24 @@
         "159"
       ],
       "destination": "tur"
+    },
+    "7.20230": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "159"
+      ],
+      "destination": "1 PASARELA"
+    },
+    "7.20200": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "157"
+      ],
+      "destination": "tur"
     }
   },
   "transmixt:16": {
@@ -150,6 +222,17 @@
         "150"
       ],
       "destination": "DUS"
+    }
+  },
+  "transmixt:3": {
+    "7.20339": {
+      "first": "08:00",
+      "last": "08:00",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "77 C R VIVU"
     }
   }
 }
