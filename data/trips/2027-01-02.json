@@ -49,8 +49,8 @@
     },
     "29.22044": {
       "first": "08:30",
-      "last": "08:45",
-      "pings": 2,
+      "last": "09:00",
+      "pings": 3,
       "vehicles": [
         "165"
       ],
@@ -131,6 +131,15 @@
         "93"
       ],
       "destination": "tur"
+    },
+    "45.21231": {
+      "first": "09:00",
+      "last": "09:00",
+      "pings": 1,
+      "vehicles": [
+        "92"
+      ],
+      "destination": "UNIREA- VIISOARA"
     }
   },
   "transmixt:6": {
@@ -250,10 +259,19 @@
     },
     "7.20231": {
       "first": "08:30",
-      "last": "08:45",
-      "pings": 2,
+      "last": "09:00",
+      "pings": 3,
       "vehicles": [
         "159"
+      ],
+      "destination": "tur"
+    },
+    "7.20202": {
+      "first": "09:00",
+      "last": "09:00",
+      "pings": 1,
+      "vehicles": [
+        "157"
       ],
       "destination": "tur"
     }
@@ -314,6 +332,24 @@
         "154"
       ],
       "destination": "77 C R VIVU"
+    },
+    "7.20342": {
+      "first": "09:00",
+      "last": "09:00",
+      "pings": 1,
+      "vehicles": [
+        "154"
+      ],
+      "destination": "69 SCHULLERWALD"
+    },
+    "7.20315": {
+      "first": "09:00",
+      "last": "09:00",
+      "pings": 1,
+      "vehicles": [
+        "153"
+      ],
+      "destination": "77 C R VIVU"
     }
   },
   "transmixt:2": {
@@ -343,6 +379,15 @@
         "194"
       ],
       "destination": "28 VIISOARA"
+    },
+    "7.20279": {
+      "first": "09:00",
+      "last": "09:00",
+      "pings": 1,
+      "vehicles": [
+        "197"
+      ],
+      "destination": "28 VIISOARA"
     }
   },
   "transmixt:9": {
@@ -354,13 +399,22 @@
         "149"
       ],
       "destination": "141 GHINDA"
+    },
+    "7.20451": {
+      "first": "09:00",
+      "last": "09:00",
+      "pings": 1,
+      "vehicles": [
+        "149"
+      ],
+      "destination": "141 GHINDA"
     }
   },
   "transmixt:493 Bistrița - Gledin": {
     "27.21093": {
       "first": "08:30",
-      "last": "08:45",
-      "pings": 2,
+      "last": "09:00",
+      "pings": 3,
       "vehicles": [
         "124"
       ],
@@ -385,6 +439,17 @@
         "151"
       ],
       "destination": "84 AUTOGARA"
+    }
+  },
+  "transmixt:10": {
+    "7.20452": {
+      "first": "09:00",
+      "last": "09:00",
+      "pings": 1,
+      "vehicles": [
+        "151"
+      ],
+      "destination": "232 SARATA"
     }
   }
 }
