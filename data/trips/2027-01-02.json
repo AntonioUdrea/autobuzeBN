@@ -44,8 +44,8 @@
   "transmixt:4": {
     "45.21206": {
       "first": "07:01",
-      "last": "07:01",
-      "pings": 1,
+      "last": "07:15",
+      "pings": 2,
       "vehicles": [
         "88"
       ],
@@ -53,8 +53,8 @@
     },
     "45.21228": {
       "first": "07:01",
-      "last": "07:01",
-      "pings": 1,
+      "last": "07:15",
+      "pings": 2,
       "vehicles": [
         "92"
       ],
@@ -70,6 +70,28 @@
         "151"
       ],
       "destination": "211 ROMBAT"
+    }
+  },
+  "transmixt:13": {
+    "7.20367": {
+      "first": "07:15",
+      "last": "07:15",
+      "pings": 1,
+      "vehicles": [
+        "77"
+      ],
+      "destination": "174 CARTIER RAAL"
+    }
+  },
+  "ani-tour:615 Bistrița - Năsăud": {
+    "9.291": {
+      "first": "07:15",
+      "last": "07:15",
+      "pings": 1,
+      "vehicles": [
+        "4"
+      ],
+      "destination": "Bistrita Autogara/Rodnei"
     }
   }
 }
